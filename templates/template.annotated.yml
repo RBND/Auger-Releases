@@ -1,12 +1,11 @@
 # ==============================================================================
-# Auger & Auger-Client — Community Translation Template
+# Auger & Auger-Client - Community Translation Template
 # ==============================================================================
 # Instructions for Translators:
-# 1. Fill in _locale_code (e.g. 'de', 'es', 'nl', 'sv') and _locale_name below.
-# 2. Replace the English text on the right side of the colon with your translation.
-# 3. Keep variables like %{count}, %{name}, %{shown}, %{time} intact in your text.
-# 4. Keep double quotes around your text.
-# 5. Test locally: Drop this file into %LOCALAPPDATA%\Auger\locales\ or ./locales/.
+# 1. Fill in _locale_code (e.g. 'nl', 'sv', 'de') and _locale_name below.
+# 2. Keep variables like %{count}, %{name}, %{shown}, %{time} intact.
+# 3. Keep double quotes around your text.
+# 4. Save into %LOCALAPPDATA%\Auger\locales\ and click 'Reload Translations'.
 # ==============================================================================
 
 _locale_code: "YOUR_LANG_CODE"
@@ -1322,7 +1321,7 @@ companion.welcome_msg_hint: "Optional banner message shown to players on the web
 companion.what_serves: "What the Web Page Serves:"
 
 # ==============================================================================
-# Section: General UI & Common (81 strings)
+# Section: General UI & Common (77 strings)
 # ==============================================================================
 
 # English: "7 Days to Die mod sync"
@@ -1420,18 +1419,6 @@ modals.restore_backup: "Restore Server Backup"
 
 # English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
 modals.select_files: "Select Files — %{mod_name} (Nexus #%{mod_id})"
-
-# English: "Choose the language for Auger. Changes apply immediately."
-settings.language.description: "Choose the language for Auger. Changes apply immediately."
-
-# English: "Interface Language"
-settings.language.label: "Interface Language"
-
-# English: "Language"
-settings.language.section: "Language"
-
-# English: "Settings"
-settings.title: "Settings"
 
 # English: "EMPTY"
 status.empty: "EMPTY"
@@ -1567,6 +1554,58 @@ wizard.subtitle: "Verify these essential settings before starting the 7 Days to 
 
 # English: "INITIAL SERVER CONFIGURATION WALKTHROUGH"
 wizard.title: "INITIAL SERVER CONFIGURATION WALKTHROUGH"
+
+# ==============================================================================
+# Section: Language & Settings (16 strings)
+# ==============================================================================
+
+# English: "Download Language Pack:"
+i18n.download_pack_header: "Download Language Pack:"
+
+# English: "Downloading %{code}..."
+i18n.downloading: "Downloading %{code}..."
+
+# English: "📄 Export Translation Template"
+i18n.export_template: "📄 Export Translation Template"
+
+# English: "📂 Open Locales Folder"
+i18n.open_locales_folder: "📂 Open Locales Folder"
+
+# English: "Failed to download %{code} pack: %{err}"
+i18n.pack_download_failed: "Failed to download %{code} pack: %{err}"
+
+# English: "Language pack installed: %{name}"
+i18n.pack_installed_toast: "Language pack installed: %{name}"
+
+# English: "Language pack update failed: %{err}"
+i18n.packs_update_failed: "Language pack update failed: %{err}"
+
+# English: "Updated %{count} language pack(s)."
+i18n.packs_updated_toast: "Updated %{count} language pack(s)."
+
+# English: "🔄 Reload Translations"
+i18n.reload_translations: "🔄 Reload Translations"
+
+# English: "Reloaded %{count} external language pack(s)."
+i18n.reloaded_toast: "Reloaded %{count} external language pack(s)."
+
+# English: "Exported template: %{path}"
+i18n.template_exported_toast: "Exported template: %{path}"
+
+# English: "⬆ Update Installed Packs"
+i18n.update_packs: "⬆ Update Installed Packs"
+
+# English: "Choose the language for Auger. Changes apply immediately."
+settings.language.description: "Choose the language for Auger. Changes apply immediately."
+
+# English: "Interface Language"
+settings.language.label: "Interface Language"
+
+# English: "Language"
+settings.language.section: "Language"
+
+# English: "Settings"
+settings.title: "Settings"
 
 # ==============================================================================
 # Section: Mods Management (58 strings)

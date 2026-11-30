@@ -1,887 +1,2300 @@
-app:
-  subtitle: 7日杀服务端管理器
-  full_subtitle: 7日杀专用服务端管理器
-  client_subtitle: 7日杀模组同步工具
-  settings_btn: 设置
-common:
-  browse_ellipsis: 浏览...
-  cancel: 取消
-  change_ellipsis: 更改...
-  clear: 清除
-  connect: 连接
-  continue: 继续
-  disabled: 已禁用
-  download: 下载
-  enabled: 已启用
-  folder: 文件夹
-  free: 免费版
-  none: 无
-  open: 打开
-  premium: 高级会员
-  reload: 重新加载
-  remove: 移除
-  selecting: 选择中...
-  size: 大小
-  sync: 同步
-  update: 更新
-  verify: 验证
-  version: 版本
-cols:
-  name: 名称
-  size: 大小
-  source: 来源
-  status: 状态
-  sync: 同步
-  type: 类型
-  version: 版本
-status:
-  empty: 空
-  not_installed: 未安装
-  online: 在线
-  ready: 就绪
-  starting: 启动中
-  stopping: 停止中
-  working: 处理中
-toast:
-  confirmed: 已确认
-  dismiss: 关闭 (%{secs}秒)
-  error: 错误
-  info: 提示
-  notice: 注意
-banners:
-  release_notes: 更新日志
-  update_available: Auger v%{latest} 已发布（当前运行 v%{current}）。
-  update_now: 立即更新至 v%{latest}
-nav:
-  header: 导航
-  operations: 运行控制台
-  players_access: 玩家与权限
-  configuration: 服务器配置
-  mods: 模组管理
-  scheduler: 定时任务
-  companion: 伴侣同步
-sidebar:
-  badge_on: 开启
-  badge_unsaved: 未保存
-  server_header: 服务器
-  switch_instance: 切换服务器实例
-  new_server_install: + 新建服务器安装...
-  manage_servers_menu: 管理服务器 (%{count})...
-  new_server_btn: + 新建服务器
-  new_server_hint: 创建并安装新的独立服务器实例（自动递增端口）
-  manage_btn: 管理 (%{count})
-  manage_hint: 查看、重命名、导入、扫描或删除服务器实例
-  restart_auger: 重启 Auger
-  restart_auger_hint: 重启 Auger 而不停止正在运行的 7 日杀服务器
-  edit_admin_xml: 编辑管理员 XML
-  edit_admin_xml_hint: 在默认文本编辑器中打开 serveradmin.xml
-  edit_config_xml: 编辑配置 XML
-  edit_config_xml_hint: 在默认文本编辑器中打开 serverconfig.auger.xml
-  open_server_folder: 打开服务器目录
-  open_server_folder_hint: 在文件资源管理器中打开当前服务器目录
-  quick_tools: 快捷工具
-ops:
-  checking: 检查中...
-  not_installed_dash: '- 未安装'
-  onboarding_desc: 在下方选择 7 日杀版本并点击安装，自动下载服务端及所需工具。
-  server_version: 服务端版本：
-  check_updates: 检查更新
-  install_1click: 一键安装 7DTD 服务端与所需工具
-  install_branch: 安装 7DTD 服务端 (%{branch}) 与工具
-  hide_install_details: 隐藏自定义安装目录与构建详情 [-]
-  show_install_details: 自定义安装目录与构建详情 [+]
-  folder_line: 目录：%{path}
-  install_folder: 安装目录：
-  downloader_target_build: 下载器：%{tool}  •  目标 Steam 版本：%{build}
-  update_available_badge: 有可用更新
-  stop_server: 停止服务器
-  restart: 重启
-  start_server: 启动服务器
-  version_files_hide: 版本与文件 [-]
-  version_files_show: 版本与文件 [+]
-  update_server_show: 更新服务器 [+]
-  setup_wizard: 配置向导
-  udp_port: UDP 端口：
-  players_label: 玩家：
-  players_online: '%{count} 在线'
-  world_label: 世界：
-  world_missing: '%{name}（缺失）'
-  mods_label: 模组：
-  mods_conflict: '%{active}/%{total} 已启用（EAC 冲突）'
-  mods_active: '%{active}/%{total} 已启用 (%{eac})'
-  process_label: 进程：
-  drawer_title: 服务端版本、更新与文件
-  drawer_meta: 下载器：%{tool}  •  已安装：%{inst}  •  Steam 最新：%{rem}
-  version_branch: 版本 / 分支：
-  verify_files: 验证文件
-  verify_files_hint: 运行 SteamCMD / DepotDownloader 校验并修复损坏或缺失的文件
-  overwrite_with: 覆盖安装 %{branch}
-  update_to_build: 更新至 Build %{build}
-  reinstall_update: 重新安装 / 更新
-  console_header: 实时服务器控制台与活动日志
-  clear_log: 清空日志
-  hide_polling: 隐藏轮询日志
-  hide_polling_hint: 隐藏周期性的 lp、mem、augerstats、gettime 及 Telnet 连接/断开日志
-  quick_telnet: 快捷命令：
-  telnet_console: Telnet 控制台：
-  telnet_hint: 输入 7DTD 控制台命令（如 say "服务器即将重启"、saveworld、kick ...）
-  send_command: 发送命令
-players:
-  live_header: 实时在线玩家 (%{count})
-  offline_note: （服务器离线 — 启动后可实时管理）
-  refresh_now: 立即刷新
-  reason_label: 踢出 / 封禁原因：
-  ban_duration: 封禁时长：
-  col_id: ID
-  col_name: 玩家名称
-  col_platform: 平台 ID
-  col_ip_ping: IP / 延迟
-  col_lvl_hp: 等级 / 生命
-  col_perm: 权限等级
-  col_actions: 操作
-  none_connected: 当前没有玩家在线。
-  kick: 踢出
-  ban: 封禁
-  xml_header: 持久化访问控制 (serveradmin.xml)
-  file_line: 文件：%{path}
-  save_xml: 保存 serveradmin.xml
-  tab_admins: 管理员与版主 (%{count})
-  tab_whitelist: 白名单 (%{count})
-  tab_blacklist: 封禁列表 (%{count})
-  tab_commands: 命令权限 (%{count})
-  unit:
-    minutes: 分钟
-    hours: 小时
-    days: 天
-    weeks: 周
-    months: 月
-    years: 年
-  userid_hint: 用户 ID (例如 76561198...)
-  display_name_hint: 显示名称
-  level_n: 权限等级 %{lvl}
-  add_admin: 添加管理员
-  col_platform_short: 平台
-  col_userid: 用户 ID
-  col_action: 操作
-config:
-  filter: 筛选：
-  search_hint: 搜索设置...
-  save: 保存配置
-  open_xml: 打开 XML
-  import_export: 导入 / 导出  v
-  export_backup: 导出服务器备份 (.zip)...
-  export_backup_hint: 备份 serverconfig.auger.xml、serveradmin.xml 及活动模组列表（含 Nexus ID）
-  restore_backup: 恢复服务器备份 (.zip)...
-  restore_backup_hint: 从 Auger 备份 .zip 恢复配置、权限规则及模组列表
-  import_raw_xml: 导入原始配置 XML...
-  import_raw_xml_hint: 从磁盘导入独立的 serverconfig.xml
-  reset_defaults: 恢复默认
-  categories: 配置分类
-  cat:
-    identity: 服务器标识与地区
-    networking: 网络与人数槽位
-    world: 世界与存档管理
-    gameplay: 玩法、沙盒与生存
-    zombies: 丧尸、血月与战利品
-    sandbox: 沙盒选项 (V3.4+)
-    performance: 性能与动态网格
-    land_claim: 领地石与反作弊
-    admin: Telnet、网页后台与管理
-  import_map: + 导入地图...
-  import_zip: 从 .zip 压缩包...
-  import_zip_hint: 将下载的自定义地图 .zip 直接解压到 GeneratedWorlds
-  import_folder: 从地图文件夹...
-  import_folder_hint: 将已解压的地图文件夹（包含 map_info.xml）复制到 GeneratedWorlds
-  open_worlds_folder: 打开 GeneratedWorlds 文件夹
-  open_worlds_folder_hint: 在文件管理器中打开服务器的 GeneratedWorlds 目录
-  rescan_worlds: 重新扫描磁盘上的世界
-  sandbox_custom: 自定义
-  sandbox_summary: V3.4+ · %{preset} · %{count} 项覆盖
-  sandbox_inspect: 查看
-  sandbox_hide: 隐藏
-  sandbox_preset: '预设:'
-  sandbox_reset: 重置沙盒默认值
-  sandbox_all: 全部 (%{count})
-  sandbox_modified: 已修改 (%{count})
-  sandbox_cat:
-    general: 常规
-    entities: 实体与丧尸
-    world: 世界
-    resources: 资源
-    crafting: 制作
-    tasks: 任务
-    traders: 商人
-    misc: 其他
-mods:
-  tab_installed: 已安装 (%{active}/%{total})
-  tab_nexus: Nexus 模组
-  tab_catalog: 精选与网址
-  folders_menu: 文件夹  v
-  open_global_library: 打开全局模组库
-  open_server_folder: 打开服务器 Mods 目录
-  rescan_folders: 重新扫描目录
-  rescan_folders_hint: 重新扫描全局模组库和服务器 Mods 目录
-  compat_warning_badge: 兼容性警告
-  disable_eac_fix: 禁用 EAC 与跨平台联机（一键修复）
-  server_online_badge: 服务器在线
-  staged_restart_msg: 模组更改已就绪。重启服务器以加载更新后的 Mods 目录。
-  startup_load_note: 7 日杀仅在启动时加载模组。取消链接 DLL 模组前请先停止服务器，或在安装后重启。
-  restart_to_apply: 重启服务器以应用模组
-  filter_all: 全部
-  filter_updates: 有更新
-  filter_needs_client: 客户端必需
-  add_mods_menu: + 添加模组  v
-  import_archive: 导入压缩包 (.zip / .7z / .rar)...
-  import_folder: 导入已解压文件夹...
-  import_folder_hint: 包含 ModInfo.xml 的文件夹（或多个模组文件夹）
-  import_client: 从本地 7DTD 游戏客户端导入
-  browse_nexus: 浏览 Nexus 模组
-  curated_catalog_url: 精选目录 / 从网址安装
-  install_zip: 安装 .zip
-  install_zip_hint: 选择一个或多个 .zip / .7z / .rar 模组压缩包进行安装
-  compat:
-    builtin: 内置
-    builtin_desc: 官方内置模组，兼容 EAC 与跨平台联机。
-    xml: XML
-    xml_desc: XML / 配置模组，仅服务端运行，玩家无需安装。
-    assets: 资源
-    assets_desc: 包含自定义资源，玩家也必须安装。
-    dll: C# DLL
-    dll_desc: C# / Harmony 代码模组，玩家必须安装，且需关闭 EAC 与跨平台联机。
-  col_on_name: 启用  名称
-  by_author: '作者: %{author}'
-  showing_footer: 显示 %{shown} / %{total} 个模组  ·  点击行查看详情与操作
-  check_updates_hint: 检查 Nexus Mods 上已跟踪模组的更新版本
-  bundle_players: 为玩家打包
-  bundle_players_hint: 将已启用的客户端必需模组打包为单个 .zip 文件以便分享给玩家
-  bundle_players_disabled: 没有可打包的已启用客户端必需模组
-  search_hint: 搜索名称、文件夹、作者...
-  sort_label: 排序
-  sort_name: 名称
-  sort_enabled: 已启用优先
-  sort_type: 类型
-  sort_source: 来源
-  bulk_menu: 批量操作 v
-  enable_all_shown: 全部启用 (%{count})
-  disable_all_shown: 全部禁用 (%{count})
-  disable_all_hint: 禁用 DLL 模组前请先停止服务器
-scheduler:
-  title: 命令与重启定时调度
-  subtitle: 自动执行定时聊天公告、RCON 命令以及带倒计时提示的优雅重启。
-  new_btn: + 新建定时任务
-  preset_chat_btn: + 每30分钟聊天公告
-  preset_restart_btn: + 每日凌晨4点重启
-  timezone: 调度器时区：
-  current_time: '当前时间: %{time}'
-  empty_msg: 暂无定时任务。点击上方 '+ 每日凌晨4点重启'、'+ 每30分钟聊天公告' 或 '+ 新建定时任务' 添加。
-companion:
-  title: 玩家伴侣同步与连接设置
-  listening_port: 监听端口 :%{port}
-  active_dl_unlim: 当前下载：%{active}
-  active_dl_capped: 当前下载：%{active}/%{max}
-  desc: 控制运行 Auger-Client 的玩家如何连接到此主机获取模组列表并下载模组。
-  enable_api: 启用 Auger-Client 模组同步 API（即使关闭网页也生效）
-  enable_api_hint: 即使下方的 HTML 网页关闭，仍为 Auger-Client 保留 /api/v1/servers、清单与模组下载。
-  tcp_port: TCP 端口：
-  apply_port: 应用端口
-  public_mod_list: 即使设置了 ServerPassword 也允许公开模组列表与下载
-  public_mod_list_hint: 取消勾选时，Auger-Client 在查看或下载模组前需输入服务器密码。
-  allow_direct_dl: 允许玩家直接从此服务器下载模组 (Auger-Client)
-  allow_direct_dl_hint: 关闭后，Auger-Client 会引导玩家使用其 Nexus API 密钥从 Nexus Mods 获取模组。
-  bandwidth_limit: 总上传带宽限制：
-  unlimited: 不限速
-  mbps_total_cap: (总上限 %{mbps} Mbps)
-  max_concurrent: '最大并发模组下载数:'
-  max_concurrent_hint: 同时提供的最大模组压缩包数量（0 = 不限制）。超出请求将自动排队。
-  concurrent_unlimited_note: (并发传输不限)
-  concurrent_queued_note: (多余下载请求会自动排队等待，确保游戏服务器数据包不受影响)
-  web_landing_title: 网页浏览器着陆页 (http://<server_ip>:%{port}/)
-  open_web_admin: 打开网页后台
-  open_web_page: 打开网页
-  web_landing_desc: 配置玩家在浏览器中访问伴侣端口时是否提供网页，以及网页显示的内容。
-  enable_web_landing: 启用网页浏览器着陆页 (GET /)
-  enable_web_landing_hint: 取消勾选后，浏览器访问 / 将返回 404，而 Auger-Client API 接口仍正常工作。
-  enable_web_admin: 启用网页管理控制台 (/admin)
-  enable_web_admin_hint: 允许服务器管理员登录（需要 TelnetPassword 或伴侣管理密码）。即使关闭着陆页也会运行。
-  show_admin_link: 在公共着陆页 (/) 上显示“服务器管理”链接
-  welcome_msg: '欢迎消息:'
-  welcome_msg_hint: 在网页上向玩家显示的可选横幅消息...
-  discord_url: 'Discord 邀请链接:'
-  discord_url_hint: 可选，例如 https://discord.gg/yourserver
-  what_serves: '网页提供的内容:'
-  show_client_dl_btn: 显示“下载 Auger-Client 伴侣应用”按钮
-  show_mods_list: 显示已启用的服务器模组列表与 Nexus Mods 链接
-  allow_web_direct_links: 允许在网页上为非 Nexus 模组提供直接 .zip 下载链接
-  stats_title: 公共玩家统计页面 (/stats)
-  open_stats_page: 打开统计页面
-  stats_desc: 显示当前在线玩家以及所有在当前存档游玩过的玩家，包含等级、击杀、死亡、分数等信息。仅显示玩家名称 — 绝不显示 Steam/EOS ID 或 IP 地址。
-  enable_stats_page: 启用公共玩家统计页面 (/stats)
-  enable_stats_page_hint: 从当前存档的 Player/*.ttp 文件提供 /stats 和 /api/stats 数据。
-  stats_helper_label: '统计辅助模组 (AugerStats):'
-  installed_badge: 已安装
-  not_installed_badge: 未安装
-  remove_stats_helper: 移除统计辅助模组
-  remove_stats_helper_hint: 从服务器 Mods 文件夹移除 AugerStats（下次重启后生效）。
-  install_stats_helper: 安装统计辅助模组
-  install_stats_helper_hint: 安装轻量级纯服务端 C# 模组 (AugerStats)，为 /stats 记录额外实时数据（游戏阶段、游玩时间、生存天数、移动距离）。玩家无需下载。
-  shared_mods_title: 共享模组概览 — %{name}
-  shared_mods_desc: 选择每个已启用模组如何分享给连接的玩家。默认情况下，本地安装的模组直接从您的服务器下载。注意：直接从服务器分发第三方模组属于重新分发其文件；请确保您已获得模组作者的许可。
-  badge_client_req: 客户端必需
-  badge_server_only: 仅服务端
-  badge_hidden_builtin: 隐藏 / 内置
-  server_download: 服务器下载
-  nexus_id_btn: Nexus ID
-modals:
-  select_files: '选择文件 — %{mod_name} (Nexus #%{mod_id})'
-  new_server: 创建并安装新服务器实例
-  manage_servers: 管理服务器安装与实例
-  delete_instance: 移除或删除服务器实例
-  concurrent_launch: 多服务器同时启动提示
-  restore_backup: 恢复服务器备份
-wizard:
-  title: 初始服务器配置向导
-  step1: 1. 服务器标识与权限
-  step2: 2. 世界与地图生成
-  step3: 3. 难度与血月设置
-  subtitle: 在启动 7 日杀专用服务器之前请核对这些核心设置，所有设置之后均可修改。
-  next_step: 下一步 ->
-  prev_step: <- 上一步
-  save_and_start: 保存并启动服务器
-  save_config: 保存配置
-client:
-  nav:
-    home: 主页
-    server_mods: 服务器模组
-    my_mods: 我的模组
-    settings: 设置
-  sidebar:
-    server: 服务器
-    not_connected: 未连接
-    profile: 配置文件
-    not_set: 未设置
-  mod_status:
-    ready: 就绪
-    in_library: 在库中
-    update: 可更新
-    missing: 缺失
-    unavailable: 不可用
-  mod_details:
-    no_description: 未提供简介。
-    server_version: 服务器版本
-    your_version: 本地版本
-  home:
-    join_title: 加入服务器
-    join_subtitle: 输入服务器地址，Auger-Client 将自动为您配置游戏模组。
-    server_address: 服务器地址
-    server_password: 服务器密码
-    server_password_hint: 加入游戏时使用的密码
-    sync_mods: 同步模组
-    sync_mods_count: 同步模组（需下载 %{count} 个）
-    enter_address_first: 请先输入服务器 IP 或地址
-    recent: 最近连接：
-    join_footer_tip: 不知道地址？询问服主或查看服务器 Discord。您的个人模组会安全保留，可随时在“我的模组”中重新启用。
-    join_discord: 加入服务器 Discord
-    no_mods_needed: 此服务器无需在您的电脑上安装任何模组
-    mods_ready: 已就绪 %{ready} / %{required} 个模组
-    view_all_mods: 查看全部模组
-    extra_mods_off: 在此服务器游玩时将暂时关闭您的 %{count} 个本地模组（仍安全保存在库中）。
-    connect_nexus_below: 请在下方连接 Nexus Mods 以获取剩余 %{count} 个模组。
-    download_nexus_below: 请在下方从 Nexus Mods 下载剩余 %{count} 个模组。
-    mods_need_admin: 有 %{count} 个模组需要服主协助提供（见下方）。
-    check_again: 重新检查
-    check_again_hint: 重新检查电脑上的模组状态
-    change_server: 更换服务器
-    eac_off: EAC 关闭
-    eac_on: EAC 开启
-    eac_off_hint: 此服务器使用需关闭 EasyAntiCheat 的模组，点击开始游戏将自动以关闭 EAC 模式启动。
-    eac_on_hint: 此服务器开启了 EasyAntiCheat。
-    play_short: 开始游戏
-    game_not_found: 在此电脑上未找到 7 Days to Die。
-    choose_game_folder: 选择游戏目录
-    play_launch: 开始游戏：启动 7 日杀并加入服务器
-    play_eac_off_note: 将以关闭 EasyAntiCheat 模式启动游戏并自动连接。
-    play_note: 将启动游戏并自动连接服务器。
-    recheck_server_hint: 重新检查服务器模组更新
-    connect_nexus_title: 连接您的 Nexus Mods 账号
-    connect_nexus_desc: 此服务器不直接分发模组文件，有 %{count} 个模组需要从 Nexus Mods 获取（免费账号即可）。
-    nexus_step1: 打开 Nexus Mods API 密钥页面并登录（或注册免费账号）。
-    open_api_key_page: 打开 API 密钥页面
-    nexus_step2_title: 请一直滚动到该页面的最底部。
-    nexus_step2_desc: 您的个人 API 密钥位于页面最底部的文本框中。点击 Copy（如为空请先点击 Request an API key）。
-    nexus_step3: 粘贴到此处并点击连接。
-    tier_premium_title: Nexus 高级会员：
-    tier_premium_desc: 模组将全自动下载并安装。
-    tier_free_title: 免费账号：
-    tier_free_desc: 同步列表后，点击每个模组旁的下载打开网页，然后点击 'Mod Manager Download'。
-    free_nexus_title: 从 Nexus Mods 下载以下模组 (%{count})
-    free_nexus_desc: 免费账号需逐个点击下载：点击下方“下载”打开页面后，再点击 'Mod Manager Download'，Auger-Client 会自动完成安装。
-    open_again: 重新打开
-    waiting_click: 等待您的点击...
-    open_all: 全部打开 (%{count})
-    open_all_hint: 在浏览器中一次性打开所有模组页面
-    have_premium_tip: 拥有 Nexus 高级会员？在设置中绑定账号即可全自动下载。
-    cant_download_title: 无法下载 %{count} 个模组
-    cant_download_desc: 这些模组不在 Nexus Mods 上，且此服务器未开启直链下载。请联系服主获取：
-  server_mods:
-    title: 服务器模组
-    subtitle: 服务器使用的所有模组及其本地同步状态。
-    empty_title: 尚未连接到服务器
-    empty_subtitle: 请在主页输入服务器地址并点击同步模组。
-    go_home: 前往主页
-    mods_ready: 已就绪 %{ready} / %{total} 个必需模组
-    mods_ready_no_direct: 已就绪 %{ready} / %{total} 个必需模组 · 此服务器不直接分享模组文件
-    play_now: 立即游玩
-    choose_game_first: 请先在主页选择 7 Days to Die 游戏目录。
-    sync_now: 立即同步
-    filter_all: 全部必需
-    filter_needs_action: 待处理
-    filter_ready: 已就绪
-    filter_server_only: 仅服务端
-    filter_server_only_hint: 仅在服务端运行的模组，您无需下载。
-    runs_server_only: 仅在服务端运行，无需本地安装。
-    open_nexus_page: 打开 Nexus 页面
-    join_regular: 您可以直接使用原版游戏加入。
-    everything_ready: 全部模组已就绪
-    nothing_for_filter: 当前筛选条件下没有内容
-    toggle_off_hint: 暂时关闭此模组（仍保留在模组库中）
-    toggle_on_hint: 启用此模组
-    download_first_hint: 请先下载此模组
-    turn_on: 启用
-    turn_on_hint: 此模组已下载，点击为当前服务器启用。
-    download_server_hint: 从游戏服务器下载
-    download_nexus_manual_hint: 打开 Nexus Mods 页面，在页面上点击 'Mod Manager Download'。
-    download_nexus_auto_hint: 使用您的 Nexus 高级会员账号自动下载
-    unavailable_hint: 不在 Nexus Mods 上且服务器未分享文件，请联系服主。
-  my_mods:
-    title: 我的模组
-    subtitle: 您自行安装的模组（如界面或 HUD 模组），可随时启用或禁用。
-    profile_question: 希望游戏加载哪些模组？
-    profile_now: 当前：%{profile}
-    profile_server_named: 服务器模组 (%{name})
-    connect_first_hint: 请先在主页连接到服务器
-    only_my_mods: 仅我的模组
-    only_my_mods_hint: 关闭服务器模组并重新启用您自己的模组
-    vanilla: 无模组（原版）
-    vanilla_hint: 以原版游戏启动，不会删除任何文件。
-    your_mods_count: 您的模组 (%{count})
-    install_zip: + 安装模组 (.zip)
-    install_zip_hint: 将 .zip / .7z / .rar 模组安装到您的库中并启用
-    open_library: 打开模组库目录
-    open_library_hint: Auger-Client 下载的所有模组都保存在这里
-    empty_title: 添加您自己的模组
-    empty_subtitle: 点击“+ 安装模组 (.zip)”添加您自行下载的模组（如界面或 HUD 模组）。
-    kept_on_sync: 同步时保留
-    local_only: 仅本地
-    toggle_off_hint: 关闭（保留在模组库中）
-    toggle_on_hint: 开启（并在同步服务器时保持启用）
-    confirm_delete: 确认删除
-    delete_from_library: 从库中删除
-  settings:
-    title: 设置
-    subtitle: 游戏安装目录、模组库、Nexus 账号与语言偏好。
-    folders_title: 游戏目录
-    folders_desc: 大多数情况下会自动识别，仅当游戏安装在非默认位置时需要手动更改。
-    mods_folder: Mods 文件夹
-    game_folder: 游戏安装目录
-    game_not_found: 未找到。请选择 7 Days to Die 安装目录。
-    nexus_title: Nexus Mods 账号
-    nexus_desc: 可选。仅在服务器不直接分享模组文件，或使用 Nexus 高级会员自动下载时需要。
-    api_key_label: 个人 API 密钥
-    api_key_hint: 粘贴您的个人 API 密钥
-    get_api_key: 获取 API 密钥
-    scroll_bottom: （滚动到该页面最底部）
-    nxm_links: Nexus 下载链接
-    nxm_handled_by_client: 由 Auger-Client 处理
-    nxm_handled_by_other: 由其他应用处理
-    use_auger_client: 使用 Auger-Client
-    use_auger_client_hint: 让 Auger-Client 接管 Nexus Mods 的 'Mod Manager Download' (nxm://) 链接
-    nxm_claimed: Auger-Client 现已接管 Nexus 'Mod Manager Download' 点击。
-    restore_nxm: 恢复为原应用
-    restore_nxm_hint: 恢复之前的 nxm:// 处理程序：%{prev}
-    nxm_restored: 已恢复为您之前的模组管理器处理 Nexus 下载。
-    saved_servers: 已保存的服务器
-    saved_servers_empty: 您同步过的服务器会显示在这里。
-    sync_server_hint: 连接并同步此服务器的模组
-    last_synced: '%{addr} · 上次同步 %{ts}'
-    removed_server: 已从已保存服务器中移除 '%{name}'。
-settings:
-  title: 设置
-  language:
-    section: 语言
-    label: 界面语言
-    description: 选择 Auger 的显示语言，更改会立即生效。
-web:
-  title: Auger 伴侣模组同步
-  online: 在线
-  offline: 离线
-  eac_off_required: 需关闭 EAC
-  eac_enabled: 已启用 EAC
-  password_protected: 此服务器受密码保护。请在 <strong>Auger-Client</strong> 中输入服务器密码以查看并同步模组。
-  no_mods: 当前无自定义模组（原版）。
-  required_mods: 客户端必需模组
-  direct_download: 直接下载 (.zip)
-  sync_via_client: 通过 Auger-Client 同步
-  server_only_mods: 仅服务端模组（无需下载）
-  game_port: 游戏端口
-  branch: 分支
-  default_welcome: 此服务器运行自定义 7 日杀模组。使用 <strong>Auger-Client</strong> 一键自动安装，或查看下方完整列表。
-  dl_title: 加入服务器所需模组
-  dl_pill: 一键同步工具
-  dl_desc: 此服务器需要自定义模组才能加入。下载 <strong>Auger-Client</strong> 自动下载并安装所需模组到您的游戏目录，并使用正确设置启动游戏。
-  dl_github: 从 GitHub 下载
-  dl_github_sub: 直接下载 ZIP &bull; Windows &amp; Linux
-  dl_nexus: 从 Nexus Mods 下载
-  dl_nexus_sub: Nexus Mods 官方页面
-  player_stats: 玩家统计
-  join_discord: 加入 Discord
-  server_admin: 服务器管理
-cli:
-  error_instance_not_found: '[错误] 未找到服务器实例 ''%{target}''。'
-  status_header: Auger v%{version} — 状态
-  status_folder: 服务器目录
-  status_installed: '已安装    '
-  status_running: '运行状态  '
-  status_branch: '当前分支  '
-  status_installed_build: 已安装版本
-  status_remote_build: '远程版本  '
-  status_update_ready: '可更新    '
-  status_auger_update: Auger 更新
-  val_yes: 是
-  val_no: 否
-  unknown: 未知
-  unreachable: 无法连接
-schema:
-  ServerName:
-    label: 服务器名称
-    desc: 在 7 Days to Die 服务器浏览器中显示的公开名称。
-  ServerDescription:
-    label: 服务器描述
-    desc: 玩家在浏览器中查看服务器时显示的简短摘要。
-  ServerWebsiteURL:
-    label: 网站 / Discord 链接
-    desc: 社区网站或 Discord 邀请链接（可选）。
-  ServerPassword:
-    label: 服务器密码
-    desc: 玩家加入所需的密码。留空则为公开服务器。
-  ServerLoginConfirmationText:
-    label: 登录确认提示
-    desc: 若设置，玩家在加入前会看到包含此消息的规则对话框。
-  Region:
-    label: 服务器地区
-    desc: 在服务器浏览器筛选器中公布的地理区域。
-  Language:
-    label: 主要语言
-    desc: 服务器上主要使用语言的英文名称（例如 English、German）。
-  ServerPort:
-    label: 服务器端口
-    desc: UDP 游戏端口（建议保持在 26900-26905 或 27015-27020 以便局域网发现）。
-  ServerIP:
-    label: 绑定 IP 地址（可选）
-    desc: 要绑定的特定本地网络 IP 地址（留空则监听所有接口）。
-  ServerVisibility:
-    label: 服务器可见性
-    desc: 控制服务器是否在浏览器中公开列出。
-  ServerDisabledNetworkProtocols:
-    label: 禁用的网络协议
-    desc: 要禁用的网络协议（直接端口转发时请禁用 SteamNetworking）。
-  ServerMaxWorldTransferSpeedKiBs:
-    label: 最大世界传输速度 (KiB/s)
-    desc: 向新客户端传输世界数据的最大速度（KiB/s，最高约 1300）。
-  ServerMaxPlayerCount:
-    label: 最大玩家数
-    desc: 允许同时在线的最大玩家人数。
-  ServerReservedSlots:
-    label: 保留槽位
-    desc: 在最大玩家数中，仅限特定权限玩家使用的槽位数量。
-  ServerReservedSlotsPermission:
-    label: 保留槽位权限等级
-    desc: 使用上述保留槽位所需的权限等级。
-  ServerAdminSlots:
-    label: 额外管理员槽位
-    desc: 即使服务器已达最大玩家数，仍可加入的管理员人数。
-  ServerAdminSlotsPermission:
-    label: 管理员槽位权限等级
-    desc: 使用上述额外管理员槽位所需的权限等级。
-  ServerAllowCrossplay:
-    label: 允许跨平台联机
-    desc: 启用跨平台联机（要求 EACEnabled=true、IgnoreEOSSanctions=false 且槽位 <=8）。
-  ServerEACPeerToPeer:
-    label: EAC 点对点验证
-    desc: 在已连接客户端之间启用 EasyAntiCheat 点对点验证。
-  GameWorld:
-    label: 游戏世界 / 自定义地图
-    desc: 选择内置 Navezgane、随机生成 (RWG)、预设 Pregen 地图或 GeneratedWorlds / Data/Worlds 中的自定义地图。
-  WorldGenSeed:
-    label: RWG 世界种子
-    desc: 当 GameWorld = RWG 时，用于生成新世界的种子。
-  WorldGenSize:
-    label: RWG 地图尺寸 (px)
-    desc: RWG 世界的地图尺寸（官方支持：6144、8192、10240）。
-  GameName:
-    label: 存档名称
-    desc: 存档文件夹名称及装饰种子（允许字符：[A-Za-z0-9_-. ]）。
-  GameMode:
-    label: 游戏模式
-    desc: 主要游戏模式 (GameModeSurvival)。
-  UserDataFolder:
-    label: UserData 文件夹（世界、存档与管理员 XML）
-    desc: 存放存档、生成世界与 serveradmin.xml 的目录（默认为服务器安装目录）。
-  MaxChunkAge:
-    label: 区块重置天数 (天)
-    desc: 未访问/无领地区块重置前的游戏内天数（-1 禁用重置）。
-  SaveDataLimit:
-    label: 存档容量限制 (MB)
-    desc: 每个存档的最大磁盘空间（MB，-1 不限制）。
-  SandboxCode:
-    label: 沙盒难度与规则代码
-    desc: V3.4+ 沙盒选项代码（可从客户端 新建游戏 -> 沙盒选项 复制）。默认 AAAJABJACJADJARFBNC = 冒险者。
-  GameDifficulty:
-    label: 游戏难度
-    desc: 整体战斗难度（0=拾荒者，1=冒险者，2=游牧民，3=战士，4=生存者，5=疯狂）。
-  XPMultiplier:
-    label: 经验获取倍率 (%)
-    desc: 经验获取倍率百分比（100 = 正常）。
-  DayNightLength:
-    label: 24小时昼夜循环 (现实分钟)
-    desc: 游戏中每 24 小时对应的现实分钟数（默认 60）。
-  DayLightLength:
-    label: 游戏内白昼时长 (小时)
-    desc: 每个 24 小时游戏日中的白昼小时数（默认 18 小时：04:00 至 22:00；0 = 永夜，24 = 永昼）。
-  DeathPenalty:
-    label: 死亡惩罚
-    desc: 玩家死亡时施加的惩罚。
-  DropOnDeath:
-    label: 死亡掉落物品
-    desc: 玩家死亡时掉落哪些物品。
-  DropOnQuit:
-    label: 断线掉落物品
-    desc: 玩家退出游戏时掉落哪些物品。
-  BiomeProgression:
-    label: 生态群落进度危害
-    desc: 需要进度徽章/装备才能在更危险的生态群落中生存。
-  StormFreq:
-    label: 生态群落风暴频率 (%)
-    desc: 严重生态群落风暴的频率百分比（0 = 禁用，100 = 默认）。
-  QuestProgressionDailyLimit:
-    label: 每日商人任务上限
-    desc: 每天计入等级进度的商人任务上限（-1 = 无限制）。
-  JarRefund:
-    label: 空玻璃罐回收率 (%)
-    desc: 饮用后回收空玻璃罐的概率百分比（默认 60%）。
-  PlayerKillingMode:
-    label: PvP / 玩家击杀模式
-    desc: 控制友军伤害与 PvP 伤害规则。
-  PartySharedKillRange:
-    label: 队伍共享经验范围 (米)
-    desc: 队友之间共享击杀丧尸经验与任务进度的距离。
-  ShowFriendPlayerOnMap:
-    label: 在地图上显示好友
-    desc: 盟友玩家是否在指南针和地图上可见。
-  PlayerSafeZoneLevel:
-    label: 新手安全区等级
-    desc: 达到或低于此等级的玩家生成时会创建安全区（无敌人）。
-  PlayerSafeZoneHours:
-    label: 新手安全区时长 (小时)
-    desc: 新手安全区存在的游戏世界时间小时数。
-  BedrollDeadZoneSize:
-    label: 睡袋禁刷怪半径
-    desc: 激活的睡袋周围不会刷新丧尸的方形半径。
-  BedrollExpiryTime:
-    label: 睡袋过期时间 (现实天数)
-    desc: 所有者最后在线后睡袋保持有效的现实天数。
-  AllowSpawnNearFriend:
-    label: 允许在好友附近出生
-    desc: 首次加入的新玩家是否可以在好友附近出生。
-  AllowSpawnNearBackpack:
-    label: 允许在掉落背包附近重生
-    desc: 玩家死亡后是否可以选择在掉落的背包附近重生。
-  CameraRestrictionMode:
-    label: 视角限制模式
-    desc: 限制第一人称或第三人称视角。
-  PersistentPlayerProfiles:
-    label: 持久化玩家档案
-    desc: 启用后，玩家必须始终使用上次使用的角色档案加入。
-  BuildCreate:
-    label: 建造 / 创造作弊模式
-    desc: 全局启用建造/创造作弊模式。
-  CreativeMenuEnabled:
-    label: 启用创造菜单
-    desc: 允许所有玩家访问游戏内创造物品菜单。
-  TwitchServerPermission:
-    label: Twitch 集成权限等级
-    desc: 在服务器上使用 Twitch 集成所需的权限等级。
-  TwitchBloodMoonAllowed:
-    label: 血月期间允许 Twitch
-    desc: 血月尸潮期间是否允许 Twitch 集成操作。
-  EnemySpawnMode:
-    label: 启用敌人生成
-    desc: 启用或禁用全世界的丧尸敌人生成。
-  EnemyDifficulty:
-    label: 狂暴敌人模式
-    desc: 控制普通丧尸是以常规还是狂暴状态生成。
-  ZombieFeralSense:
-    label: 丧尸狂暴感知
-    desc: 丧尸在白天、夜晚或全天拥有增强的侦测范围。
-  AISmellMode:
-    label: 丧尸生肉气味敏感度
-    desc: 控制丧尸对携带生肉玩家的侦测与追踪积极度。
-  ZombieMove:
-    label: 丧尸白天移动速度
-    desc: 普通丧尸在白天的移动速度。
-  ZombieMoveNight:
-    label: 丧尸夜晚移动速度
-    desc: 普通丧尸在夜晚的移动速度。
-  ZombieFeralMove:
-    label: 狂暴丧尸移动速度
-    desc: 狂暴丧尸的移动速度。
-  ZombieBMMove:
-    label: 血月丧尸移动速度
-    desc: 血月尸潮丧尸的移动速度。
-  BloodMoonFrequency:
-    label: 血月间隔 (天)
-    desc: 两次血月尸潮之间的游戏天数（0 = 禁用血月）。
-  BloodMoonRange:
-    label: 血月随机浮动 (天)
-    desc: 在 BloodMoonFrequency 基础上增加的随机天数偏差（0 = 精确间隔）。
-  BloodMoonWarning:
-    label: 血月警告小时
-    desc: 血月当天日期计数器变红的游戏内小时（-1 = 从不）。
-  BloodMoonEnemyCount:
-    label: 血月每名玩家丧尸数
-    desc: 血月期间每位玩家同时存活的最大丧尸数量（4 - 64）。
-  BlockDamagePlayer:
-    label: 玩家方块伤害 (%)
-    desc: 玩家对方块造成伤害的倍率百分比（100 = 正常）。
-  BlockDamageAI:
-    label: 丧尸方块伤害 (%)
-    desc: 丧尸对方块造成伤害的倍率百分比（100 = 正常）。
-  BlockDamageAIBM:
-    label: 血月丧尸方块伤害 (%)
-    desc: 血月期间丧尸对方块造成伤害的倍率百分比（100 = 正常）。
-  LootAbundance:
-    label: 战利品丰度 (%)
-    desc: 战利品数量的百分比倍率（100 = 正常）。
-  LootRespawnDays:
-    label: 战利品刷新周期 (天)
-    desc: 搜刮过的容器重新刷新所需游戏天数（-1 或 0 = 永不刷新）。
-  AirDropFrequency:
-    label: 空投补给频率 (天)
-    desc: 补给飞机投递空投的间隔游戏天数（0 = 禁用，默认 3）。
-  AirDropMarker:
-    label: 在地图上标记空投
-    desc: 空投箱落地时在地图和指南针上标记其位置。
-  MaxSpawnedZombies:
-    label: 全局最大丧尸生成数
-    desc: 全地图同时活跃的丧尸全局上限（超过 80 会显著增加 CPU 负载）。
-  MaxSpawnedAnimals:
-    label: 全局最大动物生成数
-    desc: 全地图同时活跃的野生动物全局上限。
-  ServerMaxAllowedViewDistance:
-    label: 最大允许视距
-    desc: 客户端可请求的最大视距（6 - 12）。
-  MaxQueuedMeshLayers:
-    label: 最大排队网格层数
-    desc: 网格生成期间可排队的最大区块网格层数。
-  MaxUncoveredMapChunksPerPlayer:
-    label: 每位玩家最大探索地图区块
-    desc: 每位玩家可解锁的地图区块上限（默认 131072 = 32 km²）。
-  DynamicMeshEnabled:
-    label: 启用动态网格
-    desc: 启用远距离动态网格（Dynamic Mesh）渲染系统。
-  DynamicMeshLandClaimOnly:
-    label: 仅在领地石内启用动态网格
-    desc: 将动态网格更新限制在玩家领地石范围内。
-  DynamicMeshLandClaimBuffer:
-    label: 动态网格领地缓冲半径
-    desc: 动态网格的领地石区块缓冲半径。
-  DynamicMeshMaxItemCache:
-    label: 动态网格最大项目缓存
-    desc: 可同时处理的动态网格项目数量。
-  DynamicMeshMaxRegionCache:
-    label: 动态网格最大区域缓存
-    desc: 内存中可同时缓存的动态网格区域数量。
-  DynamicMeshDistance:
-    label: 动态网格视距 (米)
-    desc: 渲染动态网格的最大距离（米，默认 1000）。
-  DynamicMeshUseImposters:
-    label: 动态网格使用远景替代模型
-    desc: 与动态网格一起使用远距离 POI 替代模型。
-  LandClaimCount:
-    label: 每位玩家最大领地石数量
-    desc: 每位玩家允许激活的最大领地石数量。
-  LandClaimSize:
-    label: 领地保护尺寸 (方块)
-    desc: 单个领地石所保护的区域边长（方块）。
-  LandClaimDeadZone:
-    label: 领地隔离区距离 (方块)
-    desc: 非盟友领地石之间的最小距离（方块）。
-  LandClaimExpiryTime:
-    label: 领地过期时间 (现实天数)
-    desc: 玩家离线后其领地石过期失效前的现实天数。
-  LandClaimDecayMode:
-    label: 领地衰减模式
-    desc: 控制离线玩家领地的保护强度如何随时间衰减。
-  LandClaimOnlineDurabilityModifier:
-    label: 在线时领地硬度倍率
-    desc: 所有者在线时受保护领地方块的硬度倍率（0 = 无限耐久）。
-  LandClaimOfflineDurabilityModifier:
-    label: 离线时领地硬度倍率
-    desc: 所有者离线时受保护领地方块的硬度倍率（0 = 无限耐久）。
-  LandClaimOfflineDelay:
-    label: 离线保护切换延迟 (分钟)
-    desc: 玩家登出后领地硬度从在线切换为离线保护的延迟分钟数。
-  EACEnabled:
-    label: Easy Anti-Cheat (EAC)
-    desc: 启用或禁用 EasyAntiCheat 反作弊。
-  IgnoreEOSSanctions:
-    label: 忽略 EOS 封禁制裁
-    desc: 允许玩家加入时忽略 Epic Online Services 制裁状态。
-  TelnetEnabled:
-    label: 启用 Telnet 管理
-    desc: Auger 需要此项以实现安全保存世界停止及实时踢出/封禁玩家。
-  TelnetPort:
-    label: Telnet 端口
-    desc: 用于 Telnet 管理的 TCP 端口。
-  TelnetPassword:
-    label: Telnet 密码
-    desc: 连接服务器 Telnet 端口所需的验证密码。
-  TelnetFailedLoginLimit:
-    label: Telnet 登录失败上限
-    desc: 单个远程客户端在被封锁前允许的密码错误次数。
-  TelnetFailedLoginsBlocktime:
-    label: Telnet 失败封锁时长 (秒)
-    desc: Telnet 暴力破解封锁持续的秒数。
-  TerminalWindowEnabled:
-    label: 启用终端弹窗
-    desc: 在 Windows 上显示独立的 Unity 终端弹窗（由 Auger 管理时请保持禁用，以免关闭弹窗导致服务器退出）。
-  WebDashboardEnabled:
-    label: 启用网页仪表盘
-    desc: 启用或禁用游戏内置网页仪表盘。
-  WebDashboardPort:
-    label: 网页仪表盘端口
-    desc: 内置网页仪表盘的监听端口。
-  WebDashboardUrl:
-    label: 网页仪表盘外部 URL
-    desc: 可选的外部反向代理 URL（例如 https://panel.example.com:1234/）。
-  EnableMapRendering:
-    label: 启用地图瓦片渲染
-    desc: 在探索时渲染地图瓦片图像（用于网页仪表盘地图视图）。
-  HideCommandExecutionLog:
-    label: 隐藏命令执行日志
-    desc: 0 = 全部显示，1 = 对 Telnet/Web 隐藏，2 = 也对客户端隐藏，3 = 全部隐藏。
-  AdminFileName:
-    label: 管理员 XML 文件名
-    desc: UserDataFolder/Saves 内的服务器管理员 XML 文件名（仅限纯文件名，例如 serveradmin.xml；7DTD v3.4+ 拒绝 ../ 相对路径）。
-i18n:
-  download_pack_header: '下载语言包:'
-  downloading: 正在下载 %{code}...
-  open_locales_folder: 📂 打开语言包目录
-  export_template: 📄 导出翻译模板
-  reload_translations: 🔄 重新加载翻译
-  update_packs: ⬆ 更新已安装语言包
-  pack_installed_toast: '已安装语言包: %{name}'
-  pack_download_failed: '下载 %{code} 语言包失败: %{err}'
-  packs_updated_toast: 已更新 %{count} 个语言包。
-  packs_update_failed: '语言包更新失败: %{err}'
-  template_exported_toast: '已导出翻译模板: %{path}'
-  reloaded_toast: 已重新加载 %{count} 个外部语言包。
+# ==============================================================================
+# Auger & Auger-Client - 简体中文 (Chinese) Language Pack
+# ==============================================================================
+# Instructions for Translators:
+# 1. Edit any quoted string below to improve or customize the translation.
+# 2. Keep variables like %{count}, %{name}, %{shown}, %{time} intact.
+# 3. Keep double quotes around your text.
+# 4. Save into %LOCALAPPDATA%\Auger\locales\ and click 'Reload Translations'.
+# ==============================================================================
+
+_locale_code: "zh-CN"
+_locale_name: "简体中文 (Chinese)"
+
+# ==============================================================================
+# Section: 7DTD Server Configuration (214 strings)
+# ==============================================================================
+
+# English: "Controls how aggressively zombies detect and move toward players carrying raw meat."
+schema.AISmellMode.desc: "控制丧尸对携带生肉玩家的侦测与追踪积极度。"
+
+# English: "Zombie Meat Smell Sensitivity"
+schema.AISmellMode.label: "丧尸生肉气味敏感度"
+
+# English: "Server admin XML filename inside UserDataFolder/Saves (plain filename only, e.g. serveradmin.xml; relative paths like ../ are rejected by 7DTD v3.4+)."
+schema.AdminFileName.desc: "UserDataFolder/Saves 内的服务器管理员 XML 文件名（仅限纯文件名，例如 serveradmin.xml；7DTD v3.4+ 拒绝 ../ 相对路径）。"
+
+# English: "Admin XML Filename"
+schema.AdminFileName.label: "管理员 XML 文件名"
+
+# English: "In-game days between supply plane air drops (0 = disabled, default 3)."
+schema.AirDropFrequency.desc: "补给飞机投递空投的间隔游戏天数（0 = 禁用，默认 3）。"
+
+# English: "Air Drop Frequency (Days)"
+schema.AirDropFrequency.label: "空投补给频率 (天)"
+
+# English: "Mark supply crates on the map and compass when dropped."
+schema.AirDropMarker.desc: "空投箱落地时在地图和指南针上标记其位置。"
+
+# English: "Show Air Drop Marker on Map"
+schema.AirDropMarker.label: "在地图上标记空投"
+
+# English: "Whether players can choose to respawn near their dropped backpack after death."
+schema.AllowSpawnNearBackpack.desc: "玩家死亡后是否可以选择在掉落的背包附近重生。"
+
+# English: "Allow Respawn Near Dropped Backpack"
+schema.AllowSpawnNearBackpack.label: "允许在掉落背包附近重生"
+
+# English: "Whether new players joining for the first time can spawn near a friend."
+schema.AllowSpawnNearFriend.desc: "首次加入的新玩家是否可以在好友附近出生。"
+
+# English: "Allow Spawn Near Friend"
+schema.AllowSpawnNearFriend.label: "允许在好友附近出生"
+
+# English: "Box radius around an active bedroll where zombies will not spawn."
+schema.BedrollDeadZoneSize.desc: "激活的睡袋周围不会刷新丧尸的方形半径。"
+
+# English: "Bedroll Dead Zone Radius"
+schema.BedrollDeadZoneSize.label: "睡袋禁刷怪半径"
+
+# English: "Real-world days a bedroll stays active after its owner was last online."
+schema.BedrollExpiryTime.desc: "所有者最后在线后睡袋保持有效的现实天数。"
+
+# English: "Bedroll Expiry (Real Days)"
+schema.BedrollExpiryTime.label: "睡袋过期时间 (现实天数)"
+
+# English: "Requires progression badges/gear to survive harsher biomes."
+schema.BiomeProgression.desc: "需要进度徽章/装备才能在更危险的生态群落中生存。"
+
+# English: "Biome Progression Hazard"
+schema.BiomeProgression.label: "生态群落进度危害"
+
+# English: "Multiplier in percent for damage dealt by zombies to blocks (100 = normal)."
+schema.BlockDamageAI.desc: "丧尸对方块造成伤害的倍率百分比（100 = 正常）。"
+
+# English: "Zombie Block Damage (%)"
+schema.BlockDamageAI.label: "丧尸方块伤害 (%)"
+
+# English: "Multiplier in percent for damage dealt by zombies to blocks during Blood Moons."
+schema.BlockDamageAIBM.desc: "血月期间丧尸对方块造成伤害的倍率百分比（100 = 正常）。"
+
+# English: "Blood Moon Zombie Block Damage (%)"
+schema.BlockDamageAIBM.label: "血月丧尸方块伤害 (%)"
+
+# English: "Multiplier in percent for damage dealt by players to blocks (100 = normal)."
+schema.BlockDamagePlayer.desc: "玩家对方块造成伤害的倍率百分比（100 = 正常）。"
+
+# English: "Player Block Damage (%)"
+schema.BlockDamagePlayer.label: "玩家方块伤害 (%)"
+
+# English: "Max simultaneous Blood Moon zombies alive per player (4 - 64)."
+schema.BloodMoonEnemyCount.desc: "血月期间每位玩家同时存活的最大丧尸数量（4 - 64）。"
+
+# English: "Blood Moon Zombies Per Player"
+schema.BloodMoonEnemyCount.label: "血月每名玩家丧尸数"
+
+# English: "In-game days between Blood Moon hordes (0 = disable Blood Moons)."
+schema.BloodMoonFrequency.desc: "两次血月尸潮之间的游戏天数（0 = 禁用血月）。"
+
+# English: "Blood Moon Frequency (Days)"
+schema.BloodMoonFrequency.label: "血月间隔 (天)"
+
+# English: "Random deviation in days added to BloodMoonFrequency (0 = exact interval)."
+schema.BloodMoonRange.desc: "在 BloodMoonFrequency 基础上增加的随机天数偏差（0 = 精确间隔）。"
+
+# English: "Blood Moon Random Range (Days)"
+schema.BloodMoonRange.label: "血月随机浮动 (天)"
+
+# English: "In-game hour when the day counter turns red on Blood Moon day (-1 = never)."
+schema.BloodMoonWarning.desc: "血月当天日期计数器变红的游戏内小时（-1 = 从不）。"
+
+# English: "Blood Moon Warning Hour"
+schema.BloodMoonWarning.label: "血月警告小时"
+
+# English: "Enable Build/Create cheat mode globally."
+schema.BuildCreate.desc: "全局启用建造/创造作弊模式。"
+
+# English: "Build / Create Cheat Mode"
+schema.BuildCreate.label: "建造 / 创造作弊模式"
+
+# English: "Restricts first-person vs third-person camera perspectives."
+schema.CameraRestrictionMode.desc: "限制第一人称或第三人称视角。"
+
+# English: "Camera Restriction Mode"
+schema.CameraRestrictionMode.label: "视角限制模式"
+
+# English: "Grant all players access to the in-game Creative item menu."
+schema.CreativeMenuEnabled.desc: "允许所有玩家访问游戏内创造物品菜单。"
+
+# English: "Creative Menu Enabled"
+schema.CreativeMenuEnabled.label: "启用创造菜单"
+
+# English: "In-game hours of daylight per 24-hour day (default 18 hours: 04:00 to 22:00; 0 = always night, 24 = always day)."
+schema.DayLightLength.desc: "每个 24 小时游戏日中的白昼小时数（默认 18 小时：04:00 至 22:00；0 = 永夜，24 = 永昼）。"
+
+# English: "In-Game Daylight Hours"
+schema.DayLightLength.label: "游戏内白昼时长 (小时)"
+
+# English: "Real-world minutes per in-game 24-hour day cycle (default 60)."
+schema.DayNightLength.desc: "游戏中每 24 小时对应的现实分钟数（默认 60）。"
+
+# English: "24-Hour Day Cycle (Real Minutes)"
+schema.DayNightLength.label: "24小时昼夜循环 (现实分钟)"
+
+# English: "Penalty applied to a player upon dying."
+schema.DeathPenalty.desc: "玩家死亡时施加的惩罚。"
+
+# English: "Death Penalty"
+schema.DeathPenalty.label: "死亡惩罚"
+
+# English: "What items a player drops when they die."
+schema.DropOnDeath.desc: "玩家死亡时掉落哪些物品。"
+
+# English: "Drop Items on Death"
+schema.DropOnDeath.label: "死亡掉落物品"
+
+# English: "What items a player drops when logging out."
+schema.DropOnQuit.desc: "玩家退出游戏时掉落哪些物品。"
+
+# English: "Drop Items on Disconnect"
+schema.DropOnQuit.label: "断线掉落物品"
+
+# English: "Maximum distance in meters at which Dynamic Meshes are rendered (default 1000)."
+schema.DynamicMeshDistance.desc: "渲染动态网格的最大距离（米，默认 1000）。"
+
+# English: "Dynamic Mesh View Distance (Meters)"
+schema.DynamicMeshDistance.label: "动态网格视距 (米)"
+
+# English: "Enable distant Dynamic Mesh rendering system."
+schema.DynamicMeshEnabled.desc: "启用远距离动态网格（Dynamic Mesh）渲染系统。"
+
+# English: "Dynamic Mesh Enabled"
+schema.DynamicMeshEnabled.label: "启用动态网格"
+
+# English: "Dynamic Mesh Land Claim chunk radius."
+schema.DynamicMeshLandClaimBuffer.desc: "动态网格的领地石区块缓冲半径。"
+
+# English: "Dynamic Mesh Land Claim Buffer"
+schema.DynamicMeshLandClaimBuffer.label: "动态网格领地缓冲半径"
+
+# English: "Restrict Dynamic Mesh updates to player Land Claim areas."
+schema.DynamicMeshLandClaimOnly.desc: "将动态网格更新限制在玩家领地石范围内。"
+
+# English: "Dynamic Mesh in Land Claims Only"
+schema.DynamicMeshLandClaimOnly.label: "仅在领地石内启用动态网格"
+
+# English: "How many Dynamic Mesh items can be processed concurrently."
+schema.DynamicMeshMaxItemCache.desc: "可同时处理的动态网格项目数量。"
+
+# English: "Dynamic Mesh Max Item Cache"
+schema.DynamicMeshMaxItemCache.label: "动态网格最大项目缓存"
+
+# English: "How many Dynamic Mesh regions are cached concurrently in RAM."
+schema.DynamicMeshMaxRegionCache.desc: "内存中可同时缓存的动态网格区域数量。"
+
+# English: "Dynamic Mesh Max Region Cache"
+schema.DynamicMeshMaxRegionCache.label: "动态网格最大区域缓存"
+
+# English: "Use distant POI imposters alongside Dynamic Mesh."
+schema.DynamicMeshUseImposters.desc: "与动态网格一起使用远距离 POI 替代模型。"
+
+# English: "Dynamic Mesh Use Imposters"
+schema.DynamicMeshUseImposters.label: "动态网格使用远景替代模型"
+
+# English: "Enables/Disables EasyAntiCheat."
+schema.EACEnabled.desc: "启用或禁用 EasyAntiCheat 反作弊。"
+
+# English: "Easy Anti-Cheat (EAC)"
+schema.EACEnabled.label: "Easy Anti-Cheat (EAC)"
+
+# English: "Render map tile images while exploring (used by Web Dashboard map view)."
+schema.EnableMapRendering.desc: "在探索时渲染地图瓦片图像（用于网页仪表盘地图视图）。"
+
+# English: "Enable Map Tile Rendering"
+schema.EnableMapRendering.label: "启用地图瓦片渲染"
+
+# English: "Controls whether standard zombies spawn as normal or feral."
+schema.EnemyDifficulty.desc: "控制普通丧尸是以常规还是狂暴状态生成。"
+
+# English: "Feral Enemy Mode"
+schema.EnemyDifficulty.label: "狂暴敌人模式"
+
+# English: "Enable or disable zombie enemy spawning across the world."
+schema.EnemySpawnMode.desc: "启用或禁用全世界的丧尸敌人生成。"
+
+# English: "Enable Enemy Spawning"
+schema.EnemySpawnMode.label: "启用敌人生成"
+
+# English: "Overall combat difficulty (0 = Scavenger, 1 = Adventurer, 2 = Nomad, 3 = Warrior, 4 = Survivalist, 5 = Insane)."
+schema.GameDifficulty.desc: "整体战斗难度（0=拾荒者，1=冒险者，2=游牧民，3=战士，4=生存者，5=疯狂）。"
+
+# English: "Game Difficulty"
+schema.GameDifficulty.label: "游戏难度"
+
+# English: "Primary game mode (GameModeSurvival)."
+schema.GameMode.desc: "主要游戏模式 (GameModeSurvival)。"
+
+# English: "Game Mode"
+schema.GameMode.label: "游戏模式"
+
+# English: "Save game folder name and decoration seed (allowed: [A-Za-z0-9_-. ])."
+schema.GameName.desc: "存档文件夹名称及装饰种子（允许字符：[A-Za-z0-9_-. ]）。"
+
+# English: "Save Game Name"
+schema.GameName.label: "存档名称"
+
+# English: "Choose crafted Navezgane, Random World Generation (RWG), a shipping Pregen map, or any custom world in GeneratedWorlds / Data/Worlds."
+schema.GameWorld.desc: "选择内置 Navezgane、随机生成 (RWG)、预设 Pregen 地图或 GeneratedWorlds / Data/Worlds 中的自定义地图。"
+
+# English: "Game World / Custom Map"
+schema.GameWorld.label: "游戏世界 / 自定义地图"
+
+# English: "0 = show all, 1 = hide from Telnet/Web, 2 = also hide from clients, 3 = hide all."
+schema.HideCommandExecutionLog.desc: "0 = 全部显示，1 = 对 Telnet/Web 隐藏，2 = 也对客户端隐藏，3 = 全部隐藏。"
+
+# English: "Hide Command Execution Log"
+schema.HideCommandExecutionLog.label: "隐藏命令执行日志"
+
+# English: "Ignore Epic Online Services sanctions when allowing players to join."
+schema.IgnoreEOSSanctions.desc: "允许玩家加入时忽略 Epic Online Services 制裁状态。"
+
+# English: "Ignore EOS Sanctions"
+schema.IgnoreEOSSanctions.label: "忽略 EOS 封禁制裁"
+
+# English: "Chance in percent to recover an empty glass jar after drinking (default 60%)."
+schema.JarRefund.desc: "饮用后回收空玻璃罐的概率百分比（默认 60%）。"
+
+# English: "Empty Jar Refund Rate (%)"
+schema.JarRefund.label: "空玻璃罐回收率 (%)"
+
+# English: "Maximum allowed active Land Claim keystones per player."
+schema.LandClaimCount.desc: "每位玩家允许激活的最大领地石数量。"
+
+# English: "Max Land Claims Per Player"
+schema.LandClaimCount.label: "每位玩家最大领地石数量"
+
+# English: "Minimum distance in blocks between non-allied keystones."
+schema.LandClaimDeadZone.desc: "非盟友领地石之间的最小距离（方块）。"
+
+# English: "Land Claim Dead Zone (Blocks)"
+schema.LandClaimDeadZone.label: "领地隔离区距离 (方块)"
+
+# English: "Controls how offline players' land claims decay."
+schema.LandClaimDecayMode.desc: "控制离线玩家领地的保护强度如何随时间衰减。"
+
+# English: "Land Claim Decay Mode"
+schema.LandClaimDecayMode.label: "领地衰减模式"
+
+# English: "Real-world days a player can be offline before their claims expire."
+schema.LandClaimExpiryTime.desc: "玩家离线后其领地石过期失效前的现实天数。"
+
+# English: "Land Claim Expiry (Real Days)"
+schema.LandClaimExpiryTime.label: "领地过期时间 (现实天数)"
+
+# English: "Minutes after logout before claim hardness transitions from online to offline."
+schema.LandClaimOfflineDelay.desc: "玩家登出后领地硬度从在线切换为离线保护的延迟分钟数。"
+
+# English: "Offline Claim Transition Delay (Min)"
+schema.LandClaimOfflineDelay.label: "离线保护切换延迟 (分钟)"
+
+# English: "Protected claim block hardness multiplier when owner is offline (0 = infinite)."
+schema.LandClaimOfflineDurabilityModifier.desc: "所有者离线时受保护领地方块的硬度倍率（0 = 无限耐久）。"
+
+# English: "Offline Claim Hardness Multiplier"
+schema.LandClaimOfflineDurabilityModifier.label: "离线时领地硬度倍率"
+
+# English: "Protected claim block hardness multiplier when owner is online (0 = infinite)."
+schema.LandClaimOnlineDurabilityModifier.desc: "所有者在线时受保护领地方块的硬度倍率（0 = 无限耐久）。"
+
+# English: "Online Claim Hardness Multiplier"
+schema.LandClaimOnlineDurabilityModifier.label: "在线时领地硬度倍率"
+
+# English: "Size in blocks protected by a single keystone."
+schema.LandClaimSize.desc: "单个领地石所保护的区域边长（方块）。"
+
+# English: "Land Claim Size (Blocks)"
+schema.LandClaimSize.label: "领地保护尺寸 (方块)"
+
+# English: "English name of the primary language spoken on the server (e.g. English, German)."
+schema.Language.desc: "服务器上主要使用语言的英文名称（例如 English、German）。"
+
+# English: "Primary Language"
+schema.Language.label: "主要语言"
+
+# English: "Loot quantity multiplier in percent (100 = normal)."
+schema.LootAbundance.desc: "战利品数量的百分比倍率（100 = 正常）。"
+
+# English: "Loot Abundance (%)"
+schema.LootAbundance.label: "战利品丰度 (%)"
+
+# English: "In-game days before looted containers respawn (-1 or 0 = never respawn)."
+schema.LootRespawnDays.desc: "搜刮过的容器重新刷新所需游戏天数（-1 或 0 = 永不刷新）。"
+
+# English: "Loot Respawn Cycle (Days)"
+schema.LootRespawnDays.label: "战利品刷新周期 (天)"
+
+# English: "In-game days before unvisited/unclaimed chunks reset (-1 disables chunk reset)."
+schema.MaxChunkAge.desc: "未访问/无领地区块重置前的游戏内天数（-1 禁用重置）。"
+
+# English: "Max Chunk Age (Days)"
+schema.MaxChunkAge.label: "区块重置天数 (天)"
+
+# English: "Max chunk mesh layers enqueued during mesh generation."
+schema.MaxQueuedMeshLayers.desc: "网格生成期间可排队的最大区块网格层数。"
+
+# English: "Max Queued Mesh Layers"
+schema.MaxQueuedMeshLayers.label: "最大排队网格层数"
+
+# English: "Global cap on active wildlife across the world."
+schema.MaxSpawnedAnimals.desc: "全地图同时活跃的野生动物全局上限。"
+
+# English: "Max Spawned Animals (Global)"
+schema.MaxSpawnedAnimals.label: "全局最大动物生成数"
+
+# English: "Global cap on active zombies across the world (values > 80 significantly impact CPU)."
+schema.MaxSpawnedZombies.desc: "全地图同时活跃的丧尸全局上限（超过 80 会显著增加 CPU 负载）。"
+
+# English: "Max Spawned Zombies (Global)"
+schema.MaxSpawnedZombies.label: "全局最大丧尸生成数"
+
+# English: "Max map chunks uncovered per player (default 131072 = 32 km²)."
+schema.MaxUncoveredMapChunksPerPlayer.desc: "每位玩家可解锁的地图区块上限（默认 131072 = 32 km²）。"
+
+# English: "Max Uncovered Map Chunks / Player"
+schema.MaxUncoveredMapChunksPerPlayer.label: "每位玩家最大探索地图区块"
+
+# English: "Distance within which party members share zombie kill XP and quest credit."
+schema.PartySharedKillRange.desc: "队友之间共享击杀丧尸经验与任务进度的距离。"
+
+# English: "Party Shared XP Range (Meters)"
+schema.PartySharedKillRange.label: "队伍共享经验范围 (米)"
+
+# English: "If enabled, players must always join with the last profile they used."
+schema.PersistentPlayerProfiles.desc: "启用后，玩家必须始终使用上次使用的角色档案加入。"
+
+# English: "Persistent Player Profiles"
+schema.PersistentPlayerProfiles.label: "持久化玩家档案"
+
+# English: "Controls friendly fire and PvP damage rules."
+schema.PlayerKillingMode.desc: "控制友军伤害与 PvP 伤害规则。"
+
+# English: "PvP / Player Killing Mode"
+schema.PlayerKillingMode.label: "PvP / 玩家击杀模式"
+
+# English: "Hours in world time that the new-player safe zone exists."
+schema.PlayerSafeZoneHours.desc: "新手安全区存在的游戏世界时间小时数。"
+
+# English: "New Player Safe Zone Hours"
+schema.PlayerSafeZoneHours.label: "新手安全区时长 (小时)"
+
+# English: "Players at or below this level create a safe zone (no enemies) when spawned."
+schema.PlayerSafeZoneLevel.desc: "达到或低于此等级的玩家生成时会创建安全区（无敌人）。"
+
+# English: "New Player Safe Zone Level"
+schema.PlayerSafeZoneLevel.label: "新手安全区等级"
+
+# English: "Max trader quests per day that count toward tier progression (-1 = unlimited)."
+schema.QuestProgressionDailyLimit.desc: "每天计入等级进度的商人任务上限（-1 = 无限制）。"
+
+# English: "Daily Trader Quest Limit"
+schema.QuestProgressionDailyLimit.label: "每日商人任务上限"
+
+# English: "Geographic region announced in the server browser filter."
+schema.Region.desc: "在服务器浏览器筛选器中公布的地理区域。"
+
+# English: "Server Region"
+schema.Region.label: "服务器地区"
+
+# English: "V3.4+ Sandbox options code (copy from New Game -> Sandbox Options in client). Default AAAJABJACJADJARFBNC = Adventurer."
+schema.SandboxCode.desc: "V3.4+ 沙盒选项代码（可从客户端 新建游戏 -> 沙盒选项 复制）。默认 AAAJABJACJADJARFBNC = 冒险者。"
+
+# English: "Sandbox Difficulty & Rules Code"
+schema.SandboxCode.label: "沙盒难度与规则代码"
+
+# English: "Max disk space in MB per saved game (-1 disables limit)."
+schema.SaveDataLimit.desc: "每个存档的最大磁盘空间（MB，-1 不限制）。"
+
+# English: "Save Data Limit (MB)"
+schema.SaveDataLimit.label: "存档容量限制 (MB)"
+
+# English: "How many admins can still join even if the server has reached MaxPlayers."
+schema.ServerAdminSlots.desc: "即使服务器已达最大玩家数，仍可加入的管理员人数。"
+
+# English: "Extra Admin Slots"
+schema.ServerAdminSlots.label: "额外管理员槽位"
+
+# English: "Required permission level to use extra admin slots above."
+schema.ServerAdminSlotsPermission.desc: "使用上述额外管理员槽位所需的权限等级。"
+
+# English: "Admin Slots Permission"
+schema.ServerAdminSlotsPermission.label: "管理员槽位权限等级"
+
+# English: "Enables crossplay (requires EACEnabled=true, IgnoreEOSSanctions=false, and <=8 slots)."
+schema.ServerAllowCrossplay.desc: "启用跨平台联机（要求 EACEnabled=true、IgnoreEOSSanctions=false 且槽位 <=8）。"
+
+# English: "Allow Crossplay"
+schema.ServerAllowCrossplay.label: "允许跨平台联机"
+
+# English: "Short summary shown to players inspecting your server in the browser."
+schema.ServerDescription.desc: "玩家在浏览器中查看服务器时显示的简短摘要。"
+
+# English: "Server Description"
+schema.ServerDescription.label: "服务器描述"
+
+# English: "Networking protocols to disable (disable SteamNetworking when port-forwarding directly)."
+schema.ServerDisabledNetworkProtocols.desc: "要禁用的网络协议（直接端口转发时请禁用 SteamNetworking）。"
+
+# English: "Disabled Network Protocols"
+schema.ServerDisabledNetworkProtocols.label: "禁用的网络协议"
+
+# English: "Enables EasyAntiCheat peer-to-peer verification between connected clients."
+schema.ServerEACPeerToPeer.desc: "在已连接客户端之间启用 EasyAntiCheat 点对点验证。"
+
+# English: "EAC Peer-to-Peer Verification"
+schema.ServerEACPeerToPeer.label: "EAC 点对点验证"
+
+# English: "Specific local network IP address to bind to (leave empty to listen on all interfaces)."
+schema.ServerIP.desc: "要绑定的特定本地网络 IP 地址（留空则监听所有接口）。"
+
+# English: "Bind IP Address (Optional)"
+schema.ServerIP.label: "绑定 IP 地址（可选）"
+
+# English: "If set, players see a rules dialog with this message before joining."
+schema.ServerLoginConfirmationText.desc: "若设置，玩家在加入前会看到包含此消息的规则对话框。"
+
+# English: "Login Confirmation Prompt"
+schema.ServerLoginConfirmationText.label: "登录确认提示"
+
+# English: "Maximum view distance a client may request (6 - 12)."
+schema.ServerMaxAllowedViewDistance.desc: "客户端可请求的最大视距（6 - 12）。"
+
+# English: "Max Allowed View Distance"
+schema.ServerMaxAllowedViewDistance.label: "最大允许视距"
+
+# English: "Maximum concurrent connected players."
+schema.ServerMaxPlayerCount.desc: "允许同时在线的最大玩家人数。"
+
+# English: "Max Players"
+schema.ServerMaxPlayerCount.label: "最大玩家数"
+
+# English: "Maximum speed in KiB/s at which the world is transferred to new clients (max ~1300)."
+schema.ServerMaxWorldTransferSpeedKiBs.desc: "向新客户端传输世界数据的最大速度（KiB/s，最高约 1300）。"
+
+# English: "Max World Transfer Speed (KiB/s)"
+schema.ServerMaxWorldTransferSpeedKiBs.label: "最大世界传输速度 (KiB/s)"
+
+# English: "Public name shown in the 7 Days to Die server browser."
+schema.ServerName.desc: "在 7 Days to Die 服务器浏览器中显示的公开名称。"
+
+# English: "Server Name"
+schema.ServerName.label: "服务器名称"
+
+# English: "Password required for players to join. Leave empty for an open server."
+schema.ServerPassword.desc: "玩家加入所需的密码。留空则为公开服务器。"
+
+# English: "Server Password"
+schema.ServerPassword.label: "服务器密码"
+
+# English: "UDP game port (keep in 26900-26905 or 27015-27020 for LAN discovery)."
+schema.ServerPort.desc: "UDP 游戏端口（建议保持在 26900-26905 或 27015-27020 以便局域网发现）。"
+
+# English: "Server Port"
+schema.ServerPort.label: "服务器端口"
+
+# English: "Out of MaxPlayers, how many slots can only be used by players with specific permission."
+schema.ServerReservedSlots.desc: "在最大玩家数中，仅限特定权限玩家使用的槽位数量。"
+
+# English: "Reserved Slots"
+schema.ServerReservedSlots.label: "保留槽位"
+
+# English: "Required permission level to use reserved slots above."
+schema.ServerReservedSlotsPermission.desc: "使用上述保留槽位所需的权限等级。"
+
+# English: "Reserved Slots Permission"
+schema.ServerReservedSlotsPermission.label: "保留槽位权限等级"
+
+# English: "Controls whether the server is listed publicly in the browser."
+schema.ServerVisibility.desc: "控制服务器是否在浏览器中公开列出。"
+
+# English: "Server Visibility"
+schema.ServerVisibility.label: "服务器可见性"
+
+# English: "Optional URL for your community website or Discord invite."
+schema.ServerWebsiteURL.desc: "社区网站或 Discord 邀请链接（可选）。"
+
+# English: "Website / Discord URL"
+schema.ServerWebsiteURL.label: "网站 / Discord 链接"
+
+# English: "Whether allied players are visible on the compass and map."
+schema.ShowFriendPlayerOnMap.desc: "盟友玩家是否在指南针和地图上可见。"
+
+# English: "Show Friends on Map"
+schema.ShowFriendPlayerOnMap.label: "在地图上显示好友"
+
+# English: "Frequency of severe biome storms in percent (0 = disabled, 100 = default)."
+schema.StormFreq.desc: "严重生态群落风暴的频率百分比（0 = 禁用，100 = 默认）。"
+
+# English: "Biome Storm Frequency (%)"
+schema.StormFreq.label: "生态群落风暴频率 (%)"
+
+# English: "Required by Auger for safe world-saving stops and live player kick/ban management."
+schema.TelnetEnabled.desc: "Auger 需要此项以实现安全保存世界停止及实时踢出/封禁玩家。"
+
+# English: "Enable Telnet Administration"
+schema.TelnetEnabled.label: "启用 Telnet 管理"
+
+# English: "Wrong password attempts from a single remote client before blocking."
+schema.TelnetFailedLoginLimit.desc: "单个远程客户端在被封锁前允许的密码错误次数。"
+
+# English: "Telnet Failed Login Limit"
+schema.TelnetFailedLoginLimit.label: "Telnet 登录失败上限"
+
+# English: "How long in seconds a Telnet brute-force block persists."
+schema.TelnetFailedLoginsBlocktime.desc: "Telnet 暴力破解封锁持续的秒数。"
+
+# English: "Telnet Failed Login Block (Sec)"
+schema.TelnetFailedLoginsBlocktime.label: "Telnet 失败封锁时长 (秒)"
+
+# English: "Password required to authenticate with the server Telnet port."
+schema.TelnetPassword.desc: "连接服务器 Telnet 端口所需的验证密码。"
+
+# English: "Telnet Password"
+schema.TelnetPassword.label: "Telnet 密码"
+
+# English: "TCP port for Telnet administration."
+schema.TelnetPort.desc: "用于 Telnet 管理的 TCP 端口。"
+
+# English: "Telnet Port"
+schema.TelnetPort.label: "Telnet 端口"
+
+# English: "Show a separate pop-up Unity terminal window on Windows (keep false when managed by Auger so closing the pop-up does not shut down the server)."
+schema.TerminalWindowEnabled.desc: "在 Windows 上显示独立的 Unity 终端弹窗（由 Auger 管理时请保持禁用，以免关闭弹窗导致服务器退出）。"
+
+# English: "Terminal Window Enabled"
+schema.TerminalWindowEnabled.label: "启用终端弹窗"
+
+# English: "Whether Twitch integration actions are allowed during Blood Moon hordes."
+schema.TwitchBloodMoonAllowed.desc: "血月尸潮期间是否允许 Twitch 集成操作。"
+
+# English: "Allow Twitch During Blood Moon"
+schema.TwitchBloodMoonAllowed.label: "血月期间允许 Twitch"
+
+# English: "Required permission level to use Twitch integration on the server."
+schema.TwitchServerPermission.desc: "在服务器上使用 Twitch 集成所需的权限等级。"
+
+# English: "Twitch Integration Permission"
+schema.TwitchServerPermission.label: "Twitch 集成权限等级"
+
+# English: "Directory where saves, generated worlds, and serveradmin.xml are stored (defaults to the server install folder)."
+schema.UserDataFolder.desc: "存放存档、生成世界与 serveradmin.xml 的目录（默认为服务器安装目录）。"
+
+# English: "UserData Folder (Worlds, Saves & Admin XML)"
+schema.UserDataFolder.label: "UserData 文件夹（世界、存档与管理员 XML）"
+
+# English: "Enable/disable the built-in web dashboard."
+schema.WebDashboardEnabled.desc: "启用或禁用游戏内置网页仪表盘。"
+
+# English: "Enable Web Dashboard"
+schema.WebDashboardEnabled.label: "启用网页仪表盘"
+
+# English: "Port of the built-in web dashboard."
+schema.WebDashboardPort.desc: "内置网页仪表盘的监听端口。"
+
+# English: "Web Dashboard Port"
+schema.WebDashboardPort.label: "网页仪表盘端口"
+
+# English: "Optional external reverse-proxy URL (e.g. https://panel.example.com:1234/)."
+schema.WebDashboardUrl.desc: "可选的外部反向代理 URL（例如 https://panel.example.com:1234/）。"
+
+# English: "Web Dashboard External URL"
+schema.WebDashboardUrl.label: "网页仪表盘外部 URL"
+
+# English: "If GameWorld = RWG, this is the seed for generating the new world."
+schema.WorldGenSeed.desc: "当 GameWorld = RWG 时，用于生成新世界的种子。"
+
+# English: "RWG World Seed"
+schema.WorldGenSeed.label: "RWG 世界种子"
+
+# English: "Map dimensions for RWG worlds (officially supported: 6144, 8192, 10240)."
+schema.WorldGenSize.desc: "RWG 世界的地图尺寸（官方支持：6144、8192、10240）。"
+
+# English: "RWG Map Size (px)"
+schema.WorldGenSize.label: "RWG 地图尺寸 (px)"
+
+# English: "Experience gain multiplier in percent (100 = normal)."
+schema.XPMultiplier.desc: "经验获取倍率百分比（100 = 正常）。"
+
+# English: "XP Gain Multiplier (%)"
+schema.XPMultiplier.label: "经验获取倍率 (%)"
+
+# English: "Movement speed of Blood Moon horde zombies."
+schema.ZombieBMMove.desc: "血月尸潮丧尸的移动速度。"
+
+# English: "Blood Moon Zombie Movement Speed"
+schema.ZombieBMMove.label: "血月丧尸移动速度"
+
+# English: "Movement speed of feral zombies."
+schema.ZombieFeralMove.desc: "狂暴丧尸的移动速度。"
+
+# English: "Feral Zombie Movement Speed"
+schema.ZombieFeralMove.label: "狂暴丧尸移动速度"
+
+# English: "Heightened zombie detection range during day, night, or both."
+schema.ZombieFeralSense.desc: "丧尸在白天、夜晚或全天拥有增强的侦测范围。"
+
+# English: "Zombie Feral Sense"
+schema.ZombieFeralSense.label: "丧尸狂暴感知"
+
+# English: "Movement speed of standard zombies during daylight hours."
+schema.ZombieMove.desc: "普通丧尸在白天的移动速度。"
+
+# English: "Zombie Day Movement Speed"
+schema.ZombieMove.label: "丧尸白天移动速度"
+
+# English: "Movement speed of standard zombies at night."
+schema.ZombieMoveNight.desc: "普通丧尸在夜晚的移动速度。"
+
+# English: "Zombie Night Movement Speed"
+schema.ZombieMoveNight.label: "丧尸夜晚移动速度"
+
+# ==============================================================================
+# Section: Auger-Client (Mod Companion) (147 strings)
+# ==============================================================================
+
+# English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
+client.home.cant_download_desc: "这些模组不在 Nexus Mods 上，且此服务器未开启直链下载。请联系服主获取："
+
+# English: "Can't download %{count} mod(s)"
+client.home.cant_download_title: "无法下载 %{count} 个模组"
+
+# English: "Change server"
+client.home.change_server: "更换服务器"
+
+# English: "Check again"
+client.home.check_again: "重新检查"
+
+# English: "Re-check which mods are on your PC"
+client.home.check_again_hint: "重新检查电脑上的模组状态"
+
+# English: "Choose game folder"
+client.home.choose_game_folder: "选择游戏目录"
+
+# English: "Connect Nexus Mods below to get the last %{count} mod(s)."
+client.home.connect_nexus_below: "请在下方连接 Nexus Mods 以获取剩余 %{count} 个模组。"
+
+# English: "This server doesn't share mod files directly, so %{count} mod(s) need to come from Nexus Mods. A free Nexus account works."
+client.home.connect_nexus_desc: "此服务器不直接分发模组文件，有 %{count} 个模组需要从 Nexus Mods 获取（免费账号即可）。"
+
+# English: "Connect your Nexus Mods account"
+client.home.connect_nexus_title: "连接您的 Nexus Mods 账号"
+
+# English: "Download the last %{count} mod(s) from Nexus Mods below."
+client.home.download_nexus_below: "请在下方从 Nexus Mods 下载剩余 %{count} 个模组。"
+
+# English: "EAC off"
+client.home.eac_off: "EAC 关闭"
+
+# English: "This server uses mods that need EasyAntiCheat turned off. Play starts the game that way for you."
+client.home.eac_off_hint: "此服务器使用需关闭 EasyAntiCheat 的模组，点击开始游戏将自动以关闭 EAC 模式启动。"
+
+# English: "EAC on"
+client.home.eac_on: "EAC 开启"
+
+# English: "This server runs with EasyAntiCheat on."
+client.home.eac_on_hint: "此服务器开启了 EasyAntiCheat。"
+
+# English: "Enter the server's IP or address first"
+client.home.enter_address_first: "请先输入服务器 IP 或地址"
+
+# English: "%{count} of your own mods will be turned off while you play here (kept safe in your library)."
+client.home.extra_mods_off: "在此服务器游玩时将暂时关闭您的 %{count} 个本地模组（仍安全保存在库中）。"
+
+# English: "Free Nexus accounts need one click per mod: press Download, then click 'Mod Manager Download' on the page that opens. Auger-Client installs it for you."
+client.home.free_nexus_desc: "免费账号需逐个点击下载：点击下方“下载”打开页面后，再点击 'Mod Manager Download'，Auger-Client 会自动完成安装。"
+
+# English: "Download these from Nexus Mods (%{count})"
+client.home.free_nexus_title: "从 Nexus Mods 下载以下模组 (%{count})"
+
+# English: "We couldn't find 7 Days to Die on this PC."
+client.home.game_not_found: "在此电脑上未找到 7 Days to Die。"
+
+# English: "Have Nexus Premium? Connect that account in Settings and these download automatically."
+client.home.have_premium_tip: "拥有 Nexus 高级会员？在设置中绑定账号即可全自动下载。"
+
+# English: "Join the server's Discord"
+client.home.join_discord: "加入服务器 Discord"
+
+# English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
+client.home.join_footer_tip: "不知道地址？询问服主或查看服务器 Discord。您的个人模组会安全保留，可随时在“我的模组”中重新启用。"
+
+# English: "Enter the server's address and Auger-Client gets your game ready."
+client.home.join_subtitle: "输入服务器地址，Auger-Client 将自动为您配置游戏模组。"
+
+# English: "Join a server"
+client.home.join_title: "加入服务器"
+
+# English: "%{count} mod(s) need help from the server admin (see below)."
+client.home.mods_need_admin: "有 %{count} 个模组需要服主协助提供（见下方）。"
+
+# English: "%{ready} of %{required} mods ready"
+client.home.mods_ready: "已就绪 %{ready} / %{required} 个模组"
+
+# English: "Open the Nexus Mods API key page and sign in (or create a free account)."
+client.home.nexus_step1: "打开 Nexus Mods API 密钥页面并登录（或注册免费账号）。"
+
+# English: "Your Personal API Key is the last box on the page. Click Copy (or Request an API key first if it's empty)."
+client.home.nexus_step2_desc: "您的个人 API 密钥位于页面最底部的文本框中。点击 Copy（如为空请先点击 Request an API key）。"
+
+# English: "Scroll all the way to the bottom of that page."
+client.home.nexus_step2_title: "请一直滚动到该页面的最底部。"
+
+# English: "Paste it here and click Connect."
+client.home.nexus_step3: "粘贴到此处并点击连接。"
+
+# English: "This server doesn't need any mods on your PC"
+client.home.no_mods_needed: "此服务器无需在您的电脑上安装任何模组"
+
+# English: "Open again"
+client.home.open_again: "重新打开"
+
+# English: "Open all %{count}"
+client.home.open_all: "全部打开 (%{count})"
+
+# English: "Opens every mod page in your browser at once"
+client.home.open_all_hint: "在浏览器中一次性打开所有模组页面"
+
+# English: "Open API key page"
+client.home.open_api_key_page: "打开 API 密钥页面"
+
+# English: "Starts the game with EasyAntiCheat off and connects you automatically."
+client.home.play_eac_off_note: "将以关闭 EasyAntiCheat 模式启动游戏并自动连接。"
+
+# English: "Play: launch 7 Days to Die and join"
+client.home.play_launch: "开始游戏：启动 7 日杀并加入服务器"
+
+# English: "Starts the game and connects you automatically."
+client.home.play_note: "将启动游戏并自动连接服务器。"
+
+# English: "Play"
+client.home.play_short: "开始游戏"
+
+# English: "Recent:"
+client.home.recent: "最近连接："
+
+# English: "Re-check the server for mod changes"
+client.home.recheck_server_hint: "重新检查服务器模组更新"
+
+# English: "Server address"
+client.home.server_address: "服务器地址"
+
+# English: "Server password"
+client.home.server_password: "服务器密码"
+
+# English: "The password you use to join in-game"
+client.home.server_password_hint: "加入游戏时使用的密码"
+
+# English: "Sync mods"
+client.home.sync_mods: "同步模组"
+
+# English: "Sync mods (%{count} to download)"
+client.home.sync_mods_count: "同步模组（需下载 %{count} 个）"
+
+# English: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+client.home.tier_free_desc: "同步列表后，点击每个模组旁的下载打开网页，然后点击 'Mod Manager Download'。"
+
+# English: "Free account:"
+client.home.tier_free_title: "免费账号："
+
+# English: "mods download and install automatically."
+client.home.tier_premium_desc: "模组将全自动下载并安装。"
+
+# English: "Nexus Premium:"
+client.home.tier_premium_title: "Nexus 高级会员："
+
+# English: "View all mods"
+client.home.view_all_mods: "查看全部模组"
+
+# English: "Waiting for your click..."
+client.home.waiting_click: "等待您的点击..."
+
+# English: "No description provided."
+client.mod_details.no_description: "未提供简介。"
+
+# English: "Server version"
+client.mod_details.server_version: "服务器版本"
+
+# English: "Your version"
+client.mod_details.your_version: "本地版本"
+
+# English: "In library"
+client.mod_status.in_library: "在库中"
+
+# English: "Missing"
+client.mod_status.missing: "缺失"
+
+# English: "Ready"
+client.mod_status.ready: "就绪"
+
+# English: "Unavailable"
+client.mod_status.unavailable: "不可用"
+
+# English: "Update"
+client.mod_status.update: "可更新"
+
+# English: "Yes, delete it"
+client.my_mods.confirm_delete: "确认删除"
+
+# English: "Connect to a server on the Home page first"
+client.my_mods.connect_first_hint: "请先在主页连接到服务器"
+
+# English: "Delete from library"
+client.my_mods.delete_from_library: "从库中删除"
+
+# English: "Click '+ Install mod (.zip)' to add a mod you downloaded yourself, like a UI or HUD mod."
+client.my_mods.empty_subtitle: "点击“+ 安装模组 (.zip)”添加您自行下载的模组（如界面或 HUD 模组）。"
+
+# English: "Add your own mods"
+client.my_mods.empty_title: "添加您自己的模组"
+
+# English: "+ Install mod (.zip)"
+client.my_mods.install_zip: "+ 安装模组 (.zip)"
+
+# English: "Install a .zip / .7z / .rar mod into your library and turn it on"
+client.my_mods.install_zip_hint: "将 .zip / .7z / .rar 模组安装到您的库中并启用"
+
+# English: "Kept on sync"
+client.my_mods.kept_on_sync: "同步时保留"
+
+# English: "Local only"
+client.my_mods.local_only: "仅本地"
+
+# English: "Only my mods"
+client.my_mods.only_my_mods: "仅我的模组"
+
+# English: "Turn off server mods and turn your own mods back on"
+client.my_mods.only_my_mods_hint: "关闭服务器模组并重新启用您自己的模组"
+
+# English: "Open library folder"
+client.my_mods.open_library: "打开模组库目录"
+
+# English: "Every mod Auger-Client has downloaded is kept here"
+client.my_mods.open_library_hint: "Auger-Client 下载的所有模组都保存在这里"
+
+# English: "Now: %{profile}"
+client.my_mods.profile_now: "当前：%{profile}"
+
+# English: "Which mods should the game load?"
+client.my_mods.profile_question: "希望游戏加载哪些模组？"
+
+# English: "Server mods (%{name})"
+client.my_mods.profile_server_named: "服务器模组 (%{name})"
+
+# English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
+client.my_mods.subtitle: "您自行安装的模组（如界面或 HUD 模组），可随时启用或禁用。"
+
+# English: "My mods"
+client.my_mods.title: "我的模组"
+
+# English: "Turn off (it stays in your library)"
+client.my_mods.toggle_off_hint: "关闭（保留在模组库中）"
+
+# English: "Turn on (and keep it on when you sync with a server)"
+client.my_mods.toggle_on_hint: "开启（并在同步服务器时保持启用）"
+
+# English: "No mods (vanilla)"
+client.my_mods.vanilla: "无模组（原版）"
+
+# English: "Play the regular game. Nothing is deleted."
+client.my_mods.vanilla_hint: "以原版游戏启动，不会删除任何文件。"
+
+# English: "Your mods (%{count})"
+client.my_mods.your_mods_count: "您的模组 (%{count})"
+
+# English: "Home"
+client.nav.home: "主页"
+
+# English: "My mods"
+client.nav.my_mods: "我的模组"
+
+# English: "Server mods"
+client.nav.server_mods: "服务器模组"
+
+# English: "Settings"
+client.nav.settings: "设置"
+
+# English: "Choose your 7 Days to Die folder on the Home page first."
+client.server_mods.choose_game_first: "请先在主页选择 7 Days to Die 游戏目录。"
+
+# English: "Download the mod first"
+client.server_mods.download_first_hint: "请先下载此模组"
+
+# English: "Downloads automatically with your Nexus Premium account"
+client.server_mods.download_nexus_auto_hint: "使用您的 Nexus 高级会员账号自动下载"
+
+# English: "Opens the mod on Nexus Mods. Click 'Mod Manager Download' there."
+client.server_mods.download_nexus_manual_hint: "打开 Nexus Mods 页面，在页面上点击 'Mod Manager Download'。"
+
+# English: "Download from the game server"
+client.server_mods.download_server_hint: "从游戏服务器下载"
+
+# English: "Enter the server address on the Home page and click Sync mods."
+client.server_mods.empty_subtitle: "请在主页输入服务器地址并点击同步模组。"
+
+# English: "Not connected to a server yet"
+client.server_mods.empty_title: "尚未连接到服务器"
+
+# English: "Everything is ready"
+client.server_mods.everything_ready: "全部模组已就绪"
+
+# English: "All required"
+client.server_mods.filter_all: "全部必需"
+
+# English: "Needs action"
+client.server_mods.filter_needs_action: "待处理"
+
+# English: "Ready"
+client.server_mods.filter_ready: "已就绪"
+
+# English: "Server-only"
+client.server_mods.filter_server_only: "仅服务端"
+
+# English: "Mods that run only on the server. You don't need to download these."
+client.server_mods.filter_server_only_hint: "仅在服务端运行的模组，您无需下载。"
+
+# English: "Go to Home"
+client.server_mods.go_home: "前往主页"
+
+# English: "You can join with the regular game."
+client.server_mods.join_regular: "您可以直接使用原版游戏加入。"
+
+# English: "%{ready} of %{total} required mods ready"
+client.server_mods.mods_ready: "已就绪 %{ready} / %{total} 个必需模组"
+
+# English: "%{ready} of %{total} required mods ready · this server doesn't share mod files directly"
+client.server_mods.mods_ready_no_direct: "已就绪 %{ready} / %{total} 个必需模组 · 此服务器不直接分享模组文件"
+
+# English: "Nothing to show for this filter"
+client.server_mods.nothing_for_filter: "当前筛选条件下没有内容"
+
+# English: "Open Nexus page"
+client.server_mods.open_nexus_page: "打开 Nexus 页面"
+
+# English: "Play now"
+client.server_mods.play_now: "立即游玩"
+
+# English: "Runs on the server only. Nothing to install."
+client.server_mods.runs_server_only: "仅在服务端运行，无需本地安装。"
+
+# English: "Every mod the server uses, and whether it's on your PC."
+client.server_mods.subtitle: "服务器使用的所有模组及其本地同步状态。"
+
+# English: "Sync now"
+client.server_mods.sync_now: "立即同步"
+
+# English: "Server mods"
+client.server_mods.title: "服务器模组"
+
+# English: "Turn this mod off for now (it stays in your library)"
+client.server_mods.toggle_off_hint: "暂时关闭此模组（仍保留在模组库中）"
+
+# English: "Turn this mod on"
+client.server_mods.toggle_on_hint: "启用此模组"
+
+# English: "Turn on"
+client.server_mods.turn_on: "启用"
+
+# English: "This mod is already downloaded. Turn it on for this server."
+client.server_mods.turn_on_hint: "此模组已下载，点击为当前服务器启用。"
+
+# English: "Not on Nexus Mods and this server doesn't share downloads. Ask the server admin."
+client.server_mods.unavailable_hint: "不在 Nexus Mods 上且服务器未分享文件，请联系服主。"
+
+# English: "Paste your Personal API Key"
+client.settings.api_key_hint: "粘贴您的个人 API 密钥"
+
+# English: "Personal API Key"
+client.settings.api_key_label: "个人 API 密钥"
+
+# English: "Found automatically in most cases. Change them only if your game is installed somewhere unusual."
+client.settings.folders_desc: "大多数情况下会自动识别，仅当游戏安装在非默认位置时需要手动更改。"
+
+# English: "Game folders"
+client.settings.folders_title: "游戏目录"
+
+# English: "Game install folder"
+client.settings.game_folder: "游戏安装目录"
+
+# English: "Not found. Choose where 7 Days to Die is installed."
+client.settings.game_not_found: "未找到。请选择 7 Days to Die 安装目录。"
+
+# English: "Get your API key"
+client.settings.get_api_key: "获取 API 密钥"
+
+# English: "%{addr} · last synced %{ts}"
+client.settings.last_synced: "%{addr} · 上次同步 %{ts}"
+
+# English: "Mods folder"
+client.settings.mods_folder: "Mods 文件夹"
+
+# English: "Optional. Only needed when a server doesn't share mod files directly, or if you want Nexus Premium's automatic downloads."
+client.settings.nexus_desc: "可选。仅在服务器不直接分享模组文件，或使用 Nexus 高级会员自动下载时需要。"
+
+# English: "Nexus Mods account"
+client.settings.nexus_title: "Nexus Mods 账号"
+
+# English: "Auger-Client now handles Nexus 'Mod Manager Download' clicks."
+client.settings.nxm_claimed: "Auger-Client 现已接管 Nexus 'Mod Manager Download' 点击。"
+
+# English: "Handled by Auger-Client"
+client.settings.nxm_handled_by_client: "由 Auger-Client 处理"
+
+# English: "Handled by another app"
+client.settings.nxm_handled_by_other: "由其他应用处理"
+
+# English: "Nexus download links"
+client.settings.nxm_links: "Nexus 下载链接"
+
+# English: "Your previous mod manager handles Nexus downloads again."
+client.settings.nxm_restored: "已恢复为您之前的模组管理器处理 Nexus 下载。"
+
+# English: "Removed '%{name}' from saved servers."
+client.settings.removed_server: "已从已保存服务器中移除 '%{name}'。"
+
+# English: "Give back to previous app"
+client.settings.restore_nxm: "恢复为原应用"
+
+# English: "Restore the previous nxm:// handler: %{prev}"
+client.settings.restore_nxm_hint: "恢复之前的 nxm:// 处理程序：%{prev}"
+
+# English: "Saved servers"
+client.settings.saved_servers: "已保存的服务器"
+
+# English: "Servers you sync with show up here."
+client.settings.saved_servers_empty: "您同步过的服务器会显示在这里。"
+
+# English: "(scroll all the way to the bottom of that page)"
+client.settings.scroll_bottom: "（滚动到该页面最底部）"
+
+# English: "Game installation, mod library, Nexus account, and language preferences."
+client.settings.subtitle: "游戏安装目录、模组库、Nexus 账号与语言偏好。"
+
+# English: "Connect and sync this server's mods"
+client.settings.sync_server_hint: "连接并同步此服务器的模组"
+
+# English: "Settings"
+client.settings.title: "设置"
+
+# English: "Use Auger-Client"
+client.settings.use_auger_client: "使用 Auger-Client"
+
+# English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
+client.settings.use_auger_client_hint: "让 Auger-Client 接管 Nexus Mods 的 'Mod Manager Download' (nxm://) 链接"
+
+# English: "Not connected"
+client.sidebar.not_connected: "未连接"
+
+# English: "Not set"
+client.sidebar.not_set: "未设置"
+
+# English: "Profile"
+client.sidebar.profile: "配置文件"
+
+# English: "Server"
+client.sidebar.server: "服务器"
+
+# ==============================================================================
+# Section: Command Line Interface (14 strings)
+# ==============================================================================
+
+# English: "[ERROR] Server instance '%{target}' not found."
+cli.error_instance_not_found: "[错误] 未找到服务器实例 '%{target}'。"
+
+# English: "Auger Update    "
+cli.status_auger_update: "Auger 更新"
+
+# English: "Active Branch   "
+cli.status_branch: "当前分支  "
+
+# English: "Server Folder   "
+cli.status_folder: "服务器目录"
+
+# English: "Auger v%{version} — Status"
+cli.status_header: "Auger v%{version} — 状态"
+
+# English: "Installed       "
+cli.status_installed: "已安装    "
+
+# English: "Installed Build "
+cli.status_installed_build: "已安装版本"
+
+# English: "Remote Build    "
+cli.status_remote_build: "远程版本  "
+
+# English: "Running         "
+cli.status_running: "运行状态  "
+
+# English: "Update Ready    "
+cli.status_update_ready: "可更新    "
+
+# English: "unknown"
+cli.unknown: "未知"
+
+# English: "unreachable"
+cli.unreachable: "无法连接"
+
+# English: "no"
+cli.val_no: "否"
+
+# English: "yes"
+cli.val_yes: "是"
+
+# ==============================================================================
+# Section: Companion Server & Mod Sync (56 strings)
+# ==============================================================================
+
+# English: "Active Downloads: %{active}/%{max}"
+companion.active_dl_capped: "当前下载：%{active}/%{max}"
+
+# English: "Active Downloads: %{active}"
+companion.active_dl_unlim: "当前下载：%{active}"
+
+# English: "Let players download mods directly from this server (Auger-Client)"
+companion.allow_direct_dl: "允许玩家直接从此服务器下载模组 (Auger-Client)"
+
+# English: "When off, Auger-Client asks players for their Nexus Mods API key and gets Nexus-linked mods from Nexus Mods instead."
+companion.allow_direct_dl_hint: "关闭后，Auger-Client 会引导玩家使用其 Nexus API 密钥从 Nexus Mods 获取模组。"
+
+# English: "Allow direct .zip download links on the web page for non-Nexus mods"
+companion.allow_web_direct_links: "允许在网页上为非 Nexus 模组提供直接 .zip 下载链接"
+
+# English: "Apply Port"
+companion.apply_port: "应用端口"
+
+# English: "CLIENT REQUIRED"
+companion.badge_client_req: "客户端必需"
+
+# English: "HIDDEN / BUILT-IN"
+companion.badge_hidden_builtin: "隐藏 / 内置"
+
+# English: "SERVER-ONLY"
+companion.badge_server_only: "仅服务端"
+
+# English: "Total Upload Bandwidth Limit:"
+companion.bandwidth_limit: "总上传带宽限制："
+
+# English: "(Extra download requests wait automatically in queue so game server packets are never starved)"
+companion.concurrent_queued_note: "(多余下载请求会自动排队等待，确保游戏服务器数据包不受影响)"
+
+# English: "(Unlimited concurrent transfers)"
+companion.concurrent_unlimited_note: "(并发传输不限)"
+
+# English: "Controls how players running Auger-Client connect to this host to fetch mod lists and download server-hosted mods."
+companion.desc: "控制运行 Auger-Client 的玩家如何连接到此主机获取模组列表并下载模组。"
+
+# English: "Discord Invite URL:"
+companion.discord_url: "Discord 邀请链接:"
+
+# English: "Optional e.g. https://discord.gg/yourserver"
+companion.discord_url_hint: "可选，例如 https://discord.gg/yourserver"
+
+# English: "Allow Auger-Client Mod Sync API (works even when Web Pages are off)"
+companion.enable_api: "启用 Auger-Client 模组同步 API（即使关闭网页也生效）"
+
+# English: "Keeps /api/v1/servers, manifests, and mod downloads active for Auger-Client even if the HTML web pages below are disabled."
+companion.enable_api_hint: "即使下方的 HTML 网页关闭，仍为 Auger-Client 保留 /api/v1/servers、清单与模组下载。"
+
+# English: "Enable Public Player Stats Page (/stats)"
+companion.enable_stats_page: "启用公共玩家统计页面 (/stats)"
+
+# English: "Serves /stats and /api/stats from the current save's Player/*.ttp files."
+companion.enable_stats_page_hint: "从当前存档的 Player/*.ttp 文件提供 /stats 和 /api/stats 数据。"
+
+# English: "Enable Web Admin Console (/admin)"
+companion.enable_web_admin: "启用网页管理控制台 (/admin)"
+
+# English: "Allows Server Admin login (requires TelnetPassword or Companion admin password). Runs even when landing page is off."
+companion.enable_web_admin_hint: "允许服务器管理员登录（需要 TelnetPassword 或伴侣管理密码）。即使关闭着陆页也会运行。"
+
+# English: "Enable Web Browser Landing Page (GET /)"
+companion.enable_web_landing: "启用网页浏览器着陆页 (GET /)"
+
+# English: "When unchecked, browsers visiting / get 404 while Auger-Client API endpoints continue working."
+companion.enable_web_landing_hint: "取消勾选后，浏览器访问 / 将返回 404，而 Auger-Client API 接口仍正常工作。"
+
+# English: "Install Stats Helper"
+companion.install_stats_helper: "安装统计辅助模组"
+
+# English: "Installs a tiny server-only C# mod (AugerStats) that records extra live stats (Game Stage, Play Time, Days Survived, Distance Traveled) for /stats. Players do not need to download it."
+companion.install_stats_helper_hint: "安装轻量级纯服务端 C# 模组 (AugerStats)，为 /stats 记录额外实时数据（游戏阶段、游玩时间、生存天数、移动距离）。玩家无需下载。"
+
+# English: "Installed"
+companion.installed_badge: "已安装"
+
+# English: "LISTENING :%{port}"
+companion.listening_port: "监听端口 :%{port}"
+
+# English: "Max Concurrent Mod Downloads:"
+companion.max_concurrent: "最大并发模组下载数:"
+
+# English: "Maximum mod archives served at once (0 = unlimited). Excess requests queue cleanly."
+companion.max_concurrent_hint: "同时提供的最大模组压缩包数量（0 = 不限制）。超出请求将自动排队。"
+
+# English: "(%{mbps} Mbps total cap)"
+companion.mbps_total_cap: "(总上限 %{mbps} Mbps)"
+
+# English: "Nexus ID"
+companion.nexus_id_btn: "Nexus ID"
+
+# English: "Not installed"
+companion.not_installed_badge: "未安装"
+
+# English: "Open Stats Page"
+companion.open_stats_page: "打开统计页面"
+
+# English: "Open Web Admin"
+companion.open_web_admin: "打开网页后台"
+
+# English: "Open Web Page"
+companion.open_web_page: "打开网页"
+
+# English: "Allow public mod list & downloads even when ServerPassword is set"
+companion.public_mod_list: "即使设置了 ServerPassword 也允许公开模组列表与下载"
+
+# English: "When unchecked (recommended for private servers), Auger-Client requires the instance's ServerPassword before listing or downloading mods."
+companion.public_mod_list_hint: "取消勾选时，Auger-Client 在查看或下载模组前需输入服务器密码。"
+
+# English: "Remove Stats Helper"
+companion.remove_stats_helper: "移除统计辅助模组"
+
+# English: "Removes AugerStats from the server Mods folder (takes effect on next restart)."
+companion.remove_stats_helper_hint: "从服务器 Mods 文件夹移除 AugerStats（下次重启后生效）。"
+
+# English: "Server download"
+companion.server_download: "服务器下载"
+
+# English: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
+companion.shared_mods_desc: "选择每个已启用模组如何分享给连接的玩家。默认情况下，本地安装的模组直接从您的服务器下载。注意：直接从服务器分发第三方模组属于重新分发其文件；请确保您已获得模组作者的许可。"
+
+# English: "Shared Mods Overview — %{name}"
+companion.shared_mods_title: "共享模组概览 — %{name}"
+
+# English: "Show 'Server Admin' link on public Landing Page (/)"
+companion.show_admin_link: "在公共着陆页 (/) 上显示“服务器管理”链接"
+
+# English: "Show 'Download Auger-Client Companion App' button"
+companion.show_client_dl_btn: "显示“下载 Auger-Client 伴侣应用”按钮"
+
+# English: "Show active server mod list & Nexus Mods links"
+companion.show_mods_list: "显示已启用的服务器模组列表与 Nexus Mods 链接"
+
+# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
+companion.stats_desc: "显示当前在线玩家以及所有在当前存档游玩过的玩家，包含等级、击杀、死亡、分数等信息。仅显示玩家名称 — 绝不显示 Steam/EOS ID 或 IP 地址。"
+
+# English: "Stats Helper mod (AugerStats):"
+companion.stats_helper_label: "统计辅助模组 (AugerStats):"
+
+# English: "Public Player Stats Page (/stats)"
+companion.stats_title: "公共玩家统计页面 (/stats)"
+
+# English: "TCP Port:"
+companion.tcp_port: "TCP 端口："
+
+# English: "Player Companion Sync & Connection Settings"
+companion.title: "玩家伴侣同步与连接设置"
+
+# English: "Unlimited"
+companion.unlimited: "不限速"
+
+# English: "Configure whether a web page is served when players visit your Companion port in a browser, and choose what it displays."
+companion.web_landing_desc: "配置玩家在浏览器中访问伴侣端口时是否提供网页，以及网页显示的内容。"
+
+# English: "Web Browser Landing Page (http://<server_ip>:%{port}/)"
+companion.web_landing_title: "网页浏览器着陆页 (http://<server_ip>:%{port}/)"
+
+# English: "Welcome Message:"
+companion.welcome_msg: "欢迎消息:"
+
+# English: "Optional banner message shown to players on the web page..."
+companion.welcome_msg_hint: "在网页上向玩家显示的可选横幅消息..."
+
+# English: "What the Web Page Serves:"
+companion.what_serves: "网页提供的内容:"
+
+# ==============================================================================
+# Section: General UI & Common (77 strings)
+# ==============================================================================
+
+# English: "7 Days to Die mod sync"
+app.client_subtitle: "7日杀模组同步工具"
+
+# English: "7 Days to Die Server Manager"
+app.full_subtitle: "7日杀专用服务端管理器"
+
+# English: "Settings"
+app.settings_btn: "设置"
+
+# English: "7D2D Server Manager"
+app.subtitle: "7日杀服务端管理器"
+
+# English: "Browse..."
+common.browse_ellipsis: "浏览..."
+
+# English: "Cancel"
+common.cancel: "取消"
+
+# English: "Change..."
+common.change_ellipsis: "更改..."
+
+# English: "Clear"
+common.clear: "清除"
+
+# English: "Connect"
+common.connect: "连接"
+
+# English: "Continue"
+common.continue: "继续"
+
+# English: "Disabled"
+common.disabled: "已禁用"
+
+# English: "Download"
+common.download: "下载"
+
+# English: "Enabled"
+common.enabled: "已启用"
+
+# English: "Folder"
+common.folder: "文件夹"
+
+# English: "Free"
+common.free: "免费版"
+
+# English: "None"
+common.none: "无"
+
+# English: "Open"
+common.open: "打开"
+
+# English: "Premium"
+common.premium: "高级会员"
+
+# English: "Reload"
+common.reload: "重新加载"
+
+# English: "Remove"
+common.remove: "移除"
+
+# English: "Selecting..."
+common.selecting: "选择中..."
+
+# English: "Size"
+common.size: "大小"
+
+# English: "Sync"
+common.sync: "同步"
+
+# English: "Update"
+common.update: "更新"
+
+# English: "Verify"
+common.verify: "验证"
+
+# English: "Version"
+common.version: "版本"
+
+# English: "Concurrent Server Launch Notice"
+modals.concurrent_launch: "多服务器同时启动提示"
+
+# English: "Remove or Delete Server Instance"
+modals.delete_instance: "移除或删除服务器实例"
+
+# English: "Manage Server Installations & Instances"
+modals.manage_servers: "管理服务器安装与实例"
+
+# English: "Create & Install New Server Instance"
+modals.new_server: "创建并安装新服务器实例"
+
+# English: "Restore Server Backup"
+modals.restore_backup: "恢复服务器备份"
+
+# English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
+modals.select_files: "选择文件 — %{mod_name} (Nexus #%{mod_id})"
+
+# English: "EMPTY"
+status.empty: "空"
+
+# English: "NOT INSTALLED"
+status.not_installed: "未安装"
+
+# English: "ONLINE"
+status.online: "在线"
+
+# English: "READY"
+status.ready: "就绪"
+
+# English: "STARTING"
+status.starting: "启动中"
+
+# English: "STOPPING"
+status.stopping: "停止中"
+
+# English: "WORKING"
+status.working: "处理中"
+
+# English: "CONFIRMED"
+toast.confirmed: "已确认"
+
+# English: "Dismiss (%{secs}s)"
+toast.dismiss: "关闭 (%{secs}秒)"
+
+# English: "ERROR"
+toast.error: "错误"
+
+# English: "INFO"
+toast.info: "提示"
+
+# English: "NOTICE"
+toast.notice: "注意"
+
+# English: "Branch"
+web.branch: "分支"
+
+# English: "This server runs custom 7 Days to Die mods. Install them automatically with <strong>Auger-Client</strong> or review the full list below."
+web.default_welcome: "此服务器运行自定义 7 日杀模组。使用 <strong>Auger-Client</strong> 一键自动安装，或查看下方完整列表。"
+
+# English: "Direct Download (.zip)"
+web.direct_download: "直接下载 (.zip)"
+
+# English: "This server requires custom mods before you can join. Download <strong>Auger-Client</strong> to automatically download and install every required mod into your 7 Days to Die folder, then launch the game with the right settings."
+web.dl_desc: "此服务器需要自定义模组才能加入。下载 <strong>Auger-Client</strong> 自动下载并安装所需模组到您的游戏目录，并使用正确设置启动游戏。"
+
+# English: "Download on GitHub"
+web.dl_github: "从 GitHub 下载"
+
+# English: "Direct ZIP &bull; Windows &amp; Linux"
+web.dl_github_sub: "直接下载 ZIP &bull; Windows &amp; Linux"
+
+# English: "Download on Nexus Mods"
+web.dl_nexus: "从 Nexus Mods 下载"
+
+# English: "Nexus Mods Official Page"
+web.dl_nexus_sub: "Nexus Mods 官方页面"
+
+# English: "1-CLICK SYNC APP"
+web.dl_pill: "一键同步工具"
+
+# English: "Mods Required to Join"
+web.dl_title: "加入服务器所需模组"
+
+# English: "EAC Enabled"
+web.eac_enabled: "已启用 EAC"
+
+# English: "EAC OFF Required"
+web.eac_off_required: "需关闭 EAC"
+
+# English: "Game Port"
+web.game_port: "游戏端口"
+
+# English: "Join Discord"
+web.join_discord: "加入 Discord"
+
+# English: "No custom mods active (Vanilla)."
+web.no_mods: "当前无自定义模组（原版）。"
+
+# English: "OFFLINE"
+web.offline: "离线"
+
+# English: "ONLINE"
+web.online: "在线"
+
+# English: "This server is password-protected. Enter the server password inside <strong>Auger-Client</strong> to view and sync mods."
+web.password_protected: "此服务器受密码保护。请在 <strong>Auger-Client</strong> 中输入服务器密码以查看并同步模组。"
+
+# English: "Player Stats"
+web.player_stats: "玩家统计"
+
+# English: "Required Client Mods"
+web.required_mods: "客户端必需模组"
+
+# English: "Server Admin"
+web.server_admin: "服务器管理"
+
+# English: "Server-Side Only (No Download Needed)"
+web.server_only_mods: "仅服务端模组（无需下载）"
+
+# English: "Sync via Auger-Client"
+web.sync_via_client: "通过 Auger-Client 同步"
+
+# English: "Auger Companion Mod Sync"
+web.title: "Auger 伴侣模组同步"
+
+# English: "Next Step ->"
+wizard.next_step: "下一步 ->"
+
+# English: "<- Previous"
+wizard.prev_step: "<- 上一步"
+
+# English: "Save & Start Server"
+wizard.save_and_start: "保存并启动服务器"
+
+# English: "Save Configuration"
+wizard.save_config: "保存配置"
+
+# English: "1. SERVER IDENTITY & ACCESS"
+wizard.step1: "1. 服务器标识与权限"
+
+# English: "2. WORLD & MAP GENERATION"
+wizard.step2: "2. 世界与地图生成"
+
+# English: "3. DIFFICULTY & BLOOD MOON"
+wizard.step3: "3. 难度与血月设置"
+
+# English: "Verify these essential settings before starting the 7 Days to Die Dedicated Server. All settings can be changed later."
+wizard.subtitle: "在启动 7 日杀专用服务器之前请核对这些核心设置，所有设置之后均可修改。"
+
+# English: "INITIAL SERVER CONFIGURATION WALKTHROUGH"
+wizard.title: "初始服务器配置向导"
+
+# ==============================================================================
+# Section: Language & Settings (16 strings)
+# ==============================================================================
+
+# English: "Download Language Pack:"
+i18n.download_pack_header: "下载语言包:"
+
+# English: "Downloading %{code}..."
+i18n.downloading: "正在下载 %{code}..."
+
+# English: "📄 Export Translation Template"
+i18n.export_template: "📄 导出翻译模板"
+
+# English: "📂 Open Locales Folder"
+i18n.open_locales_folder: "📂 打开语言包目录"
+
+# English: "Failed to download %{code} pack: %{err}"
+i18n.pack_download_failed: "下载 %{code} 语言包失败: %{err}"
+
+# English: "Language pack installed: %{name}"
+i18n.pack_installed_toast: "已安装语言包: %{name}"
+
+# English: "Language pack update failed: %{err}"
+i18n.packs_update_failed: "语言包更新失败: %{err}"
+
+# English: "Updated %{count} language pack(s)."
+i18n.packs_updated_toast: "已更新 %{count} 个语言包。"
+
+# English: "🔄 Reload Translations"
+i18n.reload_translations: "🔄 重新加载翻译"
+
+# English: "Reloaded %{count} external language pack(s)."
+i18n.reloaded_toast: "已重新加载 %{count} 个外部语言包。"
+
+# English: "Exported template: %{path}"
+i18n.template_exported_toast: "已导出翻译模板: %{path}"
+
+# English: "⬆ Update Installed Packs"
+i18n.update_packs: "⬆ 更新已安装语言包"
+
+# English: "Choose the language for Auger. Changes apply immediately."
+settings.language.description: "选择 Auger 的显示语言，更改会立即生效。"
+
+# English: "Interface Language"
+settings.language.label: "界面语言"
+
+# English: "Language"
+settings.language.section: "语言"
+
+# English: "Settings"
+settings.title: "设置"
+
+# ==============================================================================
+# Section: Mods Management (58 strings)
+# ==============================================================================
+
+# English: "NAME"
+cols.name: "名称"
+
+# English: "SIZE"
+cols.size: "大小"
+
+# English: "SOURCE"
+cols.source: "来源"
+
+# English: "STATUS"
+cols.status: "状态"
+
+# English: "SYNC"
+cols.sync: "同步"
+
+# English: "TYPE"
+cols.type: "类型"
+
+# English: "VERSION"
+cols.version: "版本"
+
+# English: "+ Add Mods  v"
+mods.add_mods_menu: "+ 添加模组  v"
+
+# English: "Browse Nexus Mods"
+mods.browse_nexus: "浏览 Nexus 模组"
+
+# English: "Bulk v"
+mods.bulk_menu: "批量操作 v"
+
+# English: "Bundle for Players"
+mods.bundle_players: "为玩家打包"
+
+# English: "No enabled client-required mods to bundle"
+mods.bundle_players_disabled: "没有可打包的已启用客户端必需模组"
+
+# English: "Create a single .zip of enabled client-required mods to share with players"
+mods.bundle_players_hint: "将已启用的客户端必需模组打包为单个 .zip 文件以便分享给玩家"
+
+# English: "by %{author}"
+mods.by_author: "作者: %{author}"
+
+# English: "Check Nexus Mods for newer versions of tracked mods"
+mods.check_updates_hint: "检查 Nexus Mods 上已跟踪模组的更新版本"
+
+# English: "ON   NAME"
+mods.col_on_name: "启用  名称"
+
+# English: "Assets"
+mods.compat.assets: "资源"
+
+# English: "Custom assets. Players must install it too."
+mods.compat.assets_desc: "包含自定义资源，玩家也必须安装。"
+
+# English: "Built-in"
+mods.compat.builtin: "内置"
+
+# English: "Official Fun Pimps built-in mod. Safe with EAC & Crossplay."
+mods.compat.builtin_desc: "官方内置模组，兼容 EAC 与跨平台联机。"
+
+# English: "C# DLL"
+mods.compat.dll: "C# DLL"
+
+# English: "C# / Harmony code. Players must install it, and EAC & Crossplay must be off."
+mods.compat.dll_desc: "C# / Harmony 代码模组，玩家必须安装，且需关闭 EAC 与跨平台联机。"
+
+# English: "XML"
+mods.compat.xml: "XML"
+
+# English: "XML / config modlet. Runs server-side only; players don't need it."
+mods.compat.xml_desc: "XML / 配置模组，仅服务端运行，玩家无需安装。"
+
+# English: "COMPATIBILITY WARNING"
+mods.compat_warning_badge: "兼容性警告"
+
+# English: "Curated catalog / install from URL"
+mods.curated_catalog_url: "精选目录 / 从网址安装"
+
+# English: "Stop the server before disabling DLL mods"
+mods.disable_all_hint: "禁用 DLL 模组前请先停止服务器"
+
+# English: "Disable all shown (%{count})"
+mods.disable_all_shown: "全部禁用 (%{count})"
+
+# English: "Disable EAC & Crossplay (1-Click Fix)"
+mods.disable_eac_fix: "禁用 EAC 与跨平台联机（一键修复）"
+
+# English: "Enable all shown (%{count})"
+mods.enable_all_shown: "全部启用 (%{count})"
+
+# English: "All"
+mods.filter_all: "全部"
+
+# English: "Players need it"
+mods.filter_needs_client: "客户端必需"
+
+# English: "Updates"
+mods.filter_updates: "有更新"
+
+# English: "Folders  v"
+mods.folders_menu: "文件夹  v"
+
+# English: "Import archive (.zip / .7z / .rar)..."
+mods.import_archive: "导入压缩包 (.zip / .7z / .rar)..."
+
+# English: "Import from my 7DTD game client"
+mods.import_client: "从本地 7DTD 游戏客户端导入"
+
+# English: "Import extracted folder..."
+mods.import_folder: "导入已解压文件夹..."
+
+# English: "A folder containing ModInfo.xml (or several mod folders)"
+mods.import_folder_hint: "包含 ModInfo.xml 的文件夹（或多个模组文件夹）"
+
+# English: "Install .zip"
+mods.install_zip: "安装 .zip"
+
+# English: "Select one or more .zip / .7z / .rar mod archives to install"
+mods.install_zip_hint: "选择一个或多个 .zip / .7z / .rar 模组压缩包进行安装"
+
+# English: "Open global mod library"
+mods.open_global_library: "打开全局模组库"
+
+# English: "Open server Mods folder"
+mods.open_server_folder: "打开服务器 Mods 目录"
+
+# English: "Rescan folders"
+mods.rescan_folders: "重新扫描目录"
+
+# English: "Rescan the global mod library and the server Mods folder"
+mods.rescan_folders_hint: "重新扫描全局模组库和服务器 Mods 目录"
+
+# English: "Restart Server to Apply Mods"
+mods.restart_to_apply: "重启服务器以应用模组"
+
+# English: "Search name, folder, author..."
+mods.search_hint: "搜索名称、文件夹、作者..."
+
+# English: "SERVER ONLINE"
+mods.server_online_badge: "服务器在线"
+
+# English: "Showing %{shown} of %{total} mods  ·  click a row for details & actions"
+mods.showing_footer: "显示 %{shown} / %{total} 个模组  ·  点击行查看详情与操作"
+
+# English: "Enabled first"
+mods.sort_enabled: "已启用优先"
+
+# English: "Sort"
+mods.sort_label: "排序"
+
+# English: "Name"
+mods.sort_name: "名称"
+
+# English: "Source"
+mods.sort_source: "来源"
+
+# English: "Type"
+mods.sort_type: "类型"
+
+# English: "Mod changes have been staged. Restart the server to load the updated Mods folder."
+mods.staged_restart_msg: "模组更改已就绪。重启服务器以加载更新后的 Mods 目录。"
+
+# English: "7 Days to Die loads Mods at startup. Stop the server before unlinking active DLL mods, or restart after installing."
+mods.startup_load_note: "7 日杀仅在启动时加载模组。取消链接 DLL 模组前请先停止服务器，或在安装后重启。"
+
+# English: "Curated & URL"
+mods.tab_catalog: "精选与网址"
+
+# English: "Installed (%{active}/%{total})"
+mods.tab_installed: "已安装 (%{active}/%{total})"
+
+# English: "Nexus Mods"
+mods.tab_nexus: "Nexus 模组"
+
+# ==============================================================================
+# Section: Notification Banners & Alerts (3 strings)
+# ==============================================================================
+
+# English: "Release Notes"
+banners.release_notes: "更新日志"
+
+# English: "Auger v%{latest} is available (currently running v%{current})."
+banners.update_available: "Auger v%{latest} 已发布（当前运行 v%{current}）。"
+
+# English: "Update to v%{latest} Now"
+banners.update_now: "立即更新至 v%{latest}"
+
+# ==============================================================================
+# Section: Players & Permissions (35 strings)
+# ==============================================================================
+
+# English: "Add Admin"
+players.add_admin: "添加管理员"
+
+# English: "Ban"
+players.ban: "封禁"
+
+# English: "Ban Duration:"
+players.ban_duration: "封禁时长："
+
+# English: "ACTION"
+players.col_action: "操作"
+
+# English: "ACTIONS"
+players.col_actions: "操作"
+
+# English: "ID"
+players.col_id: "ID"
+
+# English: "IP / PING"
+players.col_ip_ping: "IP / 延迟"
+
+# English: "LVL / HP"
+players.col_lvl_hp: "等级 / 生命"
+
+# English: "PLAYER NAME"
+players.col_name: "玩家名称"
+
+# English: "PERMISSION LEVEL"
+players.col_perm: "权限等级"
+
+# English: "PLATFORM ID"
+players.col_platform: "平台 ID"
+
+# English: "PLATFORM"
+players.col_platform_short: "平台"
+
+# English: "USER ID"
+players.col_userid: "用户 ID"
+
+# English: "Display Name"
+players.display_name_hint: "显示名称"
+
+# English: "File: %{path}"
+players.file_line: "文件：%{path}"
+
+# English: "Kick"
+players.kick: "踢出"
+
+# English: "Level %{lvl}"
+players.level_n: "权限等级 %{lvl}"
+
+# English: "LIVE CONNECTED PLAYERS (%{count})"
+players.live_header: "实时在线玩家 (%{count})"
+
+# English: "No players currently connected."
+players.none_connected: "当前没有玩家在线。"
+
+# English: "(Server offline — start server for live management)"
+players.offline_note: "（服务器离线 — 启动后可实时管理）"
+
+# English: "Kick / Ban Reason:"
+players.reason_label: "踢出 / 封禁原因："
+
+# English: "Refresh Now"
+players.refresh_now: "立即刷新"
+
+# English: "Save serveradmin.xml"
+players.save_xml: "保存 serveradmin.xml"
+
+# English: "Admins & Moderators (%{count})"
+players.tab_admins: "管理员与版主 (%{count})"
+
+# English: "Banned Players (%{count})"
+players.tab_blacklist: "封禁列表 (%{count})"
+
+# English: "Command Permissions (%{count})"
+players.tab_commands: "命令权限 (%{count})"
+
+# English: "Whitelist (%{count})"
+players.tab_whitelist: "白名单 (%{count})"
+
+# English: "days"
+players.unit.days: "天"
+
+# English: "hours"
+players.unit.hours: "小时"
+
+# English: "minutes"
+players.unit.minutes: "分钟"
+
+# English: "months"
+players.unit.months: "月"
+
+# English: "weeks"
+players.unit.weeks: "周"
+
+# English: "years"
+players.unit.years: "年"
+
+# English: "User ID (e.g. 76561198...)"
+players.userid_hint: "用户 ID (例如 76561198...)"
+
+# English: "PERSISTENT ACCESS CONTROL (serveradmin.xml)"
+players.xml_header: "持久化访问控制 (serveradmin.xml)"
+
+# ==============================================================================
+# Section: Server Operations & Console (45 strings)
+# ==============================================================================
+
+# English: "Check Updates"
+ops.check_updates: "检查更新"
+
+# English: "Checking..."
+ops.checking: "检查中..."
+
+# English: "Clear Log"
+ops.clear_log: "清空日志"
+
+# English: "LIVE SERVER CONSOLE & ACTIVITY LOG"
+ops.console_header: "实时服务器控制台与活动日志"
+
+# English: "Downloader: %{tool}  •  Target Steam Build: %{build}"
+ops.downloader_target_build: "下载器：%{tool}  •  目标 Steam 版本：%{build}"
+
+# English: "Downloader: %{tool}  •  Installed: %{inst}  •  Latest Steam: %{rem}"
+ops.drawer_meta: "下载器：%{tool}  •  已安装：%{inst}  •  Steam 最新：%{rem}"
+
+# English: "SERVER VERSION, UPDATES & FILES"
+ops.drawer_title: "服务端版本、更新与文件"
+
+# English: "Folder: %{path}"
+ops.folder_line: "目录：%{path}"
+
+# English: "Hide Custom Install Folder & Build Details [-]"
+ops.hide_install_details: "隐藏自定义安装目录与构建详情 [-]"
+
+# English: "Hide polling"
+ops.hide_polling: "隐藏轮询日志"
+
+# English: "Hide periodic lp, mem, augerstats, gettime, and Telnet connection/disconnection lines"
+ops.hide_polling_hint: "隐藏周期性的 lp、mem、augerstats、gettime 及 Telnet 连接/断开日志"
+
+# English: "Install 7DTD Server & Required Tools (1-Click)"
+ops.install_1click: "一键安装 7DTD 服务端与所需工具"
+
+# English: "Install 7DTD Server (%{branch}) & Tools"
+ops.install_branch: "安装 7DTD 服务端 (%{branch}) 与工具"
+
+# English: "Install Folder:"
+ops.install_folder: "安装目录："
+
+# English: "%{active}/%{total} Active (%{eac})"
+ops.mods_active: "%{active}/%{total} 已启用 (%{eac})"
+
+# English: "%{active}/%{total} Active (EAC Conflict)"
+ops.mods_conflict: "%{active}/%{total} 已启用（EAC 冲突）"
+
+# English: "Mods:"
+ops.mods_label: "模组："
+
+# English: "- Not Installed"
+ops.not_installed_dash: "- 未安装"
+
+# English: "Choose a 7 Days to Die version below and click Install to download the server and required tools automatically."
+ops.onboarding_desc: "在下方选择 7 日杀版本并点击安装，自动下载服务端及所需工具。"
+
+# English: "Overwrite with %{branch}"
+ops.overwrite_with: "覆盖安装 %{branch}"
+
+# English: "Players:"
+ops.players_label: "玩家："
+
+# English: "%{count} Online"
+ops.players_online: "%{count} 在线"
+
+# English: "Process:"
+ops.process_label: "进程："
+
+# English: "Quick Telnet:"
+ops.quick_telnet: "快捷命令："
+
+# English: "Reinstall / Update"
+ops.reinstall_update: "重新安装 / 更新"
+
+# English: "Restart"
+ops.restart: "重启"
+
+# English: "Send Command"
+ops.send_command: "发送命令"
+
+# English: "Server Version:"
+ops.server_version: "服务端版本："
+
+# English: "Setup Wizard"
+ops.setup_wizard: "配置向导"
+
+# English: "Custom Install Folder & Build Details [+]"
+ops.show_install_details: "自定义安装目录与构建详情 [+]"
+
+# English: "Start Server"
+ops.start_server: "启动服务器"
+
+# English: "Stop Server"
+ops.stop_server: "停止服务器"
+
+# English: "Telnet Console:"
+ops.telnet_console: "Telnet 控制台："
+
+# English: "Enter 7DTD console command (e.g. say \"Server restarting in 5 minutes\", saveworld, kick ...)"
+ops.telnet_hint: "输入 7DTD 控制台命令（如 say \"服务器即将重启\"、saveworld、kick ...）"
+
+# English: "UDP Port:"
+ops.udp_port: "UDP 端口："
+
+# English: "UPDATE AVAILABLE"
+ops.update_available_badge: "有可用更新"
+
+# English: "Update Server [+]"
+ops.update_server_show: "更新服务器 [+]"
+
+# English: "Update to Build %{build}"
+ops.update_to_build: "更新至 Build %{build}"
+
+# English: "Verify Files"
+ops.verify_files: "验证文件"
+
+# English: "Run SteamCMD / DepotDownloader validate to repair corrupted or missing files"
+ops.verify_files_hint: "运行 SteamCMD / DepotDownloader 校验并修复损坏或缺失的文件"
+
+# English: "Version / Branch:"
+ops.version_branch: "版本 / 分支："
+
+# English: "Version & Files [-]"
+ops.version_files_hide: "版本与文件 [-]"
+
+# English: "Version & Files [+]"
+ops.version_files_show: "版本与文件 [+]"
+
+# English: "World:"
+ops.world_label: "世界："
+
+# English: "%{name} (Missing)"
+ops.world_missing: "%{name}（缺失）"
+
+# ==============================================================================
+# Section: Server Settings & Wizard (46 strings)
+# ==============================================================================
+
+# English: "Telnet, Web Dashboard & Admin"
+config.cat.admin: "Telnet、网页后台与管理"
+
+# English: "Gameplay, Sandbox & Survival"
+config.cat.gameplay: "玩法、沙盒与生存"
+
+# English: "Server Identity & Region"
+config.cat.identity: "服务器标识与地区"
+
+# English: "Land Claim & Anti-Cheat"
+config.cat.land_claim: "领地石与反作弊"
+
+# English: "Networking & Slots"
+config.cat.networking: "网络与人数槽位"
+
+# English: "Performance & Dynamic Mesh"
+config.cat.performance: "性能与动态网格"
+
+# English: "Sandbox Options (V3.4+)"
+config.cat.sandbox: "沙盒选项 (V3.4+)"
+
+# English: "World & Save Management"
+config.cat.world: "世界与存档管理"
+
+# English: "Zombies, Blood Moon & Loot"
+config.cat.zombies: "丧尸、血月与战利品"
+
+# English: "CATEGORIES"
+config.categories: "配置分类"
+
+# English: "Export Server Backup (.zip)..."
+config.export_backup: "导出服务器备份 (.zip)..."
+
+# English: "Back up serverconfig.auger.xml, serveradmin.xml, and the active modlist (with Nexus IDs)"
+config.export_backup_hint: "备份 serverconfig.auger.xml、serveradmin.xml 及活动模组列表（含 Nexus ID）"
+
+# English: "Filter:"
+config.filter: "筛选："
+
+# English: "Import / Export  v"
+config.import_export: "导入 / 导出  v"
+
+# English: "From Map Folder..."
+config.import_folder: "从地图文件夹..."
+
+# English: "Copy an extracted map folder (containing map_info.xml) into GeneratedWorlds"
+config.import_folder_hint: "将已解压的地图文件夹（包含 map_info.xml）复制到 GeneratedWorlds"
+
+# English: "+ Import Map..."
+config.import_map: "+ 导入地图..."
+
+# English: "Import Raw Config XML..."
+config.import_raw_xml: "导入原始配置 XML..."
+
+# English: "Import a standalone serverconfig.xml (or custom <ServerSettings> XML) from disk"
+config.import_raw_xml_hint: "从磁盘导入独立的 serverconfig.xml"
+
+# English: "From .zip Archive..."
+config.import_zip: "从 .zip 压缩包..."
+
+# English: "Extract a downloaded custom map .zip directly into GeneratedWorlds"
+config.import_zip_hint: "将下载的自定义地图 .zip 直接解压到 GeneratedWorlds"
+
+# English: "Open GeneratedWorlds Folder"
+config.open_worlds_folder: "打开 GeneratedWorlds 文件夹"
+
+# English: "Open the server's GeneratedWorlds directory in File Explorer"
+config.open_worlds_folder_hint: "在文件管理器中打开服务器的 GeneratedWorlds 目录"
+
+# English: "Open XML"
+config.open_xml: "打开 XML"
+
+# English: "Rescan Worlds on Disk"
+config.rescan_worlds: "重新扫描磁盘上的世界"
+
+# English: "Reset Defaults"
+config.reset_defaults: "恢复默认"
+
+# English: "Restore Server Backup (.zip)..."
+config.restore_backup: "恢复服务器备份 (.zip)..."
+
+# English: "Restore server configuration, admin rules, and modlist from an Auger backup .zip (with auto-download for missing Nexus mods)"
+config.restore_backup_hint: "从 Auger 备份 .zip 恢复配置、权限规则及模组列表"
+
+# English: "All (%{count})"
+config.sandbox_all: "全部 (%{count})"
+
+# English: "Crafting"
+config.sandbox_cat.crafting: "制作"
+
+# English: "Entities"
+config.sandbox_cat.entities: "实体与丧尸"
+
+# English: "General"
+config.sandbox_cat.general: "常规"
+
+# English: "Misc"
+config.sandbox_cat.misc: "其他"
+
+# English: "Resources"
+config.sandbox_cat.resources: "资源"
+
+# English: "Tasks"
+config.sandbox_cat.tasks: "任务"
+
+# English: "Traders"
+config.sandbox_cat.traders: "商人"
+
+# English: "World"
+config.sandbox_cat.world: "世界"
+
+# English: "Custom"
+config.sandbox_custom: "自定义"
+
+# English: "Hide"
+config.sandbox_hide: "隐藏"
+
+# English: "Inspect"
+config.sandbox_inspect: "查看"
+
+# English: "Modified (%{count})"
+config.sandbox_modified: "已修改 (%{count})"
+
+# English: "Preset:"
+config.sandbox_preset: "预设:"
+
+# English: "Reset Sandbox Defaults"
+config.sandbox_reset: "重置沙盒默认值"
+
+# English: "V3.4+ · %{preset} · %{count} override(s)"
+config.sandbox_summary: "V3.4+ · %{preset} · %{count} 项覆盖"
+
+# English: "Save Configuration"
+config.save: "保存配置"
+
+# English: "Search settings..."
+config.search_hint: "搜索设置..."
+
+# ==============================================================================
+# Section: Sidebar & Navigation (26 strings)
+# ==============================================================================
+
+# English: "Companion"
+nav.companion: "伴侣同步"
+
+# English: "Configuration"
+nav.configuration: "服务器配置"
+
+# English: "NAVIGATION"
+nav.header: "导航"
+
+# English: "Mods"
+nav.mods: "模组管理"
+
+# English: "Operations"
+nav.operations: "运行控制台"
+
+# English: "Players & Access"
+nav.players_access: "玩家与权限"
+
+# English: "Scheduler"
+nav.scheduler: "定时任务"
+
+# English: "ON"
+sidebar.badge_on: "开启"
+
+# English: "UNSAVED"
+sidebar.badge_unsaved: "未保存"
+
+# English: "Edit Admin XML"
+sidebar.edit_admin_xml: "编辑管理员 XML"
+
+# English: "Open serveradmin.xml in your default text editor"
+sidebar.edit_admin_xml_hint: "在默认文本编辑器中打开 serveradmin.xml"
+
+# English: "Edit Config XML"
+sidebar.edit_config_xml: "编辑配置 XML"
+
+# English: "Open serverconfig.auger.xml in your default text editor"
+sidebar.edit_config_xml_hint: "在默认文本编辑器中打开 serverconfig.auger.xml"
+
+# English: "Manage (%{count})"
+sidebar.manage_btn: "管理 (%{count})"
+
+# English: "View, rename, import, auto-scan, or delete server instances"
+sidebar.manage_hint: "查看、重命名、导入、扫描或删除服务器实例"
+
+# English: "Manage Servers (%{count})..."
+sidebar.manage_servers_menu: "管理服务器 (%{count})..."
+
+# English: "+ New Server"
+sidebar.new_server_btn: "+ 新建服务器"
+
+# English: "Create & install a new isolated server instance with auto-incremented ports"
+sidebar.new_server_hint: "创建并安装新的独立服务器实例（自动递增端口）"
+
+# English: "+ New Server Install..."
+sidebar.new_server_install: "+ 新建服务器安装..."
+
+# English: "Open Server Folder"
+sidebar.open_server_folder: "打开服务器目录"
+
+# English: "Open the active server directory in File Explorer"
+sidebar.open_server_folder_hint: "在文件资源管理器中打开当前服务器目录"
+
+# English: "QUICK TOOLS"
+sidebar.quick_tools: "快捷工具"
+
+# English: "Restart Auger"
+sidebar.restart_auger: "重启 Auger"
+
+# English: "Restart Auger without stopping any running 7 Days to Die servers"
+sidebar.restart_auger_hint: "重启 Auger 而不停止正在运行的 7 日杀服务器"
+
+# English: "SERVER"
+sidebar.server_header: "服务器"
+
+# English: "SWITCH SERVER INSTANCE"
+sidebar.switch_instance: "切换服务器实例"
+
+# ==============================================================================
+# Section: Task & Restart Scheduler (8 strings)
+# ==============================================================================
+
+# English: "Current: %{time}"
+scheduler.current_time: "当前时间: %{time}"
+
+# English: "No scheduled tasks yet. Click '+ Daily 4 AM Restart', '+ 30m Chat Message', or '+ New Schedule' above to add one."
+scheduler.empty_msg: "暂无定时任务。点击上方 '+ 每日凌晨4点重启'、'+ 每30分钟聊天公告' 或 '+ 新建定时任务' 添加。"
+
+# English: "+ New Schedule"
+scheduler.new_btn: "+ 新建定时任务"
+
+# English: "+ 30m Chat Message"
+scheduler.preset_chat_btn: "+ 每30分钟聊天公告"
+
+# English: "+ Daily 4 AM Restart"
+scheduler.preset_restart_btn: "+ 每日凌晨4点重启"
+
+# English: "Automate recurring chat announcements, RCON commands, and graceful server restarts with live countdown warnings."
+scheduler.subtitle: "自动执行定时聊天公告、RCON 命令以及带倒计时提示的优雅重启。"
+
+# English: "Scheduler Timezone:"
+scheduler.timezone: "调度器时区："
+
+# English: "Command & Restart Scheduler"
+scheduler.title: "命令与重启定时调度"
+

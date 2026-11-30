@@ -1,887 +1,2300 @@
-app:
-  subtitle: Gestionnaire de serveur 7D2D
-  full_subtitle: Gestionnaire de serveur dédié 7 Days to Die
-  client_subtitle: Synchronisation de mods 7 Days to Die
-  settings_btn: Paramètres
-common:
-  browse_ellipsis: Parcourir...
-  cancel: Annuler
-  change_ellipsis: Changer...
-  clear: Effacer
-  connect: Connecter
-  continue: Continuer
-  disabled: Désactivé
-  download: Télécharger
-  enabled: Activé
-  folder: Dossier
-  free: Gratuit
-  none: Aucun
-  open: Ouvrir
-  premium: Premium
-  reload: Recharger
-  remove: Retirer
-  selecting: Sélection...
-  size: Taille
-  sync: Synchro
-  update: Mettre à jour
-  verify: Vérifier
-  version: Version
-cols:
-  name: NOM
-  size: TAILLE
-  source: SOURCE
-  status: STATUT
-  sync: SYNCHRO
-  type: TYPE
-  version: VERSION
-status:
-  empty: VIDE
-  not_installed: NON INSTALLÉ
-  online: EN LIGNE
-  ready: PRÊT
-  starting: DÉMARRAGE
-  stopping: ARRÊT
-  working: EN COURS
-toast:
-  confirmed: CONFIRMÉ
-  dismiss: Fermer (%{secs}s)
-  error: ERREUR
-  info: INFO
-  notice: AVIS
-banners:
-  release_notes: Notes de version
-  update_available: Auger v%{latest} est disponible (actuellement v%{current}).
-  update_now: Mettre à jour vers v%{latest}
-nav:
-  header: NAVIGATION
-  operations: Opérations
-  players_access: Joueurs & Accès
-  configuration: Configuration
-  mods: Mods
-  scheduler: Planificateur
-  companion: Companion
-sidebar:
-  badge_on: 'ON'
-  badge_unsaved: NON ENR.
-  server_header: SERVEUR
-  switch_instance: CHANGER D'INSTANCE SERVEUR
-  new_server_install: + Nouvelle installation...
-  manage_servers_menu: Gérer les serveurs (%{count})...
-  new_server_btn: + Nouveau serveur
-  new_server_hint: Créer et installer une nouvelle instance isolée avec ports automatiques
-  manage_btn: Gérer (%{count})
-  manage_hint: Afficher, renommer, importer, scanner ou supprimer des serveurs
-  restart_auger: Redémarrer Auger
-  restart_auger_hint: Redémarrer Auger sans arrêter les serveurs 7 Days to Die en cours
-  edit_admin_xml: Éditer Admin XML
-  edit_admin_xml_hint: Ouvrir serveradmin.xml dans votre éditeur de texte par défaut
-  edit_config_xml: Éditer Config XML
-  edit_config_xml_hint: Ouvrir serverconfig.auger.xml dans votre éditeur de texte par défaut
-  open_server_folder: Ouvrir le dossier serveur
-  open_server_folder_hint: Ouvrir le répertoire du serveur actif dans l'explorateur
-  quick_tools: OUTILS RAPIDES
-ops:
-  checking: Vérification...
-  not_installed_dash: '- Non installé'
-  onboarding_desc: Choisissez une version de 7 Days to Die ci-dessous et cliquez sur Installer pour tout télécharger.
-  server_version: 'Version du serveur :'
-  check_updates: Vérifier MàJ
-  install_1click: Installer serveur 7DTD & outils (1 clic)
-  install_branch: Installer serveur 7DTD (%{branch}) & outils
-  hide_install_details: Masquer dossier & détails de build [-]
-  show_install_details: Dossier d'installation & détails [+]
-  folder_line: 'Dossier : %{path}'
-  install_folder: 'Dossier d''installation :'
-  downloader_target_build: 'Outil : %{tool}  •  Build Steam cible : %{build}'
-  update_available_badge: MÀJ DISPONIBLE
-  stop_server: Arrêter
-  restart: Redémarrer
-  start_server: Démarrer
-  version_files_hide: Version & fichiers [-]
-  version_files_show: Version & fichiers [+]
-  update_server_show: Mettre à jour [+]
-  setup_wizard: Assistant
-  udp_port: 'Port UDP :'
-  players_label: 'Joueurs :'
-  players_online: '%{count} en ligne'
-  world_label: 'Monde :'
-  world_missing: '%{name} (Manquant)'
-  mods_label: 'Mods :'
-  mods_conflict: '%{active}/%{total} actifs (Conflit EAC)'
-  mods_active: '%{active}/%{total} actifs (%{eac})'
-  process_label: 'Processus :'
-  drawer_title: VERSION DU SERVEUR, MISES À JOUR & FICHIERS
-  drawer_meta: 'Outil : %{tool}  •  Installée : %{inst}  •  Steam : %{rem}'
-  version_branch: 'Version / Branche :'
-  verify_files: Vérifier fichiers
-  verify_files_hint: Exécuter la validation SteamCMD / DepotDownloader pour réparer les fichiers
-  overwrite_with: Remplacer par %{branch}
-  update_to_build: Mettre à jour (%{build})
-  reinstall_update: Réinstaller / MàJ
-  console_header: CONSOLE EN DIRECT & JOURNAL D'ACTIVITÉ
-  clear_log: Effacer
-  hide_polling: Masquer sondages
-  hide_polling_hint: Masquer les lignes périodiques lp, mem, augerstats, gettime et Telnet
-  quick_telnet: 'Telnet rapide :'
-  telnet_console: 'Console Telnet :'
-  telnet_hint: Entrez une commande 7DTD (ex. say "Redémarrage dans 5 min", saveworld, kick ...)
-  send_command: Envoyer
-players:
-  live_header: JOUEURS CONNECTÉS (%{count})
-  offline_note: (Serveur hors ligne — démarrez pour gérer en direct)
-  refresh_now: Actualiser
-  reason_label: 'Motif d''expulsion / ban :'
-  ban_duration: 'Durée du ban :'
-  col_id: ID
-  col_name: JOUEUR
-  col_platform: ID PLATEFORME
-  col_ip_ping: IP / PING
-  col_lvl_hp: NIV. / PV
-  col_perm: NIVEAU DE PERMISSION
-  col_actions: ACTIONS
-  none_connected: Aucun joueur connecté actuellement.
-  kick: Expulser
-  ban: Bannir
-  xml_header: CONTRÔLE D'ACCÈS PERSISTANT (serveradmin.xml)
-  file_line: 'Fichier : %{path}'
-  save_xml: Enregistrer serveradmin.xml
-  tab_admins: Admins & Modérateurs (%{count})
-  tab_whitelist: Liste blanche (%{count})
-  tab_blacklist: Joueurs bannis (%{count})
-  tab_commands: Permissions commandes (%{count})
-  unit:
-    minutes: minutes
-    hours: heures
-    days: jours
-    weeks: semaines
-    months: mois
-    years: ans
-  userid_hint: ID utilisateur (ex. 76561198...)
-  display_name_hint: Nom affiché
-  level_n: Niveau %{lvl}
-  add_admin: Ajouter un admin
-  col_platform_short: PLATEFORME
-  col_userid: ID UTILISATEUR
-  col_action: ACTION
-config:
-  filter: 'Filtre :'
-  search_hint: Rechercher...
-  save: Enregistrer configuration
-  open_xml: Ouvrir XML
-  import_export: Importer / Exporter  v
-  export_backup: Exporter sauvegarde (.zip)...
-  export_backup_hint: Sauvegarder serverconfig.auger.xml, serveradmin.xml et la liste de mods
-  restore_backup: Restaurer sauvegarde (.zip)...
-  restore_backup_hint: Restaurer configuration, règles admin et mods depuis une sauvegarde Auger
-  import_raw_xml: Importer XML brut...
-  import_raw_xml_hint: Importer un fichier serverconfig.xml autonome depuis le disque
-  reset_defaults: Réinitialiser
-  categories: CATÉGORIES
-  cat:
-    identity: Identité du serveur & région
-    networking: Réseau & emplacements
-    world: Monde & sauvegardes
-    gameplay: Gameplay, sandbox & survie
-    zombies: Zombies, lune de sang & butin
-    sandbox: Options Sandbox (V3.4+)
-    performance: Performance & maillage dynamique
-    land_claim: Revendication & anti-triche
-    admin: Telnet, tableau web & admin
-  import_map: + Importer une carte...
-  import_zip: Depuis une archive .zip...
-  import_zip_hint: Extraire un .zip de carte personnalisée directement dans GeneratedWorlds
-  import_folder: Depuis un dossier de carte...
-  import_folder_hint: Copier un dossier de carte extrait (contenant map_info.xml) dans GeneratedWorlds
-  open_worlds_folder: Ouvrir le dossier GeneratedWorlds
-  open_worlds_folder_hint: Ouvrir le répertoire GeneratedWorlds du serveur dans l'explorateur
-  rescan_worlds: Rechercher les mondes sur le disque
-  sandbox_custom: Personnalisé
-  sandbox_summary: V3.4+ · %{preset} · %{count} modification(s)
-  sandbox_inspect: Inspecter
-  sandbox_hide: Masquer
-  sandbox_preset: 'Préréglage :'
-  sandbox_reset: Réinitialiser les options Sandbox
-  sandbox_all: Tout (%{count})
-  sandbox_modified: Modifié (%{count})
-  sandbox_cat:
-    general: Général
-    entities: Entités
-    world: Monde
-    resources: Ressources
-    crafting: Fabrication
-    tasks: Tâches
-    traders: Marchands
-    misc: Divers
-mods:
-  tab_installed: Installés (%{active}/%{total})
-  tab_nexus: Nexus Mods
-  tab_catalog: Catalogue & URL
-  folders_menu: Dossiers  v
-  open_global_library: Ouvrir bibliothèque globale
-  open_server_folder: Ouvrir dossier Mods serveur
-  rescan_folders: Rescanner dossiers
-  rescan_folders_hint: Rescanner la bibliothèque globale et le dossier Mods du serveur
-  compat_warning_badge: COMPATIBILITÉ
-  disable_eac_fix: Désactiver EAC & Crossplay (1 clic)
-  server_online_badge: SERVEUR EN LIGNE
-  staged_restart_msg: Changements prêts. Redémarrez le serveur pour charger le dossier Mods.
-  startup_load_note: 7 Days to Die charge les mods au démarrage. Arrêtez le serveur avant de retirer des DLL ou redémarrez.
-  restart_to_apply: Redémarrer pour appliquer
-  filter_all: Tous
-  filter_updates: Mises à jour
-  filter_needs_client: Requis joueurs
-  add_mods_menu: + Ajouter mods  v
-  import_archive: Importer archive (.zip / .7z / .rar)...
-  import_folder: Importer dossier extrait...
-  import_folder_hint: Dossier contenant ModInfo.xml (ou plusieurs mods)
-  import_client: Importer depuis mon client 7DTD
-  browse_nexus: Parcourir Nexus Mods
-  curated_catalog_url: Catalogue / installer via URL
-  install_zip: Installer .zip
-  install_zip_hint: Sélectionner des archives .zip / .7z / .rar à installer
-  compat:
-    builtin: Intégré
-    builtin_desc: Mod officiel intégré Fun Pimps. Sûr avec EAC & Crossplay.
-    xml: XML
-    xml_desc: Modlet XML. Côté serveur uniquement ; inutile pour les joueurs.
-    assets: Ressources
-    assets_desc: Ressources personnalisées. Les joueurs doivent aussi l'installer.
-    dll: C# DLL
-    dll_desc: Code C# / Harmony. Les joueurs doivent l'installer et EAC/Crossplay doivent être coupés.
-  col_on_name: ACT  NOM
-  by_author: par %{author}
-  showing_footer: '%{shown} sur %{total} mods affichés  ·  cliquez sur une ligne pour les détails'
-  check_updates_hint: Vérifier sur Nexus Mods les mises à jour des mods suivis
-  bundle_players: Empaqueter pour les joueurs
-  bundle_players_hint: Créer un fichier .zip unique des mods client activés à partager aux joueurs
-  bundle_players_disabled: Aucun mod client activé à empaqueter
-  search_hint: Rechercher nom, dossier, auteur...
-  sort_label: Trier
-  sort_name: Nom
-  sort_enabled: Activés d'abord
-  sort_type: Type
-  sort_source: Source
-  bulk_menu: Lot v
-  enable_all_shown: Tout activer (%{count})
-  disable_all_shown: Tout désactiver (%{count})
-  disable_all_hint: Arrêtez le serveur avant de désactiver des mods DLL
-scheduler:
-  title: Planificateur de commandes & redémarrages
-  subtitle: Automatisez les annonces chat, commandes RCON et redémarrages avec compte à rebours.
-  new_btn: + Nouvelle tâche
-  preset_chat_btn: + Message 30m
-  preset_restart_btn: + Redém. 4h00
-  timezone: 'Fuseau horaire :'
-  current_time: 'Actuel : %{time}'
-  empty_msg: Aucune tâche planifiée. Cliquez ci-dessus sur '+ Redémarrage quotidien 4h', '+ Message chat 30m' ou '+ Nouvelle tâche'.
-companion:
-  title: Synchro Companion & paramètres de connexion
-  listening_port: ÉCOUTE :%{port}
-  active_dl_unlim: 'Téléchargements actifs : %{active}'
-  active_dl_capped: 'Téléchargements actifs : %{active}/%{max}'
-  desc: Contrôle comment les joueurs sous Auger-Client se connectent et téléchargent les mods.
-  enable_api: Autoriser l'API Auger-Client (même si les pages web sont coupées)
-  enable_api_hint: Garde /api/v1/servers, manifestes et téléchargements actifs pour Auger-Client.
-  tcp_port: 'Port TCP :'
-  apply_port: Appliquer
-  public_mod_list: Autoriser liste publique et téléchargements même avec ServerPassword
-  public_mod_list_hint: Si décoché, Auger-Client demande le mot de passe du serveur.
-  allow_direct_dl: Laisser les joueurs télécharger les mods directement depuis ce serveur
-  allow_direct_dl_hint: Si coupé, Auger-Client demande la clé API Nexus aux joueurs.
-  bandwidth_limit: 'Limite totale de bande passante :'
-  unlimited: Illimité
-  mbps_total_cap: (plafond total de %{mbps} Mbit/s)
-  max_concurrent: 'Téléchargements simultanés max :'
-  max_concurrent_hint: Nombre maximal d'archives servies simultanément (0 = illimité). Les requêtes en excès patientent en file.
-  concurrent_unlimited_note: (Transferts simultanés illimités)
-  concurrent_queued_note: (Les demandes supplémentaires patientent en file pour ne jamais saturer les paquets du serveur de jeu)
-  web_landing_title: Page d'accueil web (http://<server_ip>:%{port}/)
-  open_web_admin: Ouvrir l'admin web
-  open_web_page: Ouvrir la page web
-  web_landing_desc: Configurez si une page web est servie lorsque les joueurs visitent le port Companion et son contenu.
-  enable_web_landing: Activer la page d'accueil web (GET /)
-  enable_web_landing_hint: Si décoché, les navigateurs obtiendront 404 sur / tandis que l'API Auger-Client continuera de fonctionner.
-  enable_web_admin: Activer la console d'administration web (/admin)
-  enable_web_admin_hint: Permet la connexion admin (nécessite TelnetPassword ou mot de passe admin Companion). Fonctionne même si la page d'accueil est désactivée.
-  show_admin_link: Afficher le lien « Admin serveur » sur la page publique (/)
-  welcome_msg: 'Message de bienvenue :'
-  welcome_msg_hint: Message d'annonce facultatif affiché aux joueurs sur la page web...
-  discord_url: 'URL d''invitation Discord :'
-  discord_url_hint: Facultatif, ex. https://discord.gg/yourserver
-  what_serves: 'Contenu affiché sur la page web :'
-  show_client_dl_btn: Afficher le bouton « Télécharger l'application Auger-Client »
-  show_mods_list: Afficher la liste des mods actifs et les liens Nexus Mods
-  allow_web_direct_links: Autoriser les liens .zip directs sur la page web pour les mods hors Nexus
-  stats_title: Page publique des statistiques joueurs (/stats)
-  open_stats_page: Ouvrir les statistiques
-  stats_desc: Affiche les joueurs en ligne et l'historique de la sauvegarde (niveau, éliminations, morts, score, etc.). Seuls les pseudos sont affichés — jamais d'ID Steam/EOS ni d'IP.
-  enable_stats_page: Activer la page publique de statistiques (/stats)
-  enable_stats_page_hint: Sert /stats et /api/stats à partir des fichiers Player/*.ttp de la sauvegarde actuelle.
-  stats_helper_label: 'Mod d''aide aux statistiques (AugerStats) :'
-  installed_badge: Installé
-  not_installed_badge: Non installé
-  remove_stats_helper: Supprimer l'aide aux statistiques
-  remove_stats_helper_hint: Supprime AugerStats du dossier Mods du serveur (effectif au prochain redémarrage).
-  install_stats_helper: Installer l'aide aux statistiques
-  install_stats_helper_hint: Installe un petit mod C# uniquement serveur (AugerStats) qui enregistre des statistiques en direct (Game Stage, temps de jeu, jours survécus, distance parcourue) pour /stats. Aucun téléchargement requis pour les joueurs.
-  shared_mods_title: Aperçu des mods partagés — %{name}
-  shared_mods_desc: 'Choisissez comment chaque mod activé est partagé avec les joueurs. Par défaut, les mods locaux sont téléchargés depuis votre serveur. Note : servir des mods tiers redistribue leurs fichiers ; assurez-vous d''avoir l''autorisation de l''auteur.'
-  badge_client_req: CLIENT REQUIS
-  badge_server_only: SERVEUR UNIQUEMENT
-  badge_hidden_builtin: MASQUÉ / INTÉGRÉ
-  server_download: Téléchargement serveur
-  nexus_id_btn: ID Nexus
-modals:
-  select_files: 'Sélectionner fichiers — %{mod_name} (Nexus #%{mod_id})'
-  new_server: Créer & installer une nouvelle instance serveur
-  manage_servers: Gérer les installations et instances
-  delete_instance: Retirer ou supprimer l'instance
-  concurrent_launch: Avis de lancement simultané
-  restore_backup: Restaurer sauvegarde serveur
-wizard:
-  title: ASSISTANT DE CONFIGURATION INITIALE
-  step1: 1. IDENTITÉ & ACCÈS
-  step2: 2. MONDE & CARTE
-  step3: 3. DIFFICULTÉ & LUNE DE SANG
-  subtitle: Vérifiez ces paramètres essentiels avant de démarrer le serveur dédié 7 Days to Die. Tout peut être modifié ultérieurement.
-  next_step: Suivant ->
-  prev_step: <- Précédent
-  save_and_start: Enregistrer & démarrer
-  save_config: Enregistrer config
-client:
-  nav:
-    home: Accueil
-    server_mods: Mods du serveur
-    my_mods: Mes mods
-    settings: Paramètres
-  sidebar:
-    server: Serveur
-    not_connected: Non connecté
-    profile: Profil
-    not_set: Non défini
-  mod_status:
-    ready: Prêt
-    in_library: En bibliothèque
-    update: MàJ
-    missing: Manquant
-    unavailable: Indisponible
-  mod_details:
-    no_description: Aucune description fournie.
-    server_version: Version serveur
-    your_version: Votre version
-  home:
-    join_title: Rejoindre un serveur
-    join_subtitle: Entrez l'adresse du serveur et Auger-Client préparera votre jeu.
-    server_address: Adresse du serveur
-    server_password: Mot de passe du serveur
-    server_password_hint: Mot de passe pour rejoindre en jeu
-    sync_mods: Synchroniser
-    sync_mods_count: Synchroniser (%{count} à charger)
-    enter_address_first: Entrez d'abord l'IP ou l'adresse du serveur
-    recent: 'Récents :'
-    join_footer_tip: Pas d'adresse ? Demandez à l'admin ou sur le Discord du serveur. Vos mods personnels restent en sécurité.
-    join_discord: Rejoindre le Discord
-    no_mods_needed: Ce serveur ne nécessite aucun mod sur votre PC
-    mods_ready: '%{ready} sur %{required} mods prêts'
-    view_all_mods: Voir tous les mods
-    extra_mods_off: '%{count} de vos propres mods seront désactivés pendant la session.'
-    connect_nexus_below: Connectez Nexus Mods ci-dessous pour les %{count} dernier(s) mod(s).
-    download_nexus_below: Téléchargez les %{count} dernier(s) mod(s) depuis Nexus Mods ci-dessous.
-    mods_need_admin: '%{count} mod(s) nécessitent l''aide de l''admin (voir ci-dessous).'
-    check_again: Revérifier
-    check_again_hint: Revérifier les mods présents sur votre PC
-    change_server: Changer de serveur
-    eac_off: EAC coupé
-    eac_on: EAC actif
-    eac_off_hint: Ce serveur requiert EasyAntiCheat désactivé. Jouer lance le jeu ainsi.
-    eac_on_hint: Ce serveur fonctionne avec EasyAntiCheat activé.
-    play_short: Jouer
-    game_not_found: 7 Days to Die est introuvable sur ce PC.
-    choose_game_folder: Choisir dossier du jeu
-    play_launch: 'Jouer : lancer 7 Days to Die et rejoindre'
-    play_eac_off_note: Lance le jeu sans EasyAntiCheat et vous connecte automatiquement.
-    play_note: Lance le jeu et vous connecte automatiquement.
-    recheck_server_hint: Revérifier les changements de mods sur le serveur
-    connect_nexus_title: Connectez votre compte Nexus Mods
-    connect_nexus_desc: Ce serveur ne partage pas les fichiers directement ; %{count} mod(s) viennent de Nexus Mods (un compte gratuit suffit).
-    nexus_step1: Ouvrez la page clé API Nexus Mods et connectez-vous.
-    open_api_key_page: Ouvrir page clé API
-    nexus_step2_title: Faites défiler tout en bas de la page.
-    nexus_step2_desc: Votre Personal API Key est tout en bas. Cliquez sur Copy (ou Request an API key).
-    nexus_step3: Collez-la ici et cliquez sur Connecter.
-    tier_premium_title: 'Nexus Premium :'
-    tier_premium_desc: les mods sont téléchargés et installés automatiquement.
-    tier_free_title: 'Compte gratuit :'
-    tier_free_desc: la liste se synchronise, vous cliquez sur Télécharger puis 'Mod Manager Download'.
-    free_nexus_title: Télécharger depuis Nexus Mods (%{count})
-    free_nexus_desc: 'Les comptes gratuits nécessitent un clic par mod : cliquez sur Télécharger puis sur ''Mod Manager Download''.'
-    open_again: Rouvrir
-    waiting_click: En attente de votre clic...
-    open_all: Tout ouvrir (%{count})
-    open_all_hint: Ouvre chaque page de mod dans votre navigateur
-    have_premium_tip: Vous avez Nexus Premium ? Connectez votre compte dans Paramètres.
-    cant_download_title: Impossible de télécharger %{count} mod(s)
-    cant_download_desc: 'Absents de Nexus Mods et non partagés par le serveur. Demandez à l''admin :'
-  server_mods:
-    title: Mods du serveur
-    subtitle: Tous les mods du serveur et leur état sur votre PC.
-    empty_title: Non connecté à un serveur
-    empty_subtitle: Entrez l'adresse du serveur sur l'accueil et cliquez sur Synchroniser.
-    go_home: Aller à l'accueil
-    mods_ready: '%{ready} sur %{total} mods requis prêts'
-    mods_ready_no_direct: '%{ready} sur %{total} prêts · le serveur ne partage pas les fichiers directement'
-    play_now: Jouer
-    choose_game_first: Choisissez d'abord le dossier 7 Days to Die sur l'accueil.
-    sync_now: Synchroniser
-    filter_all: Tous requis
-    filter_needs_action: Action requise
-    filter_ready: Prêts
-    filter_server_only: Serveur seul
-    filter_server_only_hint: Mods côté serveur uniquement. Aucun téléchargement requis.
-    runs_server_only: Tourne uniquement sur le serveur. Rien à installer.
-    open_nexus_page: Ouvrir sur Nexus
-    join_regular: Vous pouvez rejoindre avec le jeu normal.
-    everything_ready: Tout est prêt
-    nothing_for_filter: Rien à afficher pour ce filtre
-    toggle_off_hint: Désactiver ce mod (reste dans votre bibliothèque)
-    toggle_on_hint: Activer ce mod
-    download_first_hint: Téléchargez d'abord le mod
-    turn_on: Activer
-    turn_on_hint: Déjà téléchargé. Activer pour ce serveur.
-    download_server_hint: Télécharger depuis le serveur
-    download_nexus_manual_hint: Ouvre Nexus Mods. Cliquez là-bas sur 'Mod Manager Download'.
-    download_nexus_auto_hint: Téléchargé automatiquement avec Nexus Premium
-    unavailable_hint: Absent de Nexus Mods et non partagé par le serveur.
-  my_mods:
-    title: Mes mods
-    subtitle: Mods installés par vous-même, comme les mods d'interface ou HUD.
-    profile_question: Quels mods le jeu doit-il charger ?
-    profile_now: 'Actuel : %{profile}'
-    profile_server_named: Mods serveur (%{name})
-    connect_first_hint: Connectez-vous d'abord à un serveur sur l'accueil
-    only_my_mods: Seulement mes mods
-    only_my_mods_hint: Désactiver les mods du serveur et activer les vôtres
-    vanilla: Sans mods (vanilla)
-    vanilla_hint: Jouer au jeu normal. Rien n'est supprimé.
-    your_mods_count: Vos mods (%{count})
-    install_zip: + Installer mod (.zip)
-    install_zip_hint: Installer une archive .zip / .7z / .rar dans votre bibliothèque
-    open_library: Ouvrir bibliothèque
-    open_library_hint: Tous les mods téléchargés par Auger-Client sont ici
-    empty_title: Ajoutez vos propres mods
-    empty_subtitle: Cliquez sur '+ Installer mod (.zip)' pour ajouter un mod personnel.
-    kept_on_sync: Gardé en synchro
-    local_only: Local uniquement
-    toggle_off_hint: Désactiver (reste en bibliothèque)
-    toggle_on_hint: Activer (et garder actif lors des synchros)
-    confirm_delete: Oui, supprimer
-    delete_from_library: Supprimer de la bibliothèque
-  settings:
-    title: Paramètres
-    subtitle: Installation du jeu, bibliothèque de mods, compte Nexus et langue.
-    folders_title: Dossiers du jeu
-    folders_desc: Trouvés automatiquement dans la plupart des cas.
-    mods_folder: Dossier Mods
-    game_folder: Dossier d'installation
-    game_not_found: Introuvable. Choisissez où 7 Days to Die est installé.
-    nexus_title: Compte Nexus Mods
-    nexus_desc: Optionnel. Nécessaire uniquement si le serveur ne partage pas les fichiers ou avec Premium.
-    api_key_label: Clé API personnelle
-    api_key_hint: Collez votre Personal API Key
-    get_api_key: Obtenir votre clé API
-    scroll_bottom: (tout en bas de la page)
-    nxm_links: Liens de téléchargement Nexus
-    nxm_handled_by_client: Géré par Auger-Client
-    nxm_handled_by_other: Géré par une autre app
-    use_auger_client: Utiliser Auger-Client
-    use_auger_client_hint: Permet à Auger-Client de capturer les liens 'Mod Manager Download' (nxm://)
-    nxm_claimed: Auger-Client gère désormais les clics 'Mod Manager Download'.
-    restore_nxm: Rendre à l'app précédente
-    restore_nxm_hint: 'Restaurer l''ancien gestionnaire nxm:// : %{prev}'
-    nxm_restored: Votre ancien gestionnaire gère de nouveau les liens Nexus.
-    saved_servers: Serveurs enregistrés
-    saved_servers_empty: Les serveurs synchronisés apparaîtront ici.
-    sync_server_hint: Connecter et synchroniser ce serveur
-    last_synced: '%{addr} · synchro %{ts}'
-    removed_server: '''%{name}'' retiré des serveurs enregistrés.'
-settings:
-  title: Paramètres
-  language:
-    section: Langue
-    label: Langue de l'interface
-    description: Choisissez la langue d'Auger. Les modifications s'appliquent immédiatement.
-web:
-  title: Auger Companion — Synchro Mods
-  online: EN LIGNE
-  offline: HORS LIGNE
-  eac_off_required: EAC désactivé requis
-  eac_enabled: EAC activé
-  password_protected: Ce serveur est protégé par mot de passe. Entrez-le dans <strong>Auger-Client</strong> pour voir les mods.
-  no_mods: Aucun mod personnalisé actif (Vanilla).
-  required_mods: Mods client requis
-  direct_download: Téléchargement direct (.zip)
-  sync_via_client: Synchroniser via Auger-Client
-  server_only_mods: Côté serveur uniquement (aucun téléchargement)
-  game_port: Port du jeu
-  branch: Branche
-  default_welcome: Ce serveur utilise des mods personnalisés 7 Days to Die. Installez-les automatiquement avec <strong>Auger-Client</strong>.
-  dl_title: Mods requis pour rejoindre
-  dl_pill: SYNCHRO EN 1 CLIC
-  dl_desc: Ce serveur nécessite des mods personnalisés. Téléchargez <strong>Auger-Client</strong> pour tout installer automatiquement et lancer le jeu.
-  dl_github: Télécharger sur GitHub
-  dl_github_sub: ZIP direct &bull; Windows &amp; Linux
-  dl_nexus: Télécharger sur Nexus Mods
-  dl_nexus_sub: Page officielle Nexus Mods
-  player_stats: Statistiques
-  join_discord: Rejoindre Discord
-  server_admin: Admin serveur
-cli:
-  error_instance_not_found: '[ERREUR] Instance serveur ''%{target}'' introuvable.'
-  status_header: Auger v%{version} — Statut
-  status_folder: 'Dossier serveur  '
-  status_installed: 'Installé         '
-  status_running: 'En cours         '
-  status_branch: 'Branche active   '
-  status_installed_build: 'Build installée  '
-  status_remote_build: 'Build distante   '
-  status_update_ready: 'MàJ disponible   '
-  status_auger_update: 'MàJ d''Auger      '
-  val_yes: oui
-  val_no: non
-  unknown: inconnu
-  unreachable: injoignable
-schema:
-  ServerName:
-    label: Nom du serveur
-    desc: Nom public affiché dans le navigateur de serveurs 7 Days to Die.
-  ServerDescription:
-    label: Description du serveur
-    desc: Court résumé affiché aux joueurs dans le navigateur.
-  ServerWebsiteURL:
-    label: Site web / URL Discord
-    desc: URL facultative pour votre site communautaire ou Discord.
-  ServerPassword:
-    label: Mot de passe du serveur
-    desc: Mot de passe requis pour rejoindre. Laissez vide pour un serveur ouvert.
-  ServerLoginConfirmationText:
-    label: Message de confirmation
-    desc: Si défini, les joueurs verront cette boîte de dialogue avant de rejoindre.
-  Region:
-    label: Région du serveur
-    desc: Région géographique annoncée dans le filtre du navigateur.
-  Language:
-    label: Langue principale
-    desc: Nom anglais de la langue principale du serveur (ex. English, French).
-  ServerPort:
-    label: Port du serveur
-    desc: Port UDP du jeu (garder 26900-26905 ou 27015-27020 pour le LAN).
-  ServerIP:
-    label: Adresse IP locale (Optionnel)
-    desc: IP réseau locale spécifique (vide pour écouter toutes les interfaces).
-  ServerVisibility:
-    label: Visibilité du serveur
-    desc: Contrôle si le serveur est listé publiquement dans le navigateur.
-  ServerDisabledNetworkProtocols:
-    label: Protocoles réseau désactivés
-    desc: Protocoles à désactiver (désactivez SteamNetworking avec redirection de ports).
-  ServerMaxWorldTransferSpeedKiBs:
-    label: Vitesse max de transfert du monde (KiB/s)
-    desc: Débit maximal en KiB/s pour transférer le monde aux clients (max ~1300).
-  ServerMaxPlayerCount:
-    label: Joueurs maximum
-    desc: Nombre maximal de joueurs connectés simultanément.
-  ServerReservedSlots:
-    label: Emplacements réservés
-    desc: Parmi MaxPlayers, nombre d'emplacements réservés aux joueurs autorisés.
-  ServerReservedSlotsPermission:
-    label: Permission emplacements réservés
-    desc: Niveau de permission requis pour utiliser les emplacements réservés.
-  ServerAdminSlots:
-    label: Emplacements admin supplémentaires
-    desc: Nombre d'admins pouvant rejoindre même lorsque MaxPlayers est atteint.
-  ServerAdminSlotsPermission:
-    label: Permission emplacements admin
-    desc: Niveau de permission requis pour utiliser les emplacements admin.
-  ServerAllowCrossplay:
-    label: Autoriser le crossplay
-    desc: Active le crossplay (requiert EACEnabled=true, IgnoreEOSSanctions=false, <=8 places).
-  ServerEACPeerToPeer:
-    label: Vérification P2P EAC
-    desc: Active la vérification peer-to-peer EasyAntiCheat entre les clients.
-  GameWorld:
-    label: Monde / Carte personnalisée
-    desc: Choisissez Navezgane, RWG, Pregen ou un monde personnalisé dans GeneratedWorlds / Data/Worlds.
-  WorldGenSeed:
-    label: Graine de génération RWG
-    desc: Graine utilisée pour générer le monde si GameWorld = RWG.
-  WorldGenSize:
-    label: Taille de carte RWG (px)
-    desc: 'Dimensions pour les mondes RWG (supportées : 6144, 8192, 10240).'
-  GameName:
-    label: Nom de la sauvegarde
-    desc: 'Nom du dossier de sauvegarde et graine (autorisé : [A-Za-z0-9_-. ]).'
-  GameMode:
-    label: Mode de jeu
-    desc: Mode de jeu principal (GameModeSurvival).
-  UserDataFolder:
-    label: Dossier UserData (Mondes, Saves & Admin XML)
-    desc: Répertoire où sont stockés sauvegardes, mondes et serveradmin.xml.
-  MaxChunkAge:
-    label: Âge max des chunks (Jours)
-    desc: Jours en jeu avant réinitialisation des chunks non visités (-1 = désactivé).
-  SaveDataLimit:
-    label: Limite de sauvegarde (Mo)
-    desc: Espace disque maximal en Mo par sauvegarde (-1 = illimité).
-  SandboxCode:
-    label: Code de difficulté et règles Sandbox
-    desc: Code d'options Sandbox V3.4+ (copier depuis Nouvelle partie -> Options Sandbox). Défaut AAAJABJACJADJARFBNC = Aventurier.
-  GameDifficulty:
-    label: Difficulté du jeu
-    desc: Difficulté de combat globale (0 = Charognard à 5 = Dément).
-  XPMultiplier:
-    label: Multiplicateur d'XP (%)
-    desc: Multiplicateur de gain d'expérience en pourcentage (100 = normal).
-  DayNightLength:
-    label: Cycle de 24h (Minutes réelles)
-    desc: Minutes réelles par journée de 24h en jeu (défaut 60).
-  DayLightLength:
-    label: Heures de jour
-    desc: 'Heures de jour par cycle (défaut 18h : 04:00 à 22:00 ; 0 = nuit permanente, 24 = jour permanent).'
-  DeathPenalty:
-    label: Pénalité de mort
-    desc: Pénalité appliquée à un joueur lorsqu'il meurt.
-  DropOnDeath:
-    label: Objets lâchés à la mort
-    desc: Quels objets un joueur lâche lorsqu'il meurt.
-  DropOnQuit:
-    label: Objets lâchés à la déconnexion
-    desc: Quels objets un joueur lâche en se déconnectant.
-  BiomeProgression:
-    label: Danger de progression de biome
-    desc: Nécessite des badges/équipements de progression pour les biomes difficiles.
-  StormFreq:
-    label: Fréquence des tempêtes (%)
-    desc: Fréquence des tempêtes sévères en % (0 = désactivé, 100 = défaut).
-  QuestProgressionDailyLimit:
-    label: Limite quotidienne de quêtes
-    desc: Max de quêtes par jour comptant pour la progression (-1 = illimité).
-  JarRefund:
-    label: Récupération de bocaux vides (%)
-    desc: Chance en % de récupérer un bocal vide après avoir bu (défaut 60%).
-  PlayerKillingMode:
-    label: Mode PvP / Meurtre de joueurs
-    desc: Contrôle le tir allié et les règles de dégâts PvP.
-  PartySharedKillRange:
-    label: Portée d'XP partagée (Mètres)
-    desc: Distance dans laquelle le groupe partage l'XP et les quêtes.
-  ShowFriendPlayerOnMap:
-    label: Afficher les amis sur la carte
-    desc: Si les alliés sont visibles sur la boussole et la carte.
-  PlayerSafeZoneLevel:
-    label: Niveau de zone sûre débutant
-    desc: Les joueurs de ce niveau ou moins créent une zone sans ennemis à l'apparition.
-  PlayerSafeZoneHours:
-    label: Durée de la zone sûre (Heures)
-    desc: Heures en jeu pendant lesquelles la zone sûre débutant existe.
-  BedrollDeadZoneSize:
-    label: Rayon de protection du sac
-    desc: Rayon autour d'un sac de couchage actif où les zombies n'apparaissent pas.
-  BedrollExpiryTime:
-    label: Expiration du sac (Jours réels)
-    desc: Jours réels pendant lesquels un sac reste actif après déconnexion.
-  AllowSpawnNearFriend:
-    label: Apparaître près d'un ami
-    desc: Si les nouveaux joueurs peuvent apparaître près d'un ami la première fois.
-  AllowSpawnNearBackpack:
-    label: Réapparaître près du sac à dos
-    desc: Si les joueurs peuvent réapparaître près de leur sac après la mort.
-  CameraRestrictionMode:
-    label: Restriction de caméra
-    desc: Restreint les vues à la première ou troisième personne.
-  PersistentPlayerProfiles:
-    label: Profils de joueurs persistants
-    desc: Si activé, les joueurs doivent toujours rejoindre avec leur dernier profil.
-  BuildCreate:
-    label: Mode triche Construction/Création
-    desc: Active globalement le mode triche Build/Create.
-  CreativeMenuEnabled:
-    label: Menu créatif activé
-    desc: Donne à tous les joueurs l'accès au menu créatif en jeu.
-  TwitchServerPermission:
-    label: Permission d'intégration Twitch
-    desc: Niveau de permission requis pour utiliser l'intégration Twitch.
-  TwitchBloodMoonAllowed:
-    label: Autoriser Twitch pendant la Lune de Sang
-    desc: Si les actions Twitch sont autorisées pendant les hordes de Lune de Sang.
-  EnemySpawnMode:
-    label: Activer l'apparition d'ennemis
-    desc: Active ou désactive l'apparition des zombies dans le monde.
-  EnemyDifficulty:
-    label: Mode ennemis féroces
-    desc: Contrôle si les zombies standard apparaissent normaux ou féroces.
-  ZombieFeralSense:
-    label: Sens féroce des zombies
-    desc: Portée de détection accrue des zombies le jour, la nuit ou les deux.
-  AISmellMode:
-    label: Sensibilité à l'odeur de viande
-    desc: Agressivité des zombies envers les joueurs portant de la viande crue.
-  ZombieMove:
-    label: Vitesse des zombies le jour
-    desc: Vitesse de déplacement des zombies standard pendant la journée.
-  ZombieMoveNight:
-    label: Vitesse des zombies la nuit
-    desc: Vitesse de déplacement des zombies standard pendant la nuit.
-  ZombieFeralMove:
-    label: Vitesse des zombies féroces
-    desc: Vitesse de déplacement des zombies féroces.
-  ZombieBMMove:
-    label: Vitesse en Lune de Sang
-    desc: Vitesse des zombies de la horde de Lune de Sang.
-  BloodMoonFrequency:
-    label: Fréquence Lune de Sang (Jours)
-    desc: Jours en jeu entre les Lunes de Sang (0 = désactivé).
-  BloodMoonRange:
-    label: Variation Lune de Sang (Jours)
-    desc: Écart aléatoire en jours ajouté à BloodMoonFrequency (0 = exact).
-  BloodMoonWarning:
-    label: Heure d'alerte Lune de Sang
-    desc: Heure du jour où le compteur devient rouge le jour J (-1 = jamais).
-  BloodMoonEnemyCount:
-    label: Zombies par joueur (Lune de Sang)
-    desc: Max de zombies simultanés en vie par joueur (4 - 64).
-  BlockDamagePlayer:
-    label: Dégâts aux blocs (Joueur %)
-    desc: Multiplicateur en % des dégâts des joueurs sur les blocs (100 = normal).
-  BlockDamageAI:
-    label: Dégâts aux blocs (Zombies %)
-    desc: Multiplicateur en % des dégâts des zombies sur les blocs (100 = normal).
-  BlockDamageAIBM:
-    label: Dégâts blocs en Lune de Sang (%)
-    desc: Multiplicateur des dégâts aux blocs pendant la Lune de Sang (100 = normal).
-  LootAbundance:
-    label: Abondance du butin (%)
-    desc: Multiplicateur en % de la quantité de butin (100 = normal).
-  LootRespawnDays:
-    label: Réapparition du butin (Jours)
-    desc: Jours en jeu avant réapparition du butin (-1 ou 0 = jamais).
-  AirDropFrequency:
-    label: Fréquence des largages (Jours)
-    desc: Jours en jeu entre les largages aériens (0 = désactivé, défaut 3).
-  AirDropMarker:
-    label: Marquer le largage sur la carte
-    desc: Marquer les caisses de ravitaillement sur la carte et la boussole.
-  MaxSpawnedZombies:
-    label: Max zombies générés (Global)
-    desc: Limite globale de zombies actifs (valeurs > 80 sollicitent fortement le CPU).
-  MaxSpawnedAnimals:
-    label: Max animaux générés (Global)
-    desc: Limite globale de faune sauvage active dans le monde.
-  ServerMaxAllowedViewDistance:
-    label: Distance d'affichage max autorisée
-    desc: Distance maximale qu'un client peut demander (6 - 12).
-  MaxQueuedMeshLayers:
-    label: Max couches de maillage en file
-    desc: Max de couches de maillage en attente pendant la génération.
-  MaxUncoveredMapChunksPerPlayer:
-    label: Max chunks découverts / Joueur
-    desc: Max de chunks découverts par joueur (défaut 131072 = 32 km²).
-  DynamicMeshEnabled:
-    label: Maillage dynamique activé
-    desc: Active le système de rendu lointain Dynamic Mesh.
-  DynamicMeshLandClaimOnly:
-    label: Dynamic Mesh dans les revendications uniquement
-    desc: Restreint les mises à jour Dynamic Mesh aux zones revendiquées.
-  DynamicMeshLandClaimBuffer:
-    label: Tampon Land Claim Dynamic Mesh
-    desc: Rayon de chunks tampon autour des Land Claims.
-  DynamicMeshMaxItemCache:
-    label: Cache max d'objets Dynamic Mesh
-    desc: Nombre d'éléments Dynamic Mesh traités simultanément.
-  DynamicMeshMaxRegionCache:
-    label: Cache max de régions Dynamic Mesh
-    desc: Nombre de régions Dynamic Mesh mises en cache simultanément en RAM.
-  DynamicMeshDistance:
-    label: Distance Dynamic Mesh (Mètres)
-    desc: Distance maximale en mètres de rendu des Dynamic Meshes (défaut 1000).
-  DynamicMeshUseImposters:
-    label: Utiliser les imposteurs Dynamic Mesh
-    desc: Utiliser des imposteurs de POI lointains avec Dynamic Mesh.
-  LandClaimCount:
-    label: Max Land Claims par joueur
-    desc: Nombre maximal de blocs de revendication actifs par joueur.
-  LandClaimSize:
-    label: Taille du Land Claim (Blocs)
-    desc: Taille en blocs protégée par une seule pierre de revendication.
-  LandClaimDeadZone:
-    label: Zone morte Land Claim (Blocs)
-    desc: Distance minimale en blocs entre pierres non alliées.
-  LandClaimExpiryTime:
-    label: Expiration Land Claim (Jours réels)
-    desc: Jours réels d'absence avant expiration des revendications.
-  LandClaimDecayMode:
-    label: Mode de dégradation Land Claim
-    desc: Contrôle comment les revendications des joueurs hors ligne se dégradent.
-  LandClaimOnlineDurabilityModifier:
-    label: Solidité du Claim (En ligne)
-    desc: Multiplicateur de dureté lorsque le propriétaire est en ligne (0 = infini).
-  LandClaimOfflineDurabilityModifier:
-    label: Solidité du Claim (Hors ligne)
-    desc: Multiplicateur de dureté lorsque le propriétaire est hors ligne (0 = infini).
-  LandClaimOfflineDelay:
-    label: Délai de transition hors ligne (Min)
-    desc: Minutes après déconnexion avant le passage à la dureté hors ligne.
-  EACEnabled:
-    label: Easy Anti-Cheat (EAC)
-    desc: Active/Désactive EasyAntiCheat.
-  IgnoreEOSSanctions:
-    label: Ignorer les sanctions EOS
-    desc: Ignorer les sanctions Epic Online Services à la connexion.
-  TelnetEnabled:
-    label: Activer l'administration Telnet
-    desc: Requis par Auger pour l'arrêt sécurisé avec sauvegarde et la gestion des joueurs.
-  TelnetPort:
-    label: Port Telnet
-    desc: Port TCP pour l'administration Telnet.
-  TelnetPassword:
-    label: Mot de passe Telnet
-    desc: Mot de passe requis pour s'authentifier sur le port Telnet.
-  TelnetFailedLoginLimit:
-    label: Limite d'échecs Telnet
-    desc: Tentatives erronées depuis un client distant avant blocage.
-  TelnetFailedLoginsBlocktime:
-    label: Durée de blocage Telnet (Sec)
-    desc: Durée en secondes du blocage anti-force brute Telnet.
-  TerminalWindowEnabled:
-    label: Fenêtre terminal activée
-    desc: Affiche une fenêtre terminal Unity sous Windows (garder désactivé avec Auger).
-  WebDashboardEnabled:
-    label: Activer le tableau de bord web
-    desc: Active/désactive le tableau de bord web intégré.
-  WebDashboardPort:
-    label: Port du tableau de bord web
-    desc: Port du tableau de bord web intégré.
-  WebDashboardUrl:
-    label: URL externe du tableau de bord
-    desc: URL de proxy inverse externe facultative (ex. https://panel.example.com:1234/).
-  EnableMapRendering:
-    label: Rendu des tuiles de carte
-    desc: Générer les tuiles de carte lors de l'exploration (vue carte web).
-  HideCommandExecutionLog:
-    label: Masquer le journal des commandes
-    desc: 0 = tout afficher, 1 = masquer Telnet/Web, 2 = aussi aux clients, 3 = tout masquer.
-  AdminFileName:
-    label: Nom du fichier XML admin
-    desc: Nom du fichier XML dans UserDataFolder/Saves (nom seul, ex. serveradmin.xml ; ../ rejeté en v3.4+).
-i18n:
-  download_pack_header: 'Télécharger un pack de langue :'
-  downloading: Téléchargement de %{code}...
-  open_locales_folder: 📂 Ouvrir le dossier des langues
-  export_template: 📄 Exporter le modèle de traduction
-  reload_translations: 🔄 Recharger les traductions
-  update_packs: ⬆ Mettre à jour les packs installés
-  pack_installed_toast: 'Pack de langue installé : %{name}'
-  pack_download_failed: 'Échec du téléchargement du pack %{code} : %{err}'
-  packs_updated_toast: '%{count} pack(s) de langue mis à jour.'
-  packs_update_failed: 'Échec de la mise à jour des packs : %{err}'
-  template_exported_toast: 'Modèle exporté : %{path}'
-  reloaded_toast: '%{count} pack(s) externe(s) rechargé(s).'
+# ==============================================================================
+# Auger & Auger-Client - Français (French) Language Pack
+# ==============================================================================
+# Instructions for Translators:
+# 1. Edit any quoted string below to improve or customize the translation.
+# 2. Keep variables like %{count}, %{name}, %{shown}, %{time} intact.
+# 3. Keep double quotes around your text.
+# 4. Save into %LOCALAPPDATA%\Auger\locales\ and click 'Reload Translations'.
+# ==============================================================================
+
+_locale_code: "fr"
+_locale_name: "Français (French)"
+
+# ==============================================================================
+# Section: 7DTD Server Configuration (214 strings)
+# ==============================================================================
+
+# English: "Controls how aggressively zombies detect and move toward players carrying raw meat."
+schema.AISmellMode.desc: "Agressivité des zombies envers les joueurs portant de la viande crue."
+
+# English: "Zombie Meat Smell Sensitivity"
+schema.AISmellMode.label: "Sensibilité à l'odeur de viande"
+
+# English: "Server admin XML filename inside UserDataFolder/Saves (plain filename only, e.g. serveradmin.xml; relative paths like ../ are rejected by 7DTD v3.4+)."
+schema.AdminFileName.desc: "Nom du fichier XML dans UserDataFolder/Saves (nom seul, ex. serveradmin.xml ; ../ rejeté en v3.4+)."
+
+# English: "Admin XML Filename"
+schema.AdminFileName.label: "Nom du fichier XML admin"
+
+# English: "In-game days between supply plane air drops (0 = disabled, default 3)."
+schema.AirDropFrequency.desc: "Jours en jeu entre les largages aériens (0 = désactivé, défaut 3)."
+
+# English: "Air Drop Frequency (Days)"
+schema.AirDropFrequency.label: "Fréquence des largages (Jours)"
+
+# English: "Mark supply crates on the map and compass when dropped."
+schema.AirDropMarker.desc: "Marquer les caisses de ravitaillement sur la carte et la boussole."
+
+# English: "Show Air Drop Marker on Map"
+schema.AirDropMarker.label: "Marquer le largage sur la carte"
+
+# English: "Whether players can choose to respawn near their dropped backpack after death."
+schema.AllowSpawnNearBackpack.desc: "Si les joueurs peuvent réapparaître près de leur sac après la mort."
+
+# English: "Allow Respawn Near Dropped Backpack"
+schema.AllowSpawnNearBackpack.label: "Réapparaître près du sac à dos"
+
+# English: "Whether new players joining for the first time can spawn near a friend."
+schema.AllowSpawnNearFriend.desc: "Si les nouveaux joueurs peuvent apparaître près d'un ami la première fois."
+
+# English: "Allow Spawn Near Friend"
+schema.AllowSpawnNearFriend.label: "Apparaître près d'un ami"
+
+# English: "Box radius around an active bedroll where zombies will not spawn."
+schema.BedrollDeadZoneSize.desc: "Rayon autour d'un sac de couchage actif où les zombies n'apparaissent pas."
+
+# English: "Bedroll Dead Zone Radius"
+schema.BedrollDeadZoneSize.label: "Rayon de protection du sac"
+
+# English: "Real-world days a bedroll stays active after its owner was last online."
+schema.BedrollExpiryTime.desc: "Jours réels pendant lesquels un sac reste actif après déconnexion."
+
+# English: "Bedroll Expiry (Real Days)"
+schema.BedrollExpiryTime.label: "Expiration du sac (Jours réels)"
+
+# English: "Requires progression badges/gear to survive harsher biomes."
+schema.BiomeProgression.desc: "Nécessite des badges/équipements de progression pour les biomes difficiles."
+
+# English: "Biome Progression Hazard"
+schema.BiomeProgression.label: "Danger de progression de biome"
+
+# English: "Multiplier in percent for damage dealt by zombies to blocks (100 = normal)."
+schema.BlockDamageAI.desc: "Multiplicateur en % des dégâts des zombies sur les blocs (100 = normal)."
+
+# English: "Zombie Block Damage (%)"
+schema.BlockDamageAI.label: "Dégâts aux blocs (Zombies %)"
+
+# English: "Multiplier in percent for damage dealt by zombies to blocks during Blood Moons."
+schema.BlockDamageAIBM.desc: "Multiplicateur des dégâts aux blocs pendant la Lune de Sang (100 = normal)."
+
+# English: "Blood Moon Zombie Block Damage (%)"
+schema.BlockDamageAIBM.label: "Dégâts blocs en Lune de Sang (%)"
+
+# English: "Multiplier in percent for damage dealt by players to blocks (100 = normal)."
+schema.BlockDamagePlayer.desc: "Multiplicateur en % des dégâts des joueurs sur les blocs (100 = normal)."
+
+# English: "Player Block Damage (%)"
+schema.BlockDamagePlayer.label: "Dégâts aux blocs (Joueur %)"
+
+# English: "Max simultaneous Blood Moon zombies alive per player (4 - 64)."
+schema.BloodMoonEnemyCount.desc: "Max de zombies simultanés en vie par joueur (4 - 64)."
+
+# English: "Blood Moon Zombies Per Player"
+schema.BloodMoonEnemyCount.label: "Zombies par joueur (Lune de Sang)"
+
+# English: "In-game days between Blood Moon hordes (0 = disable Blood Moons)."
+schema.BloodMoonFrequency.desc: "Jours en jeu entre les Lunes de Sang (0 = désactivé)."
+
+# English: "Blood Moon Frequency (Days)"
+schema.BloodMoonFrequency.label: "Fréquence Lune de Sang (Jours)"
+
+# English: "Random deviation in days added to BloodMoonFrequency (0 = exact interval)."
+schema.BloodMoonRange.desc: "Écart aléatoire en jours ajouté à BloodMoonFrequency (0 = exact)."
+
+# English: "Blood Moon Random Range (Days)"
+schema.BloodMoonRange.label: "Variation Lune de Sang (Jours)"
+
+# English: "In-game hour when the day counter turns red on Blood Moon day (-1 = never)."
+schema.BloodMoonWarning.desc: "Heure du jour où le compteur devient rouge le jour J (-1 = jamais)."
+
+# English: "Blood Moon Warning Hour"
+schema.BloodMoonWarning.label: "Heure d'alerte Lune de Sang"
+
+# English: "Enable Build/Create cheat mode globally."
+schema.BuildCreate.desc: "Active globalement le mode triche Build/Create."
+
+# English: "Build / Create Cheat Mode"
+schema.BuildCreate.label: "Mode triche Construction/Création"
+
+# English: "Restricts first-person vs third-person camera perspectives."
+schema.CameraRestrictionMode.desc: "Restreint les vues à la première ou troisième personne."
+
+# English: "Camera Restriction Mode"
+schema.CameraRestrictionMode.label: "Restriction de caméra"
+
+# English: "Grant all players access to the in-game Creative item menu."
+schema.CreativeMenuEnabled.desc: "Donne à tous les joueurs l'accès au menu créatif en jeu."
+
+# English: "Creative Menu Enabled"
+schema.CreativeMenuEnabled.label: "Menu créatif activé"
+
+# English: "In-game hours of daylight per 24-hour day (default 18 hours: 04:00 to 22:00; 0 = always night, 24 = always day)."
+schema.DayLightLength.desc: "Heures de jour par cycle (défaut 18h : 04:00 à 22:00 ; 0 = nuit permanente, 24 = jour permanent)."
+
+# English: "In-Game Daylight Hours"
+schema.DayLightLength.label: "Heures de jour"
+
+# English: "Real-world minutes per in-game 24-hour day cycle (default 60)."
+schema.DayNightLength.desc: "Minutes réelles par journée de 24h en jeu (défaut 60)."
+
+# English: "24-Hour Day Cycle (Real Minutes)"
+schema.DayNightLength.label: "Cycle de 24h (Minutes réelles)"
+
+# English: "Penalty applied to a player upon dying."
+schema.DeathPenalty.desc: "Pénalité appliquée à un joueur lorsqu'il meurt."
+
+# English: "Death Penalty"
+schema.DeathPenalty.label: "Pénalité de mort"
+
+# English: "What items a player drops when they die."
+schema.DropOnDeath.desc: "Quels objets un joueur lâche lorsqu'il meurt."
+
+# English: "Drop Items on Death"
+schema.DropOnDeath.label: "Objets lâchés à la mort"
+
+# English: "What items a player drops when logging out."
+schema.DropOnQuit.desc: "Quels objets un joueur lâche en se déconnectant."
+
+# English: "Drop Items on Disconnect"
+schema.DropOnQuit.label: "Objets lâchés à la déconnexion"
+
+# English: "Maximum distance in meters at which Dynamic Meshes are rendered (default 1000)."
+schema.DynamicMeshDistance.desc: "Distance maximale en mètres de rendu des Dynamic Meshes (défaut 1000)."
+
+# English: "Dynamic Mesh View Distance (Meters)"
+schema.DynamicMeshDistance.label: "Distance Dynamic Mesh (Mètres)"
+
+# English: "Enable distant Dynamic Mesh rendering system."
+schema.DynamicMeshEnabled.desc: "Active le système de rendu lointain Dynamic Mesh."
+
+# English: "Dynamic Mesh Enabled"
+schema.DynamicMeshEnabled.label: "Maillage dynamique activé"
+
+# English: "Dynamic Mesh Land Claim chunk radius."
+schema.DynamicMeshLandClaimBuffer.desc: "Rayon de chunks tampon autour des Land Claims."
+
+# English: "Dynamic Mesh Land Claim Buffer"
+schema.DynamicMeshLandClaimBuffer.label: "Tampon Land Claim Dynamic Mesh"
+
+# English: "Restrict Dynamic Mesh updates to player Land Claim areas."
+schema.DynamicMeshLandClaimOnly.desc: "Restreint les mises à jour Dynamic Mesh aux zones revendiquées."
+
+# English: "Dynamic Mesh in Land Claims Only"
+schema.DynamicMeshLandClaimOnly.label: "Dynamic Mesh dans les revendications uniquement"
+
+# English: "How many Dynamic Mesh items can be processed concurrently."
+schema.DynamicMeshMaxItemCache.desc: "Nombre d'éléments Dynamic Mesh traités simultanément."
+
+# English: "Dynamic Mesh Max Item Cache"
+schema.DynamicMeshMaxItemCache.label: "Cache max d'objets Dynamic Mesh"
+
+# English: "How many Dynamic Mesh regions are cached concurrently in RAM."
+schema.DynamicMeshMaxRegionCache.desc: "Nombre de régions Dynamic Mesh mises en cache simultanément en RAM."
+
+# English: "Dynamic Mesh Max Region Cache"
+schema.DynamicMeshMaxRegionCache.label: "Cache max de régions Dynamic Mesh"
+
+# English: "Use distant POI imposters alongside Dynamic Mesh."
+schema.DynamicMeshUseImposters.desc: "Utiliser des imposteurs de POI lointains avec Dynamic Mesh."
+
+# English: "Dynamic Mesh Use Imposters"
+schema.DynamicMeshUseImposters.label: "Utiliser les imposteurs Dynamic Mesh"
+
+# English: "Enables/Disables EasyAntiCheat."
+schema.EACEnabled.desc: "Active/Désactive EasyAntiCheat."
+
+# English: "Easy Anti-Cheat (EAC)"
+schema.EACEnabled.label: "Easy Anti-Cheat (EAC)"
+
+# English: "Render map tile images while exploring (used by Web Dashboard map view)."
+schema.EnableMapRendering.desc: "Générer les tuiles de carte lors de l'exploration (vue carte web)."
+
+# English: "Enable Map Tile Rendering"
+schema.EnableMapRendering.label: "Rendu des tuiles de carte"
+
+# English: "Controls whether standard zombies spawn as normal or feral."
+schema.EnemyDifficulty.desc: "Contrôle si les zombies standard apparaissent normaux ou féroces."
+
+# English: "Feral Enemy Mode"
+schema.EnemyDifficulty.label: "Mode ennemis féroces"
+
+# English: "Enable or disable zombie enemy spawning across the world."
+schema.EnemySpawnMode.desc: "Active ou désactive l'apparition des zombies dans le monde."
+
+# English: "Enable Enemy Spawning"
+schema.EnemySpawnMode.label: "Activer l'apparition d'ennemis"
+
+# English: "Overall combat difficulty (0 = Scavenger, 1 = Adventurer, 2 = Nomad, 3 = Warrior, 4 = Survivalist, 5 = Insane)."
+schema.GameDifficulty.desc: "Difficulté de combat globale (0 = Charognard à 5 = Dément)."
+
+# English: "Game Difficulty"
+schema.GameDifficulty.label: "Difficulté du jeu"
+
+# English: "Primary game mode (GameModeSurvival)."
+schema.GameMode.desc: "Mode de jeu principal (GameModeSurvival)."
+
+# English: "Game Mode"
+schema.GameMode.label: "Mode de jeu"
+
+# English: "Save game folder name and decoration seed (allowed: [A-Za-z0-9_-. ])."
+schema.GameName.desc: "Nom du dossier de sauvegarde et graine (autorisé : [A-Za-z0-9_-. ])."
+
+# English: "Save Game Name"
+schema.GameName.label: "Nom de la sauvegarde"
+
+# English: "Choose crafted Navezgane, Random World Generation (RWG), a shipping Pregen map, or any custom world in GeneratedWorlds / Data/Worlds."
+schema.GameWorld.desc: "Choisissez Navezgane, RWG, Pregen ou un monde personnalisé dans GeneratedWorlds / Data/Worlds."
+
+# English: "Game World / Custom Map"
+schema.GameWorld.label: "Monde / Carte personnalisée"
+
+# English: "0 = show all, 1 = hide from Telnet/Web, 2 = also hide from clients, 3 = hide all."
+schema.HideCommandExecutionLog.desc: "0 = tout afficher, 1 = masquer Telnet/Web, 2 = aussi aux clients, 3 = tout masquer."
+
+# English: "Hide Command Execution Log"
+schema.HideCommandExecutionLog.label: "Masquer le journal des commandes"
+
+# English: "Ignore Epic Online Services sanctions when allowing players to join."
+schema.IgnoreEOSSanctions.desc: "Ignorer les sanctions Epic Online Services à la connexion."
+
+# English: "Ignore EOS Sanctions"
+schema.IgnoreEOSSanctions.label: "Ignorer les sanctions EOS"
+
+# English: "Chance in percent to recover an empty glass jar after drinking (default 60%)."
+schema.JarRefund.desc: "Chance en % de récupérer un bocal vide après avoir bu (défaut 60%)."
+
+# English: "Empty Jar Refund Rate (%)"
+schema.JarRefund.label: "Récupération de bocaux vides (%)"
+
+# English: "Maximum allowed active Land Claim keystones per player."
+schema.LandClaimCount.desc: "Nombre maximal de blocs de revendication actifs par joueur."
+
+# English: "Max Land Claims Per Player"
+schema.LandClaimCount.label: "Max Land Claims par joueur"
+
+# English: "Minimum distance in blocks between non-allied keystones."
+schema.LandClaimDeadZone.desc: "Distance minimale en blocs entre pierres non alliées."
+
+# English: "Land Claim Dead Zone (Blocks)"
+schema.LandClaimDeadZone.label: "Zone morte Land Claim (Blocs)"
+
+# English: "Controls how offline players' land claims decay."
+schema.LandClaimDecayMode.desc: "Contrôle comment les revendications des joueurs hors ligne se dégradent."
+
+# English: "Land Claim Decay Mode"
+schema.LandClaimDecayMode.label: "Mode de dégradation Land Claim"
+
+# English: "Real-world days a player can be offline before their claims expire."
+schema.LandClaimExpiryTime.desc: "Jours réels d'absence avant expiration des revendications."
+
+# English: "Land Claim Expiry (Real Days)"
+schema.LandClaimExpiryTime.label: "Expiration Land Claim (Jours réels)"
+
+# English: "Minutes after logout before claim hardness transitions from online to offline."
+schema.LandClaimOfflineDelay.desc: "Minutes après déconnexion avant le passage à la dureté hors ligne."
+
+# English: "Offline Claim Transition Delay (Min)"
+schema.LandClaimOfflineDelay.label: "Délai de transition hors ligne (Min)"
+
+# English: "Protected claim block hardness multiplier when owner is offline (0 = infinite)."
+schema.LandClaimOfflineDurabilityModifier.desc: "Multiplicateur de dureté lorsque le propriétaire est hors ligne (0 = infini)."
+
+# English: "Offline Claim Hardness Multiplier"
+schema.LandClaimOfflineDurabilityModifier.label: "Solidité du Claim (Hors ligne)"
+
+# English: "Protected claim block hardness multiplier when owner is online (0 = infinite)."
+schema.LandClaimOnlineDurabilityModifier.desc: "Multiplicateur de dureté lorsque le propriétaire est en ligne (0 = infini)."
+
+# English: "Online Claim Hardness Multiplier"
+schema.LandClaimOnlineDurabilityModifier.label: "Solidité du Claim (En ligne)"
+
+# English: "Size in blocks protected by a single keystone."
+schema.LandClaimSize.desc: "Taille en blocs protégée par une seule pierre de revendication."
+
+# English: "Land Claim Size (Blocks)"
+schema.LandClaimSize.label: "Taille du Land Claim (Blocs)"
+
+# English: "English name of the primary language spoken on the server (e.g. English, German)."
+schema.Language.desc: "Nom anglais de la langue principale du serveur (ex. English, French)."
+
+# English: "Primary Language"
+schema.Language.label: "Langue principale"
+
+# English: "Loot quantity multiplier in percent (100 = normal)."
+schema.LootAbundance.desc: "Multiplicateur en % de la quantité de butin (100 = normal)."
+
+# English: "Loot Abundance (%)"
+schema.LootAbundance.label: "Abondance du butin (%)"
+
+# English: "In-game days before looted containers respawn (-1 or 0 = never respawn)."
+schema.LootRespawnDays.desc: "Jours en jeu avant réapparition du butin (-1 ou 0 = jamais)."
+
+# English: "Loot Respawn Cycle (Days)"
+schema.LootRespawnDays.label: "Réapparition du butin (Jours)"
+
+# English: "In-game days before unvisited/unclaimed chunks reset (-1 disables chunk reset)."
+schema.MaxChunkAge.desc: "Jours en jeu avant réinitialisation des chunks non visités (-1 = désactivé)."
+
+# English: "Max Chunk Age (Days)"
+schema.MaxChunkAge.label: "Âge max des chunks (Jours)"
+
+# English: "Max chunk mesh layers enqueued during mesh generation."
+schema.MaxQueuedMeshLayers.desc: "Max de couches de maillage en attente pendant la génération."
+
+# English: "Max Queued Mesh Layers"
+schema.MaxQueuedMeshLayers.label: "Max couches de maillage en file"
+
+# English: "Global cap on active wildlife across the world."
+schema.MaxSpawnedAnimals.desc: "Limite globale de faune sauvage active dans le monde."
+
+# English: "Max Spawned Animals (Global)"
+schema.MaxSpawnedAnimals.label: "Max animaux générés (Global)"
+
+# English: "Global cap on active zombies across the world (values > 80 significantly impact CPU)."
+schema.MaxSpawnedZombies.desc: "Limite globale de zombies actifs (valeurs > 80 sollicitent fortement le CPU)."
+
+# English: "Max Spawned Zombies (Global)"
+schema.MaxSpawnedZombies.label: "Max zombies générés (Global)"
+
+# English: "Max map chunks uncovered per player (default 131072 = 32 km²)."
+schema.MaxUncoveredMapChunksPerPlayer.desc: "Max de chunks découverts par joueur (défaut 131072 = 32 km²)."
+
+# English: "Max Uncovered Map Chunks / Player"
+schema.MaxUncoveredMapChunksPerPlayer.label: "Max chunks découverts / Joueur"
+
+# English: "Distance within which party members share zombie kill XP and quest credit."
+schema.PartySharedKillRange.desc: "Distance dans laquelle le groupe partage l'XP et les quêtes."
+
+# English: "Party Shared XP Range (Meters)"
+schema.PartySharedKillRange.label: "Portée d'XP partagée (Mètres)"
+
+# English: "If enabled, players must always join with the last profile they used."
+schema.PersistentPlayerProfiles.desc: "Si activé, les joueurs doivent toujours rejoindre avec leur dernier profil."
+
+# English: "Persistent Player Profiles"
+schema.PersistentPlayerProfiles.label: "Profils de joueurs persistants"
+
+# English: "Controls friendly fire and PvP damage rules."
+schema.PlayerKillingMode.desc: "Contrôle le tir allié et les règles de dégâts PvP."
+
+# English: "PvP / Player Killing Mode"
+schema.PlayerKillingMode.label: "Mode PvP / Meurtre de joueurs"
+
+# English: "Hours in world time that the new-player safe zone exists."
+schema.PlayerSafeZoneHours.desc: "Heures en jeu pendant lesquelles la zone sûre débutant existe."
+
+# English: "New Player Safe Zone Hours"
+schema.PlayerSafeZoneHours.label: "Durée de la zone sûre (Heures)"
+
+# English: "Players at or below this level create a safe zone (no enemies) when spawned."
+schema.PlayerSafeZoneLevel.desc: "Les joueurs de ce niveau ou moins créent une zone sans ennemis à l'apparition."
+
+# English: "New Player Safe Zone Level"
+schema.PlayerSafeZoneLevel.label: "Niveau de zone sûre débutant"
+
+# English: "Max trader quests per day that count toward tier progression (-1 = unlimited)."
+schema.QuestProgressionDailyLimit.desc: "Max de quêtes par jour comptant pour la progression (-1 = illimité)."
+
+# English: "Daily Trader Quest Limit"
+schema.QuestProgressionDailyLimit.label: "Limite quotidienne de quêtes"
+
+# English: "Geographic region announced in the server browser filter."
+schema.Region.desc: "Région géographique annoncée dans le filtre du navigateur."
+
+# English: "Server Region"
+schema.Region.label: "Région du serveur"
+
+# English: "V3.4+ Sandbox options code (copy from New Game -> Sandbox Options in client). Default AAAJABJACJADJARFBNC = Adventurer."
+schema.SandboxCode.desc: "Code d'options Sandbox V3.4+ (copier depuis Nouvelle partie -> Options Sandbox). Défaut AAAJABJACJADJARFBNC = Aventurier."
+
+# English: "Sandbox Difficulty & Rules Code"
+schema.SandboxCode.label: "Code de difficulté et règles Sandbox"
+
+# English: "Max disk space in MB per saved game (-1 disables limit)."
+schema.SaveDataLimit.desc: "Espace disque maximal en Mo par sauvegarde (-1 = illimité)."
+
+# English: "Save Data Limit (MB)"
+schema.SaveDataLimit.label: "Limite de sauvegarde (Mo)"
+
+# English: "How many admins can still join even if the server has reached MaxPlayers."
+schema.ServerAdminSlots.desc: "Nombre d'admins pouvant rejoindre même lorsque MaxPlayers est atteint."
+
+# English: "Extra Admin Slots"
+schema.ServerAdminSlots.label: "Emplacements admin supplémentaires"
+
+# English: "Required permission level to use extra admin slots above."
+schema.ServerAdminSlotsPermission.desc: "Niveau de permission requis pour utiliser les emplacements admin."
+
+# English: "Admin Slots Permission"
+schema.ServerAdminSlotsPermission.label: "Permission emplacements admin"
+
+# English: "Enables crossplay (requires EACEnabled=true, IgnoreEOSSanctions=false, and <=8 slots)."
+schema.ServerAllowCrossplay.desc: "Active le crossplay (requiert EACEnabled=true, IgnoreEOSSanctions=false, <=8 places)."
+
+# English: "Allow Crossplay"
+schema.ServerAllowCrossplay.label: "Autoriser le crossplay"
+
+# English: "Short summary shown to players inspecting your server in the browser."
+schema.ServerDescription.desc: "Court résumé affiché aux joueurs dans le navigateur."
+
+# English: "Server Description"
+schema.ServerDescription.label: "Description du serveur"
+
+# English: "Networking protocols to disable (disable SteamNetworking when port-forwarding directly)."
+schema.ServerDisabledNetworkProtocols.desc: "Protocoles à désactiver (désactivez SteamNetworking avec redirection de ports)."
+
+# English: "Disabled Network Protocols"
+schema.ServerDisabledNetworkProtocols.label: "Protocoles réseau désactivés"
+
+# English: "Enables EasyAntiCheat peer-to-peer verification between connected clients."
+schema.ServerEACPeerToPeer.desc: "Active la vérification peer-to-peer EasyAntiCheat entre les clients."
+
+# English: "EAC Peer-to-Peer Verification"
+schema.ServerEACPeerToPeer.label: "Vérification P2P EAC"
+
+# English: "Specific local network IP address to bind to (leave empty to listen on all interfaces)."
+schema.ServerIP.desc: "IP réseau locale spécifique (vide pour écouter toutes les interfaces)."
+
+# English: "Bind IP Address (Optional)"
+schema.ServerIP.label: "Adresse IP locale (Optionnel)"
+
+# English: "If set, players see a rules dialog with this message before joining."
+schema.ServerLoginConfirmationText.desc: "Si défini, les joueurs verront cette boîte de dialogue avant de rejoindre."
+
+# English: "Login Confirmation Prompt"
+schema.ServerLoginConfirmationText.label: "Message de confirmation"
+
+# English: "Maximum view distance a client may request (6 - 12)."
+schema.ServerMaxAllowedViewDistance.desc: "Distance maximale qu'un client peut demander (6 - 12)."
+
+# English: "Max Allowed View Distance"
+schema.ServerMaxAllowedViewDistance.label: "Distance d'affichage max autorisée"
+
+# English: "Maximum concurrent connected players."
+schema.ServerMaxPlayerCount.desc: "Nombre maximal de joueurs connectés simultanément."
+
+# English: "Max Players"
+schema.ServerMaxPlayerCount.label: "Joueurs maximum"
+
+# English: "Maximum speed in KiB/s at which the world is transferred to new clients (max ~1300)."
+schema.ServerMaxWorldTransferSpeedKiBs.desc: "Débit maximal en KiB/s pour transférer le monde aux clients (max ~1300)."
+
+# English: "Max World Transfer Speed (KiB/s)"
+schema.ServerMaxWorldTransferSpeedKiBs.label: "Vitesse max de transfert du monde (KiB/s)"
+
+# English: "Public name shown in the 7 Days to Die server browser."
+schema.ServerName.desc: "Nom public affiché dans le navigateur de serveurs 7 Days to Die."
+
+# English: "Server Name"
+schema.ServerName.label: "Nom du serveur"
+
+# English: "Password required for players to join. Leave empty for an open server."
+schema.ServerPassword.desc: "Mot de passe requis pour rejoindre. Laissez vide pour un serveur ouvert."
+
+# English: "Server Password"
+schema.ServerPassword.label: "Mot de passe du serveur"
+
+# English: "UDP game port (keep in 26900-26905 or 27015-27020 for LAN discovery)."
+schema.ServerPort.desc: "Port UDP du jeu (garder 26900-26905 ou 27015-27020 pour le LAN)."
+
+# English: "Server Port"
+schema.ServerPort.label: "Port du serveur"
+
+# English: "Out of MaxPlayers, how many slots can only be used by players with specific permission."
+schema.ServerReservedSlots.desc: "Parmi MaxPlayers, nombre d'emplacements réservés aux joueurs autorisés."
+
+# English: "Reserved Slots"
+schema.ServerReservedSlots.label: "Emplacements réservés"
+
+# English: "Required permission level to use reserved slots above."
+schema.ServerReservedSlotsPermission.desc: "Niveau de permission requis pour utiliser les emplacements réservés."
+
+# English: "Reserved Slots Permission"
+schema.ServerReservedSlotsPermission.label: "Permission emplacements réservés"
+
+# English: "Controls whether the server is listed publicly in the browser."
+schema.ServerVisibility.desc: "Contrôle si le serveur est listé publiquement dans le navigateur."
+
+# English: "Server Visibility"
+schema.ServerVisibility.label: "Visibilité du serveur"
+
+# English: "Optional URL for your community website or Discord invite."
+schema.ServerWebsiteURL.desc: "URL facultative pour votre site communautaire ou Discord."
+
+# English: "Website / Discord URL"
+schema.ServerWebsiteURL.label: "Site web / URL Discord"
+
+# English: "Whether allied players are visible on the compass and map."
+schema.ShowFriendPlayerOnMap.desc: "Si les alliés sont visibles sur la boussole et la carte."
+
+# English: "Show Friends on Map"
+schema.ShowFriendPlayerOnMap.label: "Afficher les amis sur la carte"
+
+# English: "Frequency of severe biome storms in percent (0 = disabled, 100 = default)."
+schema.StormFreq.desc: "Fréquence des tempêtes sévères en % (0 = désactivé, 100 = défaut)."
+
+# English: "Biome Storm Frequency (%)"
+schema.StormFreq.label: "Fréquence des tempêtes (%)"
+
+# English: "Required by Auger for safe world-saving stops and live player kick/ban management."
+schema.TelnetEnabled.desc: "Requis par Auger pour l'arrêt sécurisé avec sauvegarde et la gestion des joueurs."
+
+# English: "Enable Telnet Administration"
+schema.TelnetEnabled.label: "Activer l'administration Telnet"
+
+# English: "Wrong password attempts from a single remote client before blocking."
+schema.TelnetFailedLoginLimit.desc: "Tentatives erronées depuis un client distant avant blocage."
+
+# English: "Telnet Failed Login Limit"
+schema.TelnetFailedLoginLimit.label: "Limite d'échecs Telnet"
+
+# English: "How long in seconds a Telnet brute-force block persists."
+schema.TelnetFailedLoginsBlocktime.desc: "Durée en secondes du blocage anti-force brute Telnet."
+
+# English: "Telnet Failed Login Block (Sec)"
+schema.TelnetFailedLoginsBlocktime.label: "Durée de blocage Telnet (Sec)"
+
+# English: "Password required to authenticate with the server Telnet port."
+schema.TelnetPassword.desc: "Mot de passe requis pour s'authentifier sur le port Telnet."
+
+# English: "Telnet Password"
+schema.TelnetPassword.label: "Mot de passe Telnet"
+
+# English: "TCP port for Telnet administration."
+schema.TelnetPort.desc: "Port TCP pour l'administration Telnet."
+
+# English: "Telnet Port"
+schema.TelnetPort.label: "Port Telnet"
+
+# English: "Show a separate pop-up Unity terminal window on Windows (keep false when managed by Auger so closing the pop-up does not shut down the server)."
+schema.TerminalWindowEnabled.desc: "Affiche une fenêtre terminal Unity sous Windows (garder désactivé avec Auger)."
+
+# English: "Terminal Window Enabled"
+schema.TerminalWindowEnabled.label: "Fenêtre terminal activée"
+
+# English: "Whether Twitch integration actions are allowed during Blood Moon hordes."
+schema.TwitchBloodMoonAllowed.desc: "Si les actions Twitch sont autorisées pendant les hordes de Lune de Sang."
+
+# English: "Allow Twitch During Blood Moon"
+schema.TwitchBloodMoonAllowed.label: "Autoriser Twitch pendant la Lune de Sang"
+
+# English: "Required permission level to use Twitch integration on the server."
+schema.TwitchServerPermission.desc: "Niveau de permission requis pour utiliser l'intégration Twitch."
+
+# English: "Twitch Integration Permission"
+schema.TwitchServerPermission.label: "Permission d'intégration Twitch"
+
+# English: "Directory where saves, generated worlds, and serveradmin.xml are stored (defaults to the server install folder)."
+schema.UserDataFolder.desc: "Répertoire où sont stockés sauvegardes, mondes et serveradmin.xml."
+
+# English: "UserData Folder (Worlds, Saves & Admin XML)"
+schema.UserDataFolder.label: "Dossier UserData (Mondes, Saves & Admin XML)"
+
+# English: "Enable/disable the built-in web dashboard."
+schema.WebDashboardEnabled.desc: "Active/désactive le tableau de bord web intégré."
+
+# English: "Enable Web Dashboard"
+schema.WebDashboardEnabled.label: "Activer le tableau de bord web"
+
+# English: "Port of the built-in web dashboard."
+schema.WebDashboardPort.desc: "Port du tableau de bord web intégré."
+
+# English: "Web Dashboard Port"
+schema.WebDashboardPort.label: "Port du tableau de bord web"
+
+# English: "Optional external reverse-proxy URL (e.g. https://panel.example.com:1234/)."
+schema.WebDashboardUrl.desc: "URL de proxy inverse externe facultative (ex. https://panel.example.com:1234/)."
+
+# English: "Web Dashboard External URL"
+schema.WebDashboardUrl.label: "URL externe du tableau de bord"
+
+# English: "If GameWorld = RWG, this is the seed for generating the new world."
+schema.WorldGenSeed.desc: "Graine utilisée pour générer le monde si GameWorld = RWG."
+
+# English: "RWG World Seed"
+schema.WorldGenSeed.label: "Graine de génération RWG"
+
+# English: "Map dimensions for RWG worlds (officially supported: 6144, 8192, 10240)."
+schema.WorldGenSize.desc: "Dimensions pour les mondes RWG (supportées : 6144, 8192, 10240)."
+
+# English: "RWG Map Size (px)"
+schema.WorldGenSize.label: "Taille de carte RWG (px)"
+
+# English: "Experience gain multiplier in percent (100 = normal)."
+schema.XPMultiplier.desc: "Multiplicateur de gain d'expérience en pourcentage (100 = normal)."
+
+# English: "XP Gain Multiplier (%)"
+schema.XPMultiplier.label: "Multiplicateur d'XP (%)"
+
+# English: "Movement speed of Blood Moon horde zombies."
+schema.ZombieBMMove.desc: "Vitesse des zombies de la horde de Lune de Sang."
+
+# English: "Blood Moon Zombie Movement Speed"
+schema.ZombieBMMove.label: "Vitesse en Lune de Sang"
+
+# English: "Movement speed of feral zombies."
+schema.ZombieFeralMove.desc: "Vitesse de déplacement des zombies féroces."
+
+# English: "Feral Zombie Movement Speed"
+schema.ZombieFeralMove.label: "Vitesse des zombies féroces"
+
+# English: "Heightened zombie detection range during day, night, or both."
+schema.ZombieFeralSense.desc: "Portée de détection accrue des zombies le jour, la nuit ou les deux."
+
+# English: "Zombie Feral Sense"
+schema.ZombieFeralSense.label: "Sens féroce des zombies"
+
+# English: "Movement speed of standard zombies during daylight hours."
+schema.ZombieMove.desc: "Vitesse de déplacement des zombies standard pendant la journée."
+
+# English: "Zombie Day Movement Speed"
+schema.ZombieMove.label: "Vitesse des zombies le jour"
+
+# English: "Movement speed of standard zombies at night."
+schema.ZombieMoveNight.desc: "Vitesse de déplacement des zombies standard pendant la nuit."
+
+# English: "Zombie Night Movement Speed"
+schema.ZombieMoveNight.label: "Vitesse des zombies la nuit"
+
+# ==============================================================================
+# Section: Auger-Client (Mod Companion) (147 strings)
+# ==============================================================================
+
+# English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
+client.home.cant_download_desc: "Absents de Nexus Mods et non partagés par le serveur. Demandez à l'admin :"
+
+# English: "Can't download %{count} mod(s)"
+client.home.cant_download_title: "Impossible de télécharger %{count} mod(s)"
+
+# English: "Change server"
+client.home.change_server: "Changer de serveur"
+
+# English: "Check again"
+client.home.check_again: "Revérifier"
+
+# English: "Re-check which mods are on your PC"
+client.home.check_again_hint: "Revérifier les mods présents sur votre PC"
+
+# English: "Choose game folder"
+client.home.choose_game_folder: "Choisir dossier du jeu"
+
+# English: "Connect Nexus Mods below to get the last %{count} mod(s)."
+client.home.connect_nexus_below: "Connectez Nexus Mods ci-dessous pour les %{count} dernier(s) mod(s)."
+
+# English: "This server doesn't share mod files directly, so %{count} mod(s) need to come from Nexus Mods. A free Nexus account works."
+client.home.connect_nexus_desc: "Ce serveur ne partage pas les fichiers directement ; %{count} mod(s) viennent de Nexus Mods (un compte gratuit suffit)."
+
+# English: "Connect your Nexus Mods account"
+client.home.connect_nexus_title: "Connectez votre compte Nexus Mods"
+
+# English: "Download the last %{count} mod(s) from Nexus Mods below."
+client.home.download_nexus_below: "Téléchargez les %{count} dernier(s) mod(s) depuis Nexus Mods ci-dessous."
+
+# English: "EAC off"
+client.home.eac_off: "EAC coupé"
+
+# English: "This server uses mods that need EasyAntiCheat turned off. Play starts the game that way for you."
+client.home.eac_off_hint: "Ce serveur requiert EasyAntiCheat désactivé. Jouer lance le jeu ainsi."
+
+# English: "EAC on"
+client.home.eac_on: "EAC actif"
+
+# English: "This server runs with EasyAntiCheat on."
+client.home.eac_on_hint: "Ce serveur fonctionne avec EasyAntiCheat activé."
+
+# English: "Enter the server's IP or address first"
+client.home.enter_address_first: "Entrez d'abord l'IP ou l'adresse du serveur"
+
+# English: "%{count} of your own mods will be turned off while you play here (kept safe in your library)."
+client.home.extra_mods_off: "%{count} de vos propres mods seront désactivés pendant la session."
+
+# English: "Free Nexus accounts need one click per mod: press Download, then click 'Mod Manager Download' on the page that opens. Auger-Client installs it for you."
+client.home.free_nexus_desc: "Les comptes gratuits nécessitent un clic par mod : cliquez sur Télécharger puis sur 'Mod Manager Download'."
+
+# English: "Download these from Nexus Mods (%{count})"
+client.home.free_nexus_title: "Télécharger depuis Nexus Mods (%{count})"
+
+# English: "We couldn't find 7 Days to Die on this PC."
+client.home.game_not_found: "7 Days to Die est introuvable sur ce PC."
+
+# English: "Have Nexus Premium? Connect that account in Settings and these download automatically."
+client.home.have_premium_tip: "Vous avez Nexus Premium ? Connectez votre compte dans Paramètres."
+
+# English: "Join the server's Discord"
+client.home.join_discord: "Rejoindre le Discord"
+
+# English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
+client.home.join_footer_tip: "Pas d'adresse ? Demandez à l'admin ou sur le Discord du serveur. Vos mods personnels restent en sécurité."
+
+# English: "Enter the server's address and Auger-Client gets your game ready."
+client.home.join_subtitle: "Entrez l'adresse du serveur et Auger-Client préparera votre jeu."
+
+# English: "Join a server"
+client.home.join_title: "Rejoindre un serveur"
+
+# English: "%{count} mod(s) need help from the server admin (see below)."
+client.home.mods_need_admin: "%{count} mod(s) nécessitent l'aide de l'admin (voir ci-dessous)."
+
+# English: "%{ready} of %{required} mods ready"
+client.home.mods_ready: "%{ready} sur %{required} mods prêts"
+
+# English: "Open the Nexus Mods API key page and sign in (or create a free account)."
+client.home.nexus_step1: "Ouvrez la page clé API Nexus Mods et connectez-vous."
+
+# English: "Your Personal API Key is the last box on the page. Click Copy (or Request an API key first if it's empty)."
+client.home.nexus_step2_desc: "Votre Personal API Key est tout en bas. Cliquez sur Copy (ou Request an API key)."
+
+# English: "Scroll all the way to the bottom of that page."
+client.home.nexus_step2_title: "Faites défiler tout en bas de la page."
+
+# English: "Paste it here and click Connect."
+client.home.nexus_step3: "Collez-la ici et cliquez sur Connecter."
+
+# English: "This server doesn't need any mods on your PC"
+client.home.no_mods_needed: "Ce serveur ne nécessite aucun mod sur votre PC"
+
+# English: "Open again"
+client.home.open_again: "Rouvrir"
+
+# English: "Open all %{count}"
+client.home.open_all: "Tout ouvrir (%{count})"
+
+# English: "Opens every mod page in your browser at once"
+client.home.open_all_hint: "Ouvre chaque page de mod dans votre navigateur"
+
+# English: "Open API key page"
+client.home.open_api_key_page: "Ouvrir page clé API"
+
+# English: "Starts the game with EasyAntiCheat off and connects you automatically."
+client.home.play_eac_off_note: "Lance le jeu sans EasyAntiCheat et vous connecte automatiquement."
+
+# English: "Play: launch 7 Days to Die and join"
+client.home.play_launch: "Jouer : lancer 7 Days to Die et rejoindre"
+
+# English: "Starts the game and connects you automatically."
+client.home.play_note: "Lance le jeu et vous connecte automatiquement."
+
+# English: "Play"
+client.home.play_short: "Jouer"
+
+# English: "Recent:"
+client.home.recent: "Récents :"
+
+# English: "Re-check the server for mod changes"
+client.home.recheck_server_hint: "Revérifier les changements de mods sur le serveur"
+
+# English: "Server address"
+client.home.server_address: "Adresse du serveur"
+
+# English: "Server password"
+client.home.server_password: "Mot de passe du serveur"
+
+# English: "The password you use to join in-game"
+client.home.server_password_hint: "Mot de passe pour rejoindre en jeu"
+
+# English: "Sync mods"
+client.home.sync_mods: "Synchroniser"
+
+# English: "Sync mods (%{count} to download)"
+client.home.sync_mods_count: "Synchroniser (%{count} à charger)"
+
+# English: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+client.home.tier_free_desc: "la liste se synchronise, vous cliquez sur Télécharger puis 'Mod Manager Download'."
+
+# English: "Free account:"
+client.home.tier_free_title: "Compte gratuit :"
+
+# English: "mods download and install automatically."
+client.home.tier_premium_desc: "les mods sont téléchargés et installés automatiquement."
+
+# English: "Nexus Premium:"
+client.home.tier_premium_title: "Nexus Premium :"
+
+# English: "View all mods"
+client.home.view_all_mods: "Voir tous les mods"
+
+# English: "Waiting for your click..."
+client.home.waiting_click: "En attente de votre clic..."
+
+# English: "No description provided."
+client.mod_details.no_description: "Aucune description fournie."
+
+# English: "Server version"
+client.mod_details.server_version: "Version serveur"
+
+# English: "Your version"
+client.mod_details.your_version: "Votre version"
+
+# English: "In library"
+client.mod_status.in_library: "En bibliothèque"
+
+# English: "Missing"
+client.mod_status.missing: "Manquant"
+
+# English: "Ready"
+client.mod_status.ready: "Prêt"
+
+# English: "Unavailable"
+client.mod_status.unavailable: "Indisponible"
+
+# English: "Update"
+client.mod_status.update: "MàJ"
+
+# English: "Yes, delete it"
+client.my_mods.confirm_delete: "Oui, supprimer"
+
+# English: "Connect to a server on the Home page first"
+client.my_mods.connect_first_hint: "Connectez-vous d'abord à un serveur sur l'accueil"
+
+# English: "Delete from library"
+client.my_mods.delete_from_library: "Supprimer de la bibliothèque"
+
+# English: "Click '+ Install mod (.zip)' to add a mod you downloaded yourself, like a UI or HUD mod."
+client.my_mods.empty_subtitle: "Cliquez sur '+ Installer mod (.zip)' pour ajouter un mod personnel."
+
+# English: "Add your own mods"
+client.my_mods.empty_title: "Ajoutez vos propres mods"
+
+# English: "+ Install mod (.zip)"
+client.my_mods.install_zip: "+ Installer mod (.zip)"
+
+# English: "Install a .zip / .7z / .rar mod into your library and turn it on"
+client.my_mods.install_zip_hint: "Installer une archive .zip / .7z / .rar dans votre bibliothèque"
+
+# English: "Kept on sync"
+client.my_mods.kept_on_sync: "Gardé en synchro"
+
+# English: "Local only"
+client.my_mods.local_only: "Local uniquement"
+
+# English: "Only my mods"
+client.my_mods.only_my_mods: "Seulement mes mods"
+
+# English: "Turn off server mods and turn your own mods back on"
+client.my_mods.only_my_mods_hint: "Désactiver les mods du serveur et activer les vôtres"
+
+# English: "Open library folder"
+client.my_mods.open_library: "Ouvrir bibliothèque"
+
+# English: "Every mod Auger-Client has downloaded is kept here"
+client.my_mods.open_library_hint: "Tous les mods téléchargés par Auger-Client sont ici"
+
+# English: "Now: %{profile}"
+client.my_mods.profile_now: "Actuel : %{profile}"
+
+# English: "Which mods should the game load?"
+client.my_mods.profile_question: "Quels mods le jeu doit-il charger ?"
+
+# English: "Server mods (%{name})"
+client.my_mods.profile_server_named: "Mods serveur (%{name})"
+
+# English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
+client.my_mods.subtitle: "Mods installés par vous-même, comme les mods d'interface ou HUD."
+
+# English: "My mods"
+client.my_mods.title: "Mes mods"
+
+# English: "Turn off (it stays in your library)"
+client.my_mods.toggle_off_hint: "Désactiver (reste en bibliothèque)"
+
+# English: "Turn on (and keep it on when you sync with a server)"
+client.my_mods.toggle_on_hint: "Activer (et garder actif lors des synchros)"
+
+# English: "No mods (vanilla)"
+client.my_mods.vanilla: "Sans mods (vanilla)"
+
+# English: "Play the regular game. Nothing is deleted."
+client.my_mods.vanilla_hint: "Jouer au jeu normal. Rien n'est supprimé."
+
+# English: "Your mods (%{count})"
+client.my_mods.your_mods_count: "Vos mods (%{count})"
+
+# English: "Home"
+client.nav.home: "Accueil"
+
+# English: "My mods"
+client.nav.my_mods: "Mes mods"
+
+# English: "Server mods"
+client.nav.server_mods: "Mods du serveur"
+
+# English: "Settings"
+client.nav.settings: "Paramètres"
+
+# English: "Choose your 7 Days to Die folder on the Home page first."
+client.server_mods.choose_game_first: "Choisissez d'abord le dossier 7 Days to Die sur l'accueil."
+
+# English: "Download the mod first"
+client.server_mods.download_first_hint: "Téléchargez d'abord le mod"
+
+# English: "Downloads automatically with your Nexus Premium account"
+client.server_mods.download_nexus_auto_hint: "Téléchargé automatiquement avec Nexus Premium"
+
+# English: "Opens the mod on Nexus Mods. Click 'Mod Manager Download' there."
+client.server_mods.download_nexus_manual_hint: "Ouvre Nexus Mods. Cliquez là-bas sur 'Mod Manager Download'."
+
+# English: "Download from the game server"
+client.server_mods.download_server_hint: "Télécharger depuis le serveur"
+
+# English: "Enter the server address on the Home page and click Sync mods."
+client.server_mods.empty_subtitle: "Entrez l'adresse du serveur sur l'accueil et cliquez sur Synchroniser."
+
+# English: "Not connected to a server yet"
+client.server_mods.empty_title: "Non connecté à un serveur"
+
+# English: "Everything is ready"
+client.server_mods.everything_ready: "Tout est prêt"
+
+# English: "All required"
+client.server_mods.filter_all: "Tous requis"
+
+# English: "Needs action"
+client.server_mods.filter_needs_action: "Action requise"
+
+# English: "Ready"
+client.server_mods.filter_ready: "Prêts"
+
+# English: "Server-only"
+client.server_mods.filter_server_only: "Serveur seul"
+
+# English: "Mods that run only on the server. You don't need to download these."
+client.server_mods.filter_server_only_hint: "Mods côté serveur uniquement. Aucun téléchargement requis."
+
+# English: "Go to Home"
+client.server_mods.go_home: "Aller à l'accueil"
+
+# English: "You can join with the regular game."
+client.server_mods.join_regular: "Vous pouvez rejoindre avec le jeu normal."
+
+# English: "%{ready} of %{total} required mods ready"
+client.server_mods.mods_ready: "%{ready} sur %{total} mods requis prêts"
+
+# English: "%{ready} of %{total} required mods ready · this server doesn't share mod files directly"
+client.server_mods.mods_ready_no_direct: "%{ready} sur %{total} prêts · le serveur ne partage pas les fichiers directement"
+
+# English: "Nothing to show for this filter"
+client.server_mods.nothing_for_filter: "Rien à afficher pour ce filtre"
+
+# English: "Open Nexus page"
+client.server_mods.open_nexus_page: "Ouvrir sur Nexus"
+
+# English: "Play now"
+client.server_mods.play_now: "Jouer"
+
+# English: "Runs on the server only. Nothing to install."
+client.server_mods.runs_server_only: "Tourne uniquement sur le serveur. Rien à installer."
+
+# English: "Every mod the server uses, and whether it's on your PC."
+client.server_mods.subtitle: "Tous les mods du serveur et leur état sur votre PC."
+
+# English: "Sync now"
+client.server_mods.sync_now: "Synchroniser"
+
+# English: "Server mods"
+client.server_mods.title: "Mods du serveur"
+
+# English: "Turn this mod off for now (it stays in your library)"
+client.server_mods.toggle_off_hint: "Désactiver ce mod (reste dans votre bibliothèque)"
+
+# English: "Turn this mod on"
+client.server_mods.toggle_on_hint: "Activer ce mod"
+
+# English: "Turn on"
+client.server_mods.turn_on: "Activer"
+
+# English: "This mod is already downloaded. Turn it on for this server."
+client.server_mods.turn_on_hint: "Déjà téléchargé. Activer pour ce serveur."
+
+# English: "Not on Nexus Mods and this server doesn't share downloads. Ask the server admin."
+client.server_mods.unavailable_hint: "Absent de Nexus Mods et non partagé par le serveur."
+
+# English: "Paste your Personal API Key"
+client.settings.api_key_hint: "Collez votre Personal API Key"
+
+# English: "Personal API Key"
+client.settings.api_key_label: "Clé API personnelle"
+
+# English: "Found automatically in most cases. Change them only if your game is installed somewhere unusual."
+client.settings.folders_desc: "Trouvés automatiquement dans la plupart des cas."
+
+# English: "Game folders"
+client.settings.folders_title: "Dossiers du jeu"
+
+# English: "Game install folder"
+client.settings.game_folder: "Dossier d'installation"
+
+# English: "Not found. Choose where 7 Days to Die is installed."
+client.settings.game_not_found: "Introuvable. Choisissez où 7 Days to Die est installé."
+
+# English: "Get your API key"
+client.settings.get_api_key: "Obtenir votre clé API"
+
+# English: "%{addr} · last synced %{ts}"
+client.settings.last_synced: "%{addr} · synchro %{ts}"
+
+# English: "Mods folder"
+client.settings.mods_folder: "Dossier Mods"
+
+# English: "Optional. Only needed when a server doesn't share mod files directly, or if you want Nexus Premium's automatic downloads."
+client.settings.nexus_desc: "Optionnel. Nécessaire uniquement si le serveur ne partage pas les fichiers ou avec Premium."
+
+# English: "Nexus Mods account"
+client.settings.nexus_title: "Compte Nexus Mods"
+
+# English: "Auger-Client now handles Nexus 'Mod Manager Download' clicks."
+client.settings.nxm_claimed: "Auger-Client gère désormais les clics 'Mod Manager Download'."
+
+# English: "Handled by Auger-Client"
+client.settings.nxm_handled_by_client: "Géré par Auger-Client"
+
+# English: "Handled by another app"
+client.settings.nxm_handled_by_other: "Géré par une autre app"
+
+# English: "Nexus download links"
+client.settings.nxm_links: "Liens de téléchargement Nexus"
+
+# English: "Your previous mod manager handles Nexus downloads again."
+client.settings.nxm_restored: "Votre ancien gestionnaire gère de nouveau les liens Nexus."
+
+# English: "Removed '%{name}' from saved servers."
+client.settings.removed_server: "'%{name}' retiré des serveurs enregistrés."
+
+# English: "Give back to previous app"
+client.settings.restore_nxm: "Rendre à l'app précédente"
+
+# English: "Restore the previous nxm:// handler: %{prev}"
+client.settings.restore_nxm_hint: "Restaurer l'ancien gestionnaire nxm:// : %{prev}"
+
+# English: "Saved servers"
+client.settings.saved_servers: "Serveurs enregistrés"
+
+# English: "Servers you sync with show up here."
+client.settings.saved_servers_empty: "Les serveurs synchronisés apparaîtront ici."
+
+# English: "(scroll all the way to the bottom of that page)"
+client.settings.scroll_bottom: "(tout en bas de la page)"
+
+# English: "Game installation, mod library, Nexus account, and language preferences."
+client.settings.subtitle: "Installation du jeu, bibliothèque de mods, compte Nexus et langue."
+
+# English: "Connect and sync this server's mods"
+client.settings.sync_server_hint: "Connecter et synchroniser ce serveur"
+
+# English: "Settings"
+client.settings.title: "Paramètres"
+
+# English: "Use Auger-Client"
+client.settings.use_auger_client: "Utiliser Auger-Client"
+
+# English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
+client.settings.use_auger_client_hint: "Permet à Auger-Client de capturer les liens 'Mod Manager Download' (nxm://)"
+
+# English: "Not connected"
+client.sidebar.not_connected: "Non connecté"
+
+# English: "Not set"
+client.sidebar.not_set: "Non défini"
+
+# English: "Profile"
+client.sidebar.profile: "Profil"
+
+# English: "Server"
+client.sidebar.server: "Serveur"
+
+# ==============================================================================
+# Section: Command Line Interface (14 strings)
+# ==============================================================================
+
+# English: "[ERROR] Server instance '%{target}' not found."
+cli.error_instance_not_found: "[ERREUR] Instance serveur '%{target}' introuvable."
+
+# English: "Auger Update    "
+cli.status_auger_update: "MàJ d'Auger      "
+
+# English: "Active Branch   "
+cli.status_branch: "Branche active   "
+
+# English: "Server Folder   "
+cli.status_folder: "Dossier serveur  "
+
+# English: "Auger v%{version} — Status"
+cli.status_header: "Auger v%{version} — Statut"
+
+# English: "Installed       "
+cli.status_installed: "Installé         "
+
+# English: "Installed Build "
+cli.status_installed_build: "Build installée  "
+
+# English: "Remote Build    "
+cli.status_remote_build: "Build distante   "
+
+# English: "Running         "
+cli.status_running: "En cours         "
+
+# English: "Update Ready    "
+cli.status_update_ready: "MàJ disponible   "
+
+# English: "unknown"
+cli.unknown: "inconnu"
+
+# English: "unreachable"
+cli.unreachable: "injoignable"
+
+# English: "no"
+cli.val_no: "non"
+
+# English: "yes"
+cli.val_yes: "oui"
+
+# ==============================================================================
+# Section: Companion Server & Mod Sync (56 strings)
+# ==============================================================================
+
+# English: "Active Downloads: %{active}/%{max}"
+companion.active_dl_capped: "Téléchargements actifs : %{active}/%{max}"
+
+# English: "Active Downloads: %{active}"
+companion.active_dl_unlim: "Téléchargements actifs : %{active}"
+
+# English: "Let players download mods directly from this server (Auger-Client)"
+companion.allow_direct_dl: "Laisser les joueurs télécharger les mods directement depuis ce serveur"
+
+# English: "When off, Auger-Client asks players for their Nexus Mods API key and gets Nexus-linked mods from Nexus Mods instead."
+companion.allow_direct_dl_hint: "Si coupé, Auger-Client demande la clé API Nexus aux joueurs."
+
+# English: "Allow direct .zip download links on the web page for non-Nexus mods"
+companion.allow_web_direct_links: "Autoriser les liens .zip directs sur la page web pour les mods hors Nexus"
+
+# English: "Apply Port"
+companion.apply_port: "Appliquer"
+
+# English: "CLIENT REQUIRED"
+companion.badge_client_req: "CLIENT REQUIS"
+
+# English: "HIDDEN / BUILT-IN"
+companion.badge_hidden_builtin: "MASQUÉ / INTÉGRÉ"
+
+# English: "SERVER-ONLY"
+companion.badge_server_only: "SERVEUR UNIQUEMENT"
+
+# English: "Total Upload Bandwidth Limit:"
+companion.bandwidth_limit: "Limite totale de bande passante :"
+
+# English: "(Extra download requests wait automatically in queue so game server packets are never starved)"
+companion.concurrent_queued_note: "(Les demandes supplémentaires patientent en file pour ne jamais saturer les paquets du serveur de jeu)"
+
+# English: "(Unlimited concurrent transfers)"
+companion.concurrent_unlimited_note: "(Transferts simultanés illimités)"
+
+# English: "Controls how players running Auger-Client connect to this host to fetch mod lists and download server-hosted mods."
+companion.desc: "Contrôle comment les joueurs sous Auger-Client se connectent et téléchargent les mods."
+
+# English: "Discord Invite URL:"
+companion.discord_url: "URL d'invitation Discord :"
+
+# English: "Optional e.g. https://discord.gg/yourserver"
+companion.discord_url_hint: "Facultatif, ex. https://discord.gg/yourserver"
+
+# English: "Allow Auger-Client Mod Sync API (works even when Web Pages are off)"
+companion.enable_api: "Autoriser l'API Auger-Client (même si les pages web sont coupées)"
+
+# English: "Keeps /api/v1/servers, manifests, and mod downloads active for Auger-Client even if the HTML web pages below are disabled."
+companion.enable_api_hint: "Garde /api/v1/servers, manifestes et téléchargements actifs pour Auger-Client."
+
+# English: "Enable Public Player Stats Page (/stats)"
+companion.enable_stats_page: "Activer la page publique de statistiques (/stats)"
+
+# English: "Serves /stats and /api/stats from the current save's Player/*.ttp files."
+companion.enable_stats_page_hint: "Sert /stats et /api/stats à partir des fichiers Player/*.ttp de la sauvegarde actuelle."
+
+# English: "Enable Web Admin Console (/admin)"
+companion.enable_web_admin: "Activer la console d'administration web (/admin)"
+
+# English: "Allows Server Admin login (requires TelnetPassword or Companion admin password). Runs even when landing page is off."
+companion.enable_web_admin_hint: "Permet la connexion admin (nécessite TelnetPassword ou mot de passe admin Companion). Fonctionne même si la page d'accueil est désactivée."
+
+# English: "Enable Web Browser Landing Page (GET /)"
+companion.enable_web_landing: "Activer la page d'accueil web (GET /)"
+
+# English: "When unchecked, browsers visiting / get 404 while Auger-Client API endpoints continue working."
+companion.enable_web_landing_hint: "Si décoché, les navigateurs obtiendront 404 sur / tandis que l'API Auger-Client continuera de fonctionner."
+
+# English: "Install Stats Helper"
+companion.install_stats_helper: "Installer l'aide aux statistiques"
+
+# English: "Installs a tiny server-only C# mod (AugerStats) that records extra live stats (Game Stage, Play Time, Days Survived, Distance Traveled) for /stats. Players do not need to download it."
+companion.install_stats_helper_hint: "Installe un petit mod C# uniquement serveur (AugerStats) qui enregistre des statistiques en direct (Game Stage, temps de jeu, jours survécus, distance parcourue) pour /stats. Aucun téléchargement requis pour les joueurs."
+
+# English: "Installed"
+companion.installed_badge: "Installé"
+
+# English: "LISTENING :%{port}"
+companion.listening_port: "ÉCOUTE :%{port}"
+
+# English: "Max Concurrent Mod Downloads:"
+companion.max_concurrent: "Téléchargements simultanés max :"
+
+# English: "Maximum mod archives served at once (0 = unlimited). Excess requests queue cleanly."
+companion.max_concurrent_hint: "Nombre maximal d'archives servies simultanément (0 = illimité). Les requêtes en excès patientent en file."
+
+# English: "(%{mbps} Mbps total cap)"
+companion.mbps_total_cap: "(plafond total de %{mbps} Mbit/s)"
+
+# English: "Nexus ID"
+companion.nexus_id_btn: "ID Nexus"
+
+# English: "Not installed"
+companion.not_installed_badge: "Non installé"
+
+# English: "Open Stats Page"
+companion.open_stats_page: "Ouvrir les statistiques"
+
+# English: "Open Web Admin"
+companion.open_web_admin: "Ouvrir l'admin web"
+
+# English: "Open Web Page"
+companion.open_web_page: "Ouvrir la page web"
+
+# English: "Allow public mod list & downloads even when ServerPassword is set"
+companion.public_mod_list: "Autoriser liste publique et téléchargements même avec ServerPassword"
+
+# English: "When unchecked (recommended for private servers), Auger-Client requires the instance's ServerPassword before listing or downloading mods."
+companion.public_mod_list_hint: "Si décoché, Auger-Client demande le mot de passe du serveur."
+
+# English: "Remove Stats Helper"
+companion.remove_stats_helper: "Supprimer l'aide aux statistiques"
+
+# English: "Removes AugerStats from the server Mods folder (takes effect on next restart)."
+companion.remove_stats_helper_hint: "Supprime AugerStats du dossier Mods du serveur (effectif au prochain redémarrage)."
+
+# English: "Server download"
+companion.server_download: "Téléchargement serveur"
+
+# English: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
+companion.shared_mods_desc: "Choisissez comment chaque mod activé est partagé avec les joueurs. Par défaut, les mods locaux sont téléchargés depuis votre serveur. Note : servir des mods tiers redistribue leurs fichiers ; assurez-vous d'avoir l'autorisation de l'auteur."
+
+# English: "Shared Mods Overview — %{name}"
+companion.shared_mods_title: "Aperçu des mods partagés — %{name}"
+
+# English: "Show 'Server Admin' link on public Landing Page (/)"
+companion.show_admin_link: "Afficher le lien « Admin serveur » sur la page publique (/)"
+
+# English: "Show 'Download Auger-Client Companion App' button"
+companion.show_client_dl_btn: "Afficher le bouton « Télécharger l'application Auger-Client »"
+
+# English: "Show active server mod list & Nexus Mods links"
+companion.show_mods_list: "Afficher la liste des mods actifs et les liens Nexus Mods"
+
+# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
+companion.stats_desc: "Affiche les joueurs en ligne et l'historique de la sauvegarde (niveau, éliminations, morts, score, etc.). Seuls les pseudos sont affichés — jamais d'ID Steam/EOS ni d'IP."
+
+# English: "Stats Helper mod (AugerStats):"
+companion.stats_helper_label: "Mod d'aide aux statistiques (AugerStats) :"
+
+# English: "Public Player Stats Page (/stats)"
+companion.stats_title: "Page publique des statistiques joueurs (/stats)"
+
+# English: "TCP Port:"
+companion.tcp_port: "Port TCP :"
+
+# English: "Player Companion Sync & Connection Settings"
+companion.title: "Synchro Companion & paramètres de connexion"
+
+# English: "Unlimited"
+companion.unlimited: "Illimité"
+
+# English: "Configure whether a web page is served when players visit your Companion port in a browser, and choose what it displays."
+companion.web_landing_desc: "Configurez si une page web est servie lorsque les joueurs visitent le port Companion et son contenu."
+
+# English: "Web Browser Landing Page (http://<server_ip>:%{port}/)"
+companion.web_landing_title: "Page d'accueil web (http://<server_ip>:%{port}/)"
+
+# English: "Welcome Message:"
+companion.welcome_msg: "Message de bienvenue :"
+
+# English: "Optional banner message shown to players on the web page..."
+companion.welcome_msg_hint: "Message d'annonce facultatif affiché aux joueurs sur la page web..."
+
+# English: "What the Web Page Serves:"
+companion.what_serves: "Contenu affiché sur la page web :"
+
+# ==============================================================================
+# Section: General UI & Common (77 strings)
+# ==============================================================================
+
+# English: "7 Days to Die mod sync"
+app.client_subtitle: "Synchronisation de mods 7 Days to Die"
+
+# English: "7 Days to Die Server Manager"
+app.full_subtitle: "Gestionnaire de serveur dédié 7 Days to Die"
+
+# English: "Settings"
+app.settings_btn: "Paramètres"
+
+# English: "7D2D Server Manager"
+app.subtitle: "Gestionnaire de serveur 7D2D"
+
+# English: "Browse..."
+common.browse_ellipsis: "Parcourir..."
+
+# English: "Cancel"
+common.cancel: "Annuler"
+
+# English: "Change..."
+common.change_ellipsis: "Changer..."
+
+# English: "Clear"
+common.clear: "Effacer"
+
+# English: "Connect"
+common.connect: "Connecter"
+
+# English: "Continue"
+common.continue: "Continuer"
+
+# English: "Disabled"
+common.disabled: "Désactivé"
+
+# English: "Download"
+common.download: "Télécharger"
+
+# English: "Enabled"
+common.enabled: "Activé"
+
+# English: "Folder"
+common.folder: "Dossier"
+
+# English: "Free"
+common.free: "Gratuit"
+
+# English: "None"
+common.none: "Aucun"
+
+# English: "Open"
+common.open: "Ouvrir"
+
+# English: "Premium"
+common.premium: "Premium"
+
+# English: "Reload"
+common.reload: "Recharger"
+
+# English: "Remove"
+common.remove: "Retirer"
+
+# English: "Selecting..."
+common.selecting: "Sélection..."
+
+# English: "Size"
+common.size: "Taille"
+
+# English: "Sync"
+common.sync: "Synchro"
+
+# English: "Update"
+common.update: "Mettre à jour"
+
+# English: "Verify"
+common.verify: "Vérifier"
+
+# English: "Version"
+common.version: "Version"
+
+# English: "Concurrent Server Launch Notice"
+modals.concurrent_launch: "Avis de lancement simultané"
+
+# English: "Remove or Delete Server Instance"
+modals.delete_instance: "Retirer ou supprimer l'instance"
+
+# English: "Manage Server Installations & Instances"
+modals.manage_servers: "Gérer les installations et instances"
+
+# English: "Create & Install New Server Instance"
+modals.new_server: "Créer & installer une nouvelle instance serveur"
+
+# English: "Restore Server Backup"
+modals.restore_backup: "Restaurer sauvegarde serveur"
+
+# English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
+modals.select_files: "Sélectionner fichiers — %{mod_name} (Nexus #%{mod_id})"
+
+# English: "EMPTY"
+status.empty: "VIDE"
+
+# English: "NOT INSTALLED"
+status.not_installed: "NON INSTALLÉ"
+
+# English: "ONLINE"
+status.online: "EN LIGNE"
+
+# English: "READY"
+status.ready: "PRÊT"
+
+# English: "STARTING"
+status.starting: "DÉMARRAGE"
+
+# English: "STOPPING"
+status.stopping: "ARRÊT"
+
+# English: "WORKING"
+status.working: "EN COURS"
+
+# English: "CONFIRMED"
+toast.confirmed: "CONFIRMÉ"
+
+# English: "Dismiss (%{secs}s)"
+toast.dismiss: "Fermer (%{secs}s)"
+
+# English: "ERROR"
+toast.error: "ERREUR"
+
+# English: "INFO"
+toast.info: "INFO"
+
+# English: "NOTICE"
+toast.notice: "AVIS"
+
+# English: "Branch"
+web.branch: "Branche"
+
+# English: "This server runs custom 7 Days to Die mods. Install them automatically with <strong>Auger-Client</strong> or review the full list below."
+web.default_welcome: "Ce serveur utilise des mods personnalisés 7 Days to Die. Installez-les automatiquement avec <strong>Auger-Client</strong>."
+
+# English: "Direct Download (.zip)"
+web.direct_download: "Téléchargement direct (.zip)"
+
+# English: "This server requires custom mods before you can join. Download <strong>Auger-Client</strong> to automatically download and install every required mod into your 7 Days to Die folder, then launch the game with the right settings."
+web.dl_desc: "Ce serveur nécessite des mods personnalisés. Téléchargez <strong>Auger-Client</strong> pour tout installer automatiquement et lancer le jeu."
+
+# English: "Download on GitHub"
+web.dl_github: "Télécharger sur GitHub"
+
+# English: "Direct ZIP &bull; Windows &amp; Linux"
+web.dl_github_sub: "ZIP direct &bull; Windows &amp; Linux"
+
+# English: "Download on Nexus Mods"
+web.dl_nexus: "Télécharger sur Nexus Mods"
+
+# English: "Nexus Mods Official Page"
+web.dl_nexus_sub: "Page officielle Nexus Mods"
+
+# English: "1-CLICK SYNC APP"
+web.dl_pill: "SYNCHRO EN 1 CLIC"
+
+# English: "Mods Required to Join"
+web.dl_title: "Mods requis pour rejoindre"
+
+# English: "EAC Enabled"
+web.eac_enabled: "EAC activé"
+
+# English: "EAC OFF Required"
+web.eac_off_required: "EAC désactivé requis"
+
+# English: "Game Port"
+web.game_port: "Port du jeu"
+
+# English: "Join Discord"
+web.join_discord: "Rejoindre Discord"
+
+# English: "No custom mods active (Vanilla)."
+web.no_mods: "Aucun mod personnalisé actif (Vanilla)."
+
+# English: "OFFLINE"
+web.offline: "HORS LIGNE"
+
+# English: "ONLINE"
+web.online: "EN LIGNE"
+
+# English: "This server is password-protected. Enter the server password inside <strong>Auger-Client</strong> to view and sync mods."
+web.password_protected: "Ce serveur est protégé par mot de passe. Entrez-le dans <strong>Auger-Client</strong> pour voir les mods."
+
+# English: "Player Stats"
+web.player_stats: "Statistiques"
+
+# English: "Required Client Mods"
+web.required_mods: "Mods client requis"
+
+# English: "Server Admin"
+web.server_admin: "Admin serveur"
+
+# English: "Server-Side Only (No Download Needed)"
+web.server_only_mods: "Côté serveur uniquement (aucun téléchargement)"
+
+# English: "Sync via Auger-Client"
+web.sync_via_client: "Synchroniser via Auger-Client"
+
+# English: "Auger Companion Mod Sync"
+web.title: "Auger Companion — Synchro Mods"
+
+# English: "Next Step ->"
+wizard.next_step: "Suivant ->"
+
+# English: "<- Previous"
+wizard.prev_step: "<- Précédent"
+
+# English: "Save & Start Server"
+wizard.save_and_start: "Enregistrer & démarrer"
+
+# English: "Save Configuration"
+wizard.save_config: "Enregistrer config"
+
+# English: "1. SERVER IDENTITY & ACCESS"
+wizard.step1: "1. IDENTITÉ & ACCÈS"
+
+# English: "2. WORLD & MAP GENERATION"
+wizard.step2: "2. MONDE & CARTE"
+
+# English: "3. DIFFICULTY & BLOOD MOON"
+wizard.step3: "3. DIFFICULTÉ & LUNE DE SANG"
+
+# English: "Verify these essential settings before starting the 7 Days to Die Dedicated Server. All settings can be changed later."
+wizard.subtitle: "Vérifiez ces paramètres essentiels avant de démarrer le serveur dédié 7 Days to Die. Tout peut être modifié ultérieurement."
+
+# English: "INITIAL SERVER CONFIGURATION WALKTHROUGH"
+wizard.title: "ASSISTANT DE CONFIGURATION INITIALE"
+
+# ==============================================================================
+# Section: Language & Settings (16 strings)
+# ==============================================================================
+
+# English: "Download Language Pack:"
+i18n.download_pack_header: "Télécharger un pack de langue :"
+
+# English: "Downloading %{code}..."
+i18n.downloading: "Téléchargement de %{code}..."
+
+# English: "📄 Export Translation Template"
+i18n.export_template: "📄 Exporter le modèle de traduction"
+
+# English: "📂 Open Locales Folder"
+i18n.open_locales_folder: "📂 Ouvrir le dossier des langues"
+
+# English: "Failed to download %{code} pack: %{err}"
+i18n.pack_download_failed: "Échec du téléchargement du pack %{code} : %{err}"
+
+# English: "Language pack installed: %{name}"
+i18n.pack_installed_toast: "Pack de langue installé : %{name}"
+
+# English: "Language pack update failed: %{err}"
+i18n.packs_update_failed: "Échec de la mise à jour des packs : %{err}"
+
+# English: "Updated %{count} language pack(s)."
+i18n.packs_updated_toast: "%{count} pack(s) de langue mis à jour."
+
+# English: "🔄 Reload Translations"
+i18n.reload_translations: "🔄 Recharger les traductions"
+
+# English: "Reloaded %{count} external language pack(s)."
+i18n.reloaded_toast: "%{count} pack(s) externe(s) rechargé(s)."
+
+# English: "Exported template: %{path}"
+i18n.template_exported_toast: "Modèle exporté : %{path}"
+
+# English: "⬆ Update Installed Packs"
+i18n.update_packs: "⬆ Mettre à jour les packs installés"
+
+# English: "Choose the language for Auger. Changes apply immediately."
+settings.language.description: "Choisissez la langue d'Auger. Les modifications s'appliquent immédiatement."
+
+# English: "Interface Language"
+settings.language.label: "Langue de l'interface"
+
+# English: "Language"
+settings.language.section: "Langue"
+
+# English: "Settings"
+settings.title: "Paramètres"
+
+# ==============================================================================
+# Section: Mods Management (58 strings)
+# ==============================================================================
+
+# English: "NAME"
+cols.name: "NOM"
+
+# English: "SIZE"
+cols.size: "TAILLE"
+
+# English: "SOURCE"
+cols.source: "SOURCE"
+
+# English: "STATUS"
+cols.status: "STATUT"
+
+# English: "SYNC"
+cols.sync: "SYNCHRO"
+
+# English: "TYPE"
+cols.type: "TYPE"
+
+# English: "VERSION"
+cols.version: "VERSION"
+
+# English: "+ Add Mods  v"
+mods.add_mods_menu: "+ Ajouter mods  v"
+
+# English: "Browse Nexus Mods"
+mods.browse_nexus: "Parcourir Nexus Mods"
+
+# English: "Bulk v"
+mods.bulk_menu: "Lot v"
+
+# English: "Bundle for Players"
+mods.bundle_players: "Empaqueter pour les joueurs"
+
+# English: "No enabled client-required mods to bundle"
+mods.bundle_players_disabled: "Aucun mod client activé à empaqueter"
+
+# English: "Create a single .zip of enabled client-required mods to share with players"
+mods.bundle_players_hint: "Créer un fichier .zip unique des mods client activés à partager aux joueurs"
+
+# English: "by %{author}"
+mods.by_author: "par %{author}"
+
+# English: "Check Nexus Mods for newer versions of tracked mods"
+mods.check_updates_hint: "Vérifier sur Nexus Mods les mises à jour des mods suivis"
+
+# English: "ON   NAME"
+mods.col_on_name: "ACT  NOM"
+
+# English: "Assets"
+mods.compat.assets: "Ressources"
+
+# English: "Custom assets. Players must install it too."
+mods.compat.assets_desc: "Ressources personnalisées. Les joueurs doivent aussi l'installer."
+
+# English: "Built-in"
+mods.compat.builtin: "Intégré"
+
+# English: "Official Fun Pimps built-in mod. Safe with EAC & Crossplay."
+mods.compat.builtin_desc: "Mod officiel intégré Fun Pimps. Sûr avec EAC & Crossplay."
+
+# English: "C# DLL"
+mods.compat.dll: "C# DLL"
+
+# English: "C# / Harmony code. Players must install it, and EAC & Crossplay must be off."
+mods.compat.dll_desc: "Code C# / Harmony. Les joueurs doivent l'installer et EAC/Crossplay doivent être coupés."
+
+# English: "XML"
+mods.compat.xml: "XML"
+
+# English: "XML / config modlet. Runs server-side only; players don't need it."
+mods.compat.xml_desc: "Modlet XML. Côté serveur uniquement ; inutile pour les joueurs."
+
+# English: "COMPATIBILITY WARNING"
+mods.compat_warning_badge: "COMPATIBILITÉ"
+
+# English: "Curated catalog / install from URL"
+mods.curated_catalog_url: "Catalogue / installer via URL"
+
+# English: "Stop the server before disabling DLL mods"
+mods.disable_all_hint: "Arrêtez le serveur avant de désactiver des mods DLL"
+
+# English: "Disable all shown (%{count})"
+mods.disable_all_shown: "Tout désactiver (%{count})"
+
+# English: "Disable EAC & Crossplay (1-Click Fix)"
+mods.disable_eac_fix: "Désactiver EAC & Crossplay (1 clic)"
+
+# English: "Enable all shown (%{count})"
+mods.enable_all_shown: "Tout activer (%{count})"
+
+# English: "All"
+mods.filter_all: "Tous"
+
+# English: "Players need it"
+mods.filter_needs_client: "Requis joueurs"
+
+# English: "Updates"
+mods.filter_updates: "Mises à jour"
+
+# English: "Folders  v"
+mods.folders_menu: "Dossiers  v"
+
+# English: "Import archive (.zip / .7z / .rar)..."
+mods.import_archive: "Importer archive (.zip / .7z / .rar)..."
+
+# English: "Import from my 7DTD game client"
+mods.import_client: "Importer depuis mon client 7DTD"
+
+# English: "Import extracted folder..."
+mods.import_folder: "Importer dossier extrait..."
+
+# English: "A folder containing ModInfo.xml (or several mod folders)"
+mods.import_folder_hint: "Dossier contenant ModInfo.xml (ou plusieurs mods)"
+
+# English: "Install .zip"
+mods.install_zip: "Installer .zip"
+
+# English: "Select one or more .zip / .7z / .rar mod archives to install"
+mods.install_zip_hint: "Sélectionner des archives .zip / .7z / .rar à installer"
+
+# English: "Open global mod library"
+mods.open_global_library: "Ouvrir bibliothèque globale"
+
+# English: "Open server Mods folder"
+mods.open_server_folder: "Ouvrir dossier Mods serveur"
+
+# English: "Rescan folders"
+mods.rescan_folders: "Rescanner dossiers"
+
+# English: "Rescan the global mod library and the server Mods folder"
+mods.rescan_folders_hint: "Rescanner la bibliothèque globale et le dossier Mods du serveur"
+
+# English: "Restart Server to Apply Mods"
+mods.restart_to_apply: "Redémarrer pour appliquer"
+
+# English: "Search name, folder, author..."
+mods.search_hint: "Rechercher nom, dossier, auteur..."
+
+# English: "SERVER ONLINE"
+mods.server_online_badge: "SERVEUR EN LIGNE"
+
+# English: "Showing %{shown} of %{total} mods  ·  click a row for details & actions"
+mods.showing_footer: "%{shown} sur %{total} mods affichés  ·  cliquez sur une ligne pour les détails"
+
+# English: "Enabled first"
+mods.sort_enabled: "Activés d'abord"
+
+# English: "Sort"
+mods.sort_label: "Trier"
+
+# English: "Name"
+mods.sort_name: "Nom"
+
+# English: "Source"
+mods.sort_source: "Source"
+
+# English: "Type"
+mods.sort_type: "Type"
+
+# English: "Mod changes have been staged. Restart the server to load the updated Mods folder."
+mods.staged_restart_msg: "Changements prêts. Redémarrez le serveur pour charger le dossier Mods."
+
+# English: "7 Days to Die loads Mods at startup. Stop the server before unlinking active DLL mods, or restart after installing."
+mods.startup_load_note: "7 Days to Die charge les mods au démarrage. Arrêtez le serveur avant de retirer des DLL ou redémarrez."
+
+# English: "Curated & URL"
+mods.tab_catalog: "Catalogue & URL"
+
+# English: "Installed (%{active}/%{total})"
+mods.tab_installed: "Installés (%{active}/%{total})"
+
+# English: "Nexus Mods"
+mods.tab_nexus: "Nexus Mods"
+
+# ==============================================================================
+# Section: Notification Banners & Alerts (3 strings)
+# ==============================================================================
+
+# English: "Release Notes"
+banners.release_notes: "Notes de version"
+
+# English: "Auger v%{latest} is available (currently running v%{current})."
+banners.update_available: "Auger v%{latest} est disponible (actuellement v%{current})."
+
+# English: "Update to v%{latest} Now"
+banners.update_now: "Mettre à jour vers v%{latest}"
+
+# ==============================================================================
+# Section: Players & Permissions (35 strings)
+# ==============================================================================
+
+# English: "Add Admin"
+players.add_admin: "Ajouter un admin"
+
+# English: "Ban"
+players.ban: "Bannir"
+
+# English: "Ban Duration:"
+players.ban_duration: "Durée du ban :"
+
+# English: "ACTION"
+players.col_action: "ACTION"
+
+# English: "ACTIONS"
+players.col_actions: "ACTIONS"
+
+# English: "ID"
+players.col_id: "ID"
+
+# English: "IP / PING"
+players.col_ip_ping: "IP / PING"
+
+# English: "LVL / HP"
+players.col_lvl_hp: "NIV. / PV"
+
+# English: "PLAYER NAME"
+players.col_name: "JOUEUR"
+
+# English: "PERMISSION LEVEL"
+players.col_perm: "NIVEAU DE PERMISSION"
+
+# English: "PLATFORM ID"
+players.col_platform: "ID PLATEFORME"
+
+# English: "PLATFORM"
+players.col_platform_short: "PLATEFORME"
+
+# English: "USER ID"
+players.col_userid: "ID UTILISATEUR"
+
+# English: "Display Name"
+players.display_name_hint: "Nom affiché"
+
+# English: "File: %{path}"
+players.file_line: "Fichier : %{path}"
+
+# English: "Kick"
+players.kick: "Expulser"
+
+# English: "Level %{lvl}"
+players.level_n: "Niveau %{lvl}"
+
+# English: "LIVE CONNECTED PLAYERS (%{count})"
+players.live_header: "JOUEURS CONNECTÉS (%{count})"
+
+# English: "No players currently connected."
+players.none_connected: "Aucun joueur connecté actuellement."
+
+# English: "(Server offline — start server for live management)"
+players.offline_note: "(Serveur hors ligne — démarrez pour gérer en direct)"
+
+# English: "Kick / Ban Reason:"
+players.reason_label: "Motif d'expulsion / ban :"
+
+# English: "Refresh Now"
+players.refresh_now: "Actualiser"
+
+# English: "Save serveradmin.xml"
+players.save_xml: "Enregistrer serveradmin.xml"
+
+# English: "Admins & Moderators (%{count})"
+players.tab_admins: "Admins & Modérateurs (%{count})"
+
+# English: "Banned Players (%{count})"
+players.tab_blacklist: "Joueurs bannis (%{count})"
+
+# English: "Command Permissions (%{count})"
+players.tab_commands: "Permissions commandes (%{count})"
+
+# English: "Whitelist (%{count})"
+players.tab_whitelist: "Liste blanche (%{count})"
+
+# English: "days"
+players.unit.days: "jours"
+
+# English: "hours"
+players.unit.hours: "heures"
+
+# English: "minutes"
+players.unit.minutes: "minutes"
+
+# English: "months"
+players.unit.months: "mois"
+
+# English: "weeks"
+players.unit.weeks: "semaines"
+
+# English: "years"
+players.unit.years: "ans"
+
+# English: "User ID (e.g. 76561198...)"
+players.userid_hint: "ID utilisateur (ex. 76561198...)"
+
+# English: "PERSISTENT ACCESS CONTROL (serveradmin.xml)"
+players.xml_header: "CONTRÔLE D'ACCÈS PERSISTANT (serveradmin.xml)"
+
+# ==============================================================================
+# Section: Server Operations & Console (45 strings)
+# ==============================================================================
+
+# English: "Check Updates"
+ops.check_updates: "Vérifier MàJ"
+
+# English: "Checking..."
+ops.checking: "Vérification..."
+
+# English: "Clear Log"
+ops.clear_log: "Effacer"
+
+# English: "LIVE SERVER CONSOLE & ACTIVITY LOG"
+ops.console_header: "CONSOLE EN DIRECT & JOURNAL D'ACTIVITÉ"
+
+# English: "Downloader: %{tool}  •  Target Steam Build: %{build}"
+ops.downloader_target_build: "Outil : %{tool}  •  Build Steam cible : %{build}"
+
+# English: "Downloader: %{tool}  •  Installed: %{inst}  •  Latest Steam: %{rem}"
+ops.drawer_meta: "Outil : %{tool}  •  Installée : %{inst}  •  Steam : %{rem}"
+
+# English: "SERVER VERSION, UPDATES & FILES"
+ops.drawer_title: "VERSION DU SERVEUR, MISES À JOUR & FICHIERS"
+
+# English: "Folder: %{path}"
+ops.folder_line: "Dossier : %{path}"
+
+# English: "Hide Custom Install Folder & Build Details [-]"
+ops.hide_install_details: "Masquer dossier & détails de build [-]"
+
+# English: "Hide polling"
+ops.hide_polling: "Masquer sondages"
+
+# English: "Hide periodic lp, mem, augerstats, gettime, and Telnet connection/disconnection lines"
+ops.hide_polling_hint: "Masquer les lignes périodiques lp, mem, augerstats, gettime et Telnet"
+
+# English: "Install 7DTD Server & Required Tools (1-Click)"
+ops.install_1click: "Installer serveur 7DTD & outils (1 clic)"
+
+# English: "Install 7DTD Server (%{branch}) & Tools"
+ops.install_branch: "Installer serveur 7DTD (%{branch}) & outils"
+
+# English: "Install Folder:"
+ops.install_folder: "Dossier d'installation :"
+
+# English: "%{active}/%{total} Active (%{eac})"
+ops.mods_active: "%{active}/%{total} actifs (%{eac})"
+
+# English: "%{active}/%{total} Active (EAC Conflict)"
+ops.mods_conflict: "%{active}/%{total} actifs (Conflit EAC)"
+
+# English: "Mods:"
+ops.mods_label: "Mods :"
+
+# English: "- Not Installed"
+ops.not_installed_dash: "- Non installé"
+
+# English: "Choose a 7 Days to Die version below and click Install to download the server and required tools automatically."
+ops.onboarding_desc: "Choisissez une version de 7 Days to Die ci-dessous et cliquez sur Installer pour tout télécharger."
+
+# English: "Overwrite with %{branch}"
+ops.overwrite_with: "Remplacer par %{branch}"
+
+# English: "Players:"
+ops.players_label: "Joueurs :"
+
+# English: "%{count} Online"
+ops.players_online: "%{count} en ligne"
+
+# English: "Process:"
+ops.process_label: "Processus :"
+
+# English: "Quick Telnet:"
+ops.quick_telnet: "Telnet rapide :"
+
+# English: "Reinstall / Update"
+ops.reinstall_update: "Réinstaller / MàJ"
+
+# English: "Restart"
+ops.restart: "Redémarrer"
+
+# English: "Send Command"
+ops.send_command: "Envoyer"
+
+# English: "Server Version:"
+ops.server_version: "Version du serveur :"
+
+# English: "Setup Wizard"
+ops.setup_wizard: "Assistant"
+
+# English: "Custom Install Folder & Build Details [+]"
+ops.show_install_details: "Dossier d'installation & détails [+]"
+
+# English: "Start Server"
+ops.start_server: "Démarrer"
+
+# English: "Stop Server"
+ops.stop_server: "Arrêter"
+
+# English: "Telnet Console:"
+ops.telnet_console: "Console Telnet :"
+
+# English: "Enter 7DTD console command (e.g. say \"Server restarting in 5 minutes\", saveworld, kick ...)"
+ops.telnet_hint: "Entrez une commande 7DTD (ex. say \"Redémarrage dans 5 min\", saveworld, kick ...)"
+
+# English: "UDP Port:"
+ops.udp_port: "Port UDP :"
+
+# English: "UPDATE AVAILABLE"
+ops.update_available_badge: "MÀJ DISPONIBLE"
+
+# English: "Update Server [+]"
+ops.update_server_show: "Mettre à jour [+]"
+
+# English: "Update to Build %{build}"
+ops.update_to_build: "Mettre à jour (%{build})"
+
+# English: "Verify Files"
+ops.verify_files: "Vérifier fichiers"
+
+# English: "Run SteamCMD / DepotDownloader validate to repair corrupted or missing files"
+ops.verify_files_hint: "Exécuter la validation SteamCMD / DepotDownloader pour réparer les fichiers"
+
+# English: "Version / Branch:"
+ops.version_branch: "Version / Branche :"
+
+# English: "Version & Files [-]"
+ops.version_files_hide: "Version & fichiers [-]"
+
+# English: "Version & Files [+]"
+ops.version_files_show: "Version & fichiers [+]"
+
+# English: "World:"
+ops.world_label: "Monde :"
+
+# English: "%{name} (Missing)"
+ops.world_missing: "%{name} (Manquant)"
+
+# ==============================================================================
+# Section: Server Settings & Wizard (46 strings)
+# ==============================================================================
+
+# English: "Telnet, Web Dashboard & Admin"
+config.cat.admin: "Telnet, tableau web & admin"
+
+# English: "Gameplay, Sandbox & Survival"
+config.cat.gameplay: "Gameplay, sandbox & survie"
+
+# English: "Server Identity & Region"
+config.cat.identity: "Identité du serveur & région"
+
+# English: "Land Claim & Anti-Cheat"
+config.cat.land_claim: "Revendication & anti-triche"
+
+# English: "Networking & Slots"
+config.cat.networking: "Réseau & emplacements"
+
+# English: "Performance & Dynamic Mesh"
+config.cat.performance: "Performance & maillage dynamique"
+
+# English: "Sandbox Options (V3.4+)"
+config.cat.sandbox: "Options Sandbox (V3.4+)"
+
+# English: "World & Save Management"
+config.cat.world: "Monde & sauvegardes"
+
+# English: "Zombies, Blood Moon & Loot"
+config.cat.zombies: "Zombies, lune de sang & butin"
+
+# English: "CATEGORIES"
+config.categories: "CATÉGORIES"
+
+# English: "Export Server Backup (.zip)..."
+config.export_backup: "Exporter sauvegarde (.zip)..."
+
+# English: "Back up serverconfig.auger.xml, serveradmin.xml, and the active modlist (with Nexus IDs)"
+config.export_backup_hint: "Sauvegarder serverconfig.auger.xml, serveradmin.xml et la liste de mods"
+
+# English: "Filter:"
+config.filter: "Filtre :"
+
+# English: "Import / Export  v"
+config.import_export: "Importer / Exporter  v"
+
+# English: "From Map Folder..."
+config.import_folder: "Depuis un dossier de carte..."
+
+# English: "Copy an extracted map folder (containing map_info.xml) into GeneratedWorlds"
+config.import_folder_hint: "Copier un dossier de carte extrait (contenant map_info.xml) dans GeneratedWorlds"
+
+# English: "+ Import Map..."
+config.import_map: "+ Importer une carte..."
+
+# English: "Import Raw Config XML..."
+config.import_raw_xml: "Importer XML brut..."
+
+# English: "Import a standalone serverconfig.xml (or custom <ServerSettings> XML) from disk"
+config.import_raw_xml_hint: "Importer un fichier serverconfig.xml autonome depuis le disque"
+
+# English: "From .zip Archive..."
+config.import_zip: "Depuis une archive .zip..."
+
+# English: "Extract a downloaded custom map .zip directly into GeneratedWorlds"
+config.import_zip_hint: "Extraire un .zip de carte personnalisée directement dans GeneratedWorlds"
+
+# English: "Open GeneratedWorlds Folder"
+config.open_worlds_folder: "Ouvrir le dossier GeneratedWorlds"
+
+# English: "Open the server's GeneratedWorlds directory in File Explorer"
+config.open_worlds_folder_hint: "Ouvrir le répertoire GeneratedWorlds du serveur dans l'explorateur"
+
+# English: "Open XML"
+config.open_xml: "Ouvrir XML"
+
+# English: "Rescan Worlds on Disk"
+config.rescan_worlds: "Rechercher les mondes sur le disque"
+
+# English: "Reset Defaults"
+config.reset_defaults: "Réinitialiser"
+
+# English: "Restore Server Backup (.zip)..."
+config.restore_backup: "Restaurer sauvegarde (.zip)..."
+
+# English: "Restore server configuration, admin rules, and modlist from an Auger backup .zip (with auto-download for missing Nexus mods)"
+config.restore_backup_hint: "Restaurer configuration, règles admin et mods depuis une sauvegarde Auger"
+
+# English: "All (%{count})"
+config.sandbox_all: "Tout (%{count})"
+
+# English: "Crafting"
+config.sandbox_cat.crafting: "Fabrication"
+
+# English: "Entities"
+config.sandbox_cat.entities: "Entités"
+
+# English: "General"
+config.sandbox_cat.general: "Général"
+
+# English: "Misc"
+config.sandbox_cat.misc: "Divers"
+
+# English: "Resources"
+config.sandbox_cat.resources: "Ressources"
+
+# English: "Tasks"
+config.sandbox_cat.tasks: "Tâches"
+
+# English: "Traders"
+config.sandbox_cat.traders: "Marchands"
+
+# English: "World"
+config.sandbox_cat.world: "Monde"
+
+# English: "Custom"
+config.sandbox_custom: "Personnalisé"
+
+# English: "Hide"
+config.sandbox_hide: "Masquer"
+
+# English: "Inspect"
+config.sandbox_inspect: "Inspecter"
+
+# English: "Modified (%{count})"
+config.sandbox_modified: "Modifié (%{count})"
+
+# English: "Preset:"
+config.sandbox_preset: "Préréglage :"
+
+# English: "Reset Sandbox Defaults"
+config.sandbox_reset: "Réinitialiser les options Sandbox"
+
+# English: "V3.4+ · %{preset} · %{count} override(s)"
+config.sandbox_summary: "V3.4+ · %{preset} · %{count} modification(s)"
+
+# English: "Save Configuration"
+config.save: "Enregistrer configuration"
+
+# English: "Search settings..."
+config.search_hint: "Rechercher..."
+
+# ==============================================================================
+# Section: Sidebar & Navigation (26 strings)
+# ==============================================================================
+
+# English: "Companion"
+nav.companion: "Companion"
+
+# English: "Configuration"
+nav.configuration: "Configuration"
+
+# English: "NAVIGATION"
+nav.header: "NAVIGATION"
+
+# English: "Mods"
+nav.mods: "Mods"
+
+# English: "Operations"
+nav.operations: "Opérations"
+
+# English: "Players & Access"
+nav.players_access: "Joueurs & Accès"
+
+# English: "Scheduler"
+nav.scheduler: "Planificateur"
+
+# English: "ON"
+sidebar.badge_on: "ON"
+
+# English: "UNSAVED"
+sidebar.badge_unsaved: "NON ENR."
+
+# English: "Edit Admin XML"
+sidebar.edit_admin_xml: "Éditer Admin XML"
+
+# English: "Open serveradmin.xml in your default text editor"
+sidebar.edit_admin_xml_hint: "Ouvrir serveradmin.xml dans votre éditeur de texte par défaut"
+
+# English: "Edit Config XML"
+sidebar.edit_config_xml: "Éditer Config XML"
+
+# English: "Open serverconfig.auger.xml in your default text editor"
+sidebar.edit_config_xml_hint: "Ouvrir serverconfig.auger.xml dans votre éditeur de texte par défaut"
+
+# English: "Manage (%{count})"
+sidebar.manage_btn: "Gérer (%{count})"
+
+# English: "View, rename, import, auto-scan, or delete server instances"
+sidebar.manage_hint: "Afficher, renommer, importer, scanner ou supprimer des serveurs"
+
+# English: "Manage Servers (%{count})..."
+sidebar.manage_servers_menu: "Gérer les serveurs (%{count})..."
+
+# English: "+ New Server"
+sidebar.new_server_btn: "+ Nouveau serveur"
+
+# English: "Create & install a new isolated server instance with auto-incremented ports"
+sidebar.new_server_hint: "Créer et installer une nouvelle instance isolée avec ports automatiques"
+
+# English: "+ New Server Install..."
+sidebar.new_server_install: "+ Nouvelle installation..."
+
+# English: "Open Server Folder"
+sidebar.open_server_folder: "Ouvrir le dossier serveur"
+
+# English: "Open the active server directory in File Explorer"
+sidebar.open_server_folder_hint: "Ouvrir le répertoire du serveur actif dans l'explorateur"
+
+# English: "QUICK TOOLS"
+sidebar.quick_tools: "OUTILS RAPIDES"
+
+# English: "Restart Auger"
+sidebar.restart_auger: "Redémarrer Auger"
+
+# English: "Restart Auger without stopping any running 7 Days to Die servers"
+sidebar.restart_auger_hint: "Redémarrer Auger sans arrêter les serveurs 7 Days to Die en cours"
+
+# English: "SERVER"
+sidebar.server_header: "SERVEUR"
+
+# English: "SWITCH SERVER INSTANCE"
+sidebar.switch_instance: "CHANGER D'INSTANCE SERVEUR"
+
+# ==============================================================================
+# Section: Task & Restart Scheduler (8 strings)
+# ==============================================================================
+
+# English: "Current: %{time}"
+scheduler.current_time: "Actuel : %{time}"
+
+# English: "No scheduled tasks yet. Click '+ Daily 4 AM Restart', '+ 30m Chat Message', or '+ New Schedule' above to add one."
+scheduler.empty_msg: "Aucune tâche planifiée. Cliquez ci-dessus sur '+ Redémarrage quotidien 4h', '+ Message chat 30m' ou '+ Nouvelle tâche'."
+
+# English: "+ New Schedule"
+scheduler.new_btn: "+ Nouvelle tâche"
+
+# English: "+ 30m Chat Message"
+scheduler.preset_chat_btn: "+ Message 30m"
+
+# English: "+ Daily 4 AM Restart"
+scheduler.preset_restart_btn: "+ Redém. 4h00"
+
+# English: "Automate recurring chat announcements, RCON commands, and graceful server restarts with live countdown warnings."
+scheduler.subtitle: "Automatisez les annonces chat, commandes RCON et redémarrages avec compte à rebours."
+
+# English: "Scheduler Timezone:"
+scheduler.timezone: "Fuseau horaire :"
+
+# English: "Command & Restart Scheduler"
+scheduler.title: "Planificateur de commandes & redémarrages"
+
