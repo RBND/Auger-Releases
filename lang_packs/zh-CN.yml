@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: 管理员 XML 文件名
     desc: UserDataFolder/Saves 内的服务器管理员 XML 文件名（仅限纯文件名，例如 serveradmin.xml；7DTD v3.4+ 拒绝 ../ 相对路径）。
+i18n:
+  download_pack_header: '下载语言包:'
+  downloading: 正在下载 %{code}...
+  open_locales_folder: 📂 打开语言包目录
+  export_template: 📄 导出翻译模板
+  reload_translations: 🔄 重新加载翻译
+  update_packs: ⬆ 更新已安装语言包
+  pack_installed_toast: '已安装语言包: %{name}'
+  pack_download_failed: '下载 %{code} 语言包失败: %{err}'
+  packs_updated_toast: 已更新 %{count} 个语言包。
+  packs_update_failed: '语言包更新失败: %{err}'
+  template_exported_toast: '已导出翻译模板: %{path}'
+  reloaded_toast: 已重新加载 %{count} 个外部语言包。

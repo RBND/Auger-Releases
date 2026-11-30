@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: Nazwa pliku XML admina
     desc: Nazwa pliku XML adminów w UserDataFolder/Saves (tylko nazwa pliku, np. serveradmin.xml; ../ odrzucane w v3.4+).
+i18n:
+  download_pack_header: 'Pobierz pakiet językowy:'
+  downloading: Pobieranie %{code}...
+  open_locales_folder: 📂 Otwórz folder języków
+  export_template: 📄 Eksportuj szablon tłumaczenia
+  reload_translations: 🔄 Przeładuj tłumaczenia
+  update_packs: ⬆ Zaktualizuj pakiety
+  pack_installed_toast: 'Zainstalowano pakiet językowy: %{name}'
+  pack_download_failed: 'Nie udało się pobrać pakietu %{code}: %{err}'
+  packs_updated_toast: 'Zaktualizowano pakiety językowe: %{count}.'
+  packs_update_failed: 'Aktualizacja pakietów nie powiodła się: %{err}'
+  template_exported_toast: 'Wyeksportowano szablon: %{path}'
+  reloaded_toast: 'Przeładowano zewnętrzne pakiety: %{count}.'

@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: Ім'я файлу адмінів XML
     desc: Ім'я XML-файлу адмінів у UserDataFolder/Saves (лише ім'я файлу, напр. serveradmin.xml; шляхи з ../ відхиляються у v3.4+).
+i18n:
+  download_pack_header: 'Завантажити мовний пакет:'
+  downloading: Завантаження %{code}...
+  open_locales_folder: 📂 Відкрити теку локалей
+  export_template: 📄 Експорт шаблону перекладу
+  reload_translations: 🔄 Перезавантажити переклади
+  update_packs: ⬆ Оновити встановлені пакети
+  pack_installed_toast: 'Мовний пакет встановлено: %{name}'
+  pack_download_failed: 'Не вдалося завантажити пакет %{code}: %{err}'
+  packs_updated_toast: 'Оновлено мовних пакетів: %{count}.'
+  packs_update_failed: 'Помилка оновлення мовних пакетів: %{err}'
+  template_exported_toast: 'Шаблон експортовано: %{path}'
+  reloaded_toast: 'Перезавантажено зовнішніх пакетів: %{count}.'

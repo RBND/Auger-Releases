@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: 관리자 XML 파일 이름
     desc: 'UserDataFolder/Saves 내 서버 관리자 XML 파일 이름(예: serveradmin.xml, v3.4+에서는 ../ 경로 거부).'
+i18n:
+  download_pack_header: '언어 팩 다운로드:'
+  downloading: '%{code} 다운로드 중...'
+  open_locales_folder: 📂 언어 폴더 열기
+  export_template: 📄 번역 템플릿 내보내기
+  reload_translations: 🔄 번역 다시 불러오기
+  update_packs: ⬆ 설치된 팩 업데이트
+  pack_installed_toast: '언어 팩 설치됨: %{name}'
+  pack_download_failed: '%{code} 팩 다운로드 실패: %{err}'
+  packs_updated_toast: '%{count}개의 언어 팩을 업데이트했습니다.'
+  packs_update_failed: '언어 팩 업데이트 실패: %{err}'
+  template_exported_toast: '템플릿 내보내기 완료: %{path}'
+  reloaded_toast: 외부 언어 팩 %{count}개를 다시 불러왔습니다.

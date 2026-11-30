@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: Admin XML Filename
     desc: Server admin XML filename inside UserDataFolder/Saves (plain filename only, e.g. serveradmin.xml; relative paths like ../ are rejected by 7DTD v3.4+).
+i18n:
+  download_pack_header: 'Download Language Pack:'
+  downloading: Downloading %{code}...
+  open_locales_folder: 📂 Open Locales Folder
+  export_template: 📄 Export Translation Template
+  reload_translations: 🔄 Reload Translations
+  update_packs: ⬆ Update Installed Packs
+  pack_installed_toast: 'Language pack installed: %{name}'
+  pack_download_failed: 'Failed to download %{code} pack: %{err}'
+  packs_updated_toast: Updated %{count} language pack(s).
+  packs_update_failed: 'Language pack update failed: %{err}'
+  template_exported_toast: 'Exported template: %{path}'
+  reloaded_toast: Reloaded %{count} external language pack(s).

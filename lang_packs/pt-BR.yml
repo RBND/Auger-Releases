@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: Nome do XML de admin
     desc: Nome do arquivo XML em UserDataFolder/Saves (apenas nome, ex. serveradmin.xml; ../ rejeitado na v3.4+).
+i18n:
+  download_pack_header: 'Baixar pacote de idioma:'
+  downloading: Baixando %{code}...
+  open_locales_folder: 📂 Abrir pasta de idiomas
+  export_template: 📄 Exportar modelo de tradução
+  reload_translations: 🔄 Recarregar traduções
+  update_packs: ⬆ Atualizar pacotes instalados
+  pack_installed_toast: 'Pacote de idioma instalado: %{name}'
+  pack_download_failed: 'Falha ao baixar pacote %{code}: %{err}'
+  packs_updated_toast: '%{count} pacote(s) de idioma atualizado(s).'
+  packs_update_failed: 'Falha ao atualizar pacotes de idioma: %{err}'
+  template_exported_toast: 'Modelo exportado: %{path}'
+  reloaded_toast: '%{count} pacote(s) externo(s) recarregado(s).'

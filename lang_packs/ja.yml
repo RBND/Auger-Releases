@@ -872,3 +872,16 @@ schema:
   AdminFileName:
     label: 管理者 XML ファイル名
     desc: 'UserDataFolder/Saves 内の管理者 XML ファイル名（例: serveradmin.xml。v3.4+ では ../ を含む相対パス不可）。'
+i18n:
+  download_pack_header: '言語パックをダウンロード:'
+  downloading: '%{code} をダウンロード中...'
+  open_locales_folder: 📂 言語フォルダを開く
+  export_template: 📄 翻訳テンプレートを書き出す
+  reload_translations: 🔄 翻訳を再読み込み
+  update_packs: ⬆ 導入済みパックを更新
+  pack_installed_toast: '言語パックをインストールしました: %{name}'
+  pack_download_failed: '%{code} パックのダウンロードに失敗: %{err}'
+  packs_updated_toast: '%{count} 個の言語パックを更新しました。'
+  packs_update_failed: '言語パックの更新に失敗: %{err}'
+  template_exported_toast: 'テンプレートを書き出しました: %{path}'
+  reloaded_toast: '%{count} 個の外部言語パックを再読み込みしました。'
