@@ -1,0 +1,874 @@
+app:
+  subtitle: 7D2D 서버 관리자
+  full_subtitle: 7 Days to Die 전용 서버 관리자
+  client_subtitle: 7 Days to Die 모드 동기화
+  settings_btn: 설정
+common:
+  browse_ellipsis: 찾아보기...
+  cancel: 취소
+  change_ellipsis: 변경...
+  clear: 지우기
+  connect: 연결
+  continue: 계속
+  disabled: 비활성
+  download: 다운로드
+  enabled: 활성
+  folder: 폴더
+  free: 무료
+  none: 없음
+  open: 열기
+  premium: 프리미엄
+  reload: 새로 고침
+  remove: 제거
+  selecting: 선택 중...
+  size: 크기
+  sync: 동기화
+  update: 업데이트
+  verify: 검증
+  version: 버전
+cols:
+  name: 이름
+  size: 크기
+  source: 출처
+  status: 상태
+  sync: 동기화
+  type: 유형
+  version: 버전
+status:
+  empty: 비어 있음
+  not_installed: 미설치
+  online: 온라인
+  ready: 준비됨
+  starting: 시작 중
+  stopping: 중지 중
+  working: 작업 중
+toast:
+  confirmed: 확인됨
+  dismiss: 닫기 (%{secs}초)
+  error: 오류
+  info: 정보
+  notice: 알림
+banners:
+  release_notes: 릴리스 정보
+  update_available: Auger v%{latest} 버전을 사용할 수 있습니다 (현재 v%{current}).
+  update_now: 지금 v%{latest}로 업데이트
+nav:
+  header: 탐색
+  operations: 운영
+  players_access: 플레이어 및 권한
+  configuration: 서버 구성
+  mods: 모드
+  scheduler: 스케줄러
+  companion: 컴패니언
+sidebar:
+  badge_on: 'ON'
+  badge_unsaved: 미저장
+  server_header: 서버
+  switch_instance: 서버 인스턴스 전환
+  new_server_install: + 새 서버 설치...
+  manage_servers_menu: 서버 관리 (%{count})...
+  new_server_btn: + 새 서버
+  new_server_hint: 자동 포트로 새 독립 서버 인스턴스 생성 및 설치
+  manage_btn: 관리 (%{count})
+  manage_hint: 서버 인스턴스 보기, 이름 변경, 가져오기, 스캔 또는 삭제
+  restart_auger: Auger 재시작
+  restart_auger_hint: 실행 중인 7 Days to Die 서버를 중단하지 않고 Auger를 재시작합니다
+  edit_admin_xml: Admin XML 편집
+  edit_admin_xml_hint: 기본 텍스트 편집기에서 serveradmin.xml 열기
+  edit_config_xml: Config XML 편집
+  edit_config_xml_hint: 기본 텍스트 편집기에서 serverconfig.auger.xml 열기
+  open_server_folder: 서버 폴더 열기
+  open_server_folder_hint: 파일 탐색기에서 활성 서버 디렉터리 열기
+  quick_tools: 빠른 도구
+ops:
+  checking: 확인 중...
+  not_installed_dash: '- 미설치'
+  onboarding_desc: 아래에서 7 Days to Die 버전을 선택하고 설치를 클릭하면 서버와 도구를 자동으로 다운로드합니다.
+  server_version: '서버 버전:'
+  check_updates: 업데이트 확인
+  install_1click: 7DTD 서버 및 도구 설치 (원클릭)
+  install_branch: 7DTD 서버 (%{branch}) 및 도구 설치
+  hide_install_details: 설치 폴더 및 빌드 정보 숨기기 [-]
+  show_install_details: 설치 폴더 및 빌드 정보 [+]
+  folder_line: '폴더: %{path}'
+  install_folder: '설치 폴더:'
+  downloader_target_build: '다운로더: %{tool}  •  대상 Steam 빌드: %{build}'
+  update_available_badge: 업데이트 가능
+  stop_server: 서버 중지
+  restart: 재시작
+  start_server: 서버 시작
+  version_files_hide: 버전 및 파일 [-]
+  version_files_show: 버전 및 파일 [+]
+  update_server_show: 서버 업데이트 [+]
+  setup_wizard: 설정 마법사
+  udp_port: 'UDP 포트:'
+  players_label: '플레이어:'
+  players_online: '%{count} 온라인'
+  world_label: '월드:'
+  world_missing: '%{name} (없음)'
+  mods_label: '모드:'
+  mods_conflict: '%{active}/%{total} 활성 (EAC 충돌)'
+  mods_active: '%{active}/%{total} 활성 (%{eac})'
+  process_label: '프로세스:'
+  drawer_title: 서버 버전, 업데이트 및 파일
+  drawer_meta: '다운로더: %{tool}  •  설치됨: %{inst}  •  Steam 최신: %{rem}'
+  version_branch: '버전 / 브랜치:'
+  verify_files: 파일 무결성 검사
+  verify_files_hint: SteamCMD / DepotDownloader 검증을 실행해 손상되거나 누락된 파일을 복구합니다
+  overwrite_with: '%{branch}로 덮어쓰기'
+  update_to_build: Build %{build}로 업데이트
+  reinstall_update: 재설치 / 업데이트
+  console_header: 실시간 서버 콘솔 및 활동 로그
+  clear_log: 로그 지우기
+  hide_polling: 폴링 숨기기
+  hide_polling_hint: 주기적인 lp, mem, augerstats, gettime 및 Telnet 연결 로그 숨기기
+  quick_telnet: '빠른 Telnet:'
+  telnet_console: 'Telnet 콘솔:'
+  telnet_hint: '7DTD 콘솔 명령 입력 (예: say "5분 후 재시작", saveworld, kick ...)'
+  send_command: 전송
+players:
+  live_header: 접속 중인 플레이어 (%{count})
+  offline_note: (서버 오프라인 — 실시간 관리를 위해 서버를 시작하세요)
+  refresh_now: 새로고침
+  reason_label: '추방 / 차단 사유:'
+  ban_duration: '차단 기간:'
+  col_id: ID
+  col_name: 플레이어 이름
+  col_platform: 플랫폼 ID
+  col_ip_ping: IP / PING
+  col_lvl_hp: 레벨 / HP
+  col_perm: 권한 등급
+  col_actions: 작업
+  none_connected: 현재 접속 중인 플레이어가 없습니다.
+  kick: 추방
+  ban: 차단
+  xml_header: 영구 접근 제어 (serveradmin.xml)
+  file_line: '파일: %{path}'
+  save_xml: serveradmin.xml 저장
+  tab_admins: 관리자 및 중재자 (%{count})
+  tab_whitelist: 화이트리스트 (%{count})
+  tab_blacklist: 차단된 플레이어 (%{count})
+  tab_commands: 명령어 권한 (%{count})
+  unit:
+    minutes: 분
+    hours: 시간
+    days: 일
+    weeks: 주
+    months: 개월
+    years: 년
+  userid_hint: '사용자 ID (예: 76561198...)'
+  display_name_hint: 표시 이름
+  level_n: 레벨 %{lvl}
+  add_admin: 관리자 추가
+  col_platform_short: 플랫폼
+  col_userid: 사용자 ID
+  col_action: 작업
+config:
+  filter: '필터:'
+  search_hint: 설정 검색...
+  save: 구성 저장
+  open_xml: XML 열기
+  import_export: 가져오기 / 내보내기  v
+  export_backup: 서버 백업 내보내기 (.zip)...
+  export_backup_hint: serverconfig.auger.xml, serveradmin.xml 및 활성 모드 목록 백업
+  restore_backup: 서버 백업 복원 (.zip)...
+  restore_backup_hint: Auger 백업에서 구성, 관리자 규칙 및 모드 목록 복원
+  import_raw_xml: 원본 Config XML 가져오기...
+  import_raw_xml_hint: 디스크에서 단독 serverconfig.xml 파일 가져오기
+  reset_defaults: 기본값 복원
+  categories: 카테고리
+  cat:
+    identity: 서버 식별 및 지역
+    networking: 네트워크 및 슬롯
+    world: 월드 및 저장 관리
+    gameplay: 게임플레이, 샌드박스 및 생존
+    zombies: 좀비, 블러드 문 및 전리품
+    sandbox: 샌드박스 옵션 (V3.4+)
+    performance: 성능 및 다이나믹 메시
+    land_claim: 영토 주장 및 안티치트
+    admin: Telnet, 웹 대시보드 및 관리
+  import_map: + 맵 가져오기...
+  import_zip: .zip 압축 파일에서...
+  import_zip_hint: 다운로드한 커스텀 맵 .zip을 GeneratedWorlds에 직접 압축 해제
+  import_folder: 맵 폴더에서...
+  import_folder_hint: 압축 해제된 맵 폴더(map_info.xml 포함)를 GeneratedWorlds에 복사
+  open_worlds_folder: GeneratedWorlds 폴더 열기
+  open_worlds_folder_hint: 파일 탐색기에서 서버의 GeneratedWorlds 디렉터리 열기
+  rescan_worlds: 디스크의 월드 다시 스캔
+  sandbox_custom: 사용자 지정
+  sandbox_summary: V3.4+ · %{preset} · %{count}개 재정의
+  sandbox_inspect: 검사
+  sandbox_hide: 숨기기
+  sandbox_preset: '프리셋:'
+  sandbox_reset: 샌드박스 기본값 재설정
+  sandbox_all: 전체 (%{count})
+  sandbox_modified: 수정됨 (%{count})
+  sandbox_cat:
+    general: 일반
+    entities: 엔티티
+    world: 월드
+    resources: 자원
+    crafting: 제작
+    tasks: 작업
+    traders: 상인
+    misc: 기타
+mods:
+  tab_installed: 설치됨 (%{active}/%{total})
+  tab_nexus: Nexus Mods
+  tab_catalog: 카탈로그 및 URL
+  folders_menu: 폴더  v
+  open_global_library: 전역 모드 라이브러리 열기
+  open_server_folder: 서버 Mods 폴더 열기
+  rescan_folders: 폴더 다시 스캔
+  rescan_folders_hint: 전역 모드 라이브러리와 서버 Mods 폴더 다시 스캔
+  compat_warning_badge: 호환성 경고
+  disable_eac_fix: EAC 및 크로스플레이 끄기 (원클릭)
+  server_online_badge: 서버 온라인
+  staged_restart_msg: 모드 변경 사항이 준비되었습니다. 업데이트된 Mods 폴더를 불러오려면 서버를 재시작하세요.
+  startup_load_note: 7 Days to Die는 시작 시 모드를 불러옵니다. DLL 모드를 해제하기 전 서버를 중지하거나 설치 후 재시작하세요.
+  restart_to_apply: 재시작하여 모드 적용
+  filter_all: 전체
+  filter_updates: 업데이트
+  filter_needs_client: 플레이어 필수
+  add_mods_menu: + 모드 추가  v
+  import_archive: 압축 파일 가져오기 (.zip / .7z / .rar)...
+  import_folder: 압축 해제된 폴더 가져오기...
+  import_folder_hint: ModInfo.xml이 포함된 폴더
+  import_client: 내 7DTD 게임 클라이언트에서 가져오기
+  browse_nexus: Nexus Mods 탐색
+  curated_catalog_url: 카탈로그 / URL에서 설치
+  install_zip: .zip 설치
+  install_zip_hint: 설치할 .zip / .7z / .rar 모드 파일 선택
+  compat:
+    builtin: 내장
+    builtin_desc: 공식 Fun Pimps 내장 모드. EAC 및 크로스플레이와 호환.
+    xml: XML
+    xml_desc: XML 설정 모드. 서버 전용이며 플레이어 설치 불필요.
+    assets: 에셋
+    assets_desc: 커스텀 에셋 포함. 플레이어도 설치해야 합니다.
+    dll: C# DLL
+    dll_desc: C# / Harmony 코드. 플레이어 설치 필수 및 EAC/크로스플레이 비활성화 필요.
+  col_on_name: 사용  이름
+  by_author: '제작: %{author}'
+  showing_footer: '%{total}개 중 %{shown}개 모드 표시  ·  행을 클릭하여 세부 정보 및 작업 보기'
+  check_updates_hint: 추적 중인 모드의 새 버전을 Nexus Mods에서 확인
+  bundle_players: 플레이어용 번들 생성
+  bundle_players_hint: 활성화된 클라이언트 필수 모드를 하나의 .zip으로 묶어 플레이어와 공유
+  bundle_players_disabled: 번들링할 활성화된 클라이언트 필수 모드가 없습니다
+  search_hint: 이름, 폴더, 제작자 검색...
+  sort_label: 정렬
+  sort_name: 이름
+  sort_enabled: 활성화 우선
+  sort_type: 유형
+  sort_source: 출처
+  bulk_menu: 일괄 작업 v
+  enable_all_shown: 표시된 항목 모두 활성화 (%{count})
+  disable_all_shown: 표시된 항목 모두 비활성화 (%{count})
+  disable_all_hint: DLL 모드를 비활성화하기 전에 서버를 중지하세요
+scheduler:
+  title: 명령 및 재시작 스케줄러
+  subtitle: 반복 채팅 공지, RCON 명령 및 실시간 카운트다운 재시작을 자동화합니다.
+  new_btn: + 새 스케줄
+  preset_chat_btn: + 30분 채팅 메시지
+  preset_restart_btn: + 매일 오전 4시 재시작
+  timezone: '스케줄러 시간대:'
+  current_time: '현재 시간: %{time}'
+  empty_msg: 예약된 작업이 아직 없습니다. 위의 '+ 매일 오전 4시 재시작', '+ 30분마다 채팅 공지' 또는 '+ 새 일정'을 클릭하여 추가하세요.
+companion:
+  title: 컴패니언 동기화 및 연결 설정
+  listening_port: 수신 중 :%{port}
+  active_dl_unlim: '활성 다운로드: %{active}'
+  active_dl_capped: '활성 다운로드: %{active}/%{max}'
+  desc: Auger-Client를 실행하는 플레이어가 모드 목록을 가져오고 다운로드하는 방식을 제어합니다.
+  enable_api: Auger-Client 모드 동기화 API 허용 (웹 페이지가 꺼져 있어도 작동)
+  enable_api_hint: HTML 웹 페이지가 꺼져 있어도 Auger-Client용 API와 다운로드를 유지합니다.
+  tcp_port: 'TCP 포트:'
+  apply_port: 포트 적용
+  public_mod_list: ServerPassword가 설정되어도 공개 모드 목록 및 다운로드 허용
+  public_mod_list_hint: 체크 해제 시 Auger-Client가 목록 조회/다운로드 전에 서버 비밀번호를 요구합니다.
+  allow_direct_dl: 플레이어가 이 서버에서 직접 모드를 다운로드하도록 허용
+  allow_direct_dl_hint: 끄면 Auger-Client가 플레이어의 Nexus API 키로 Nexus Mods에서 받도록 안내합니다.
+  bandwidth_limit: '총 업로드 대역폭 제한:'
+  unlimited: 무제한
+  mbps_total_cap: (총 상한 %{mbps} Mbps)
+  max_concurrent: '최대 동시 모드 다운로드 수:'
+  max_concurrent_hint: 동시에 전송할 최대 모드 아카이브 수(0 = 무제한). 초과 요청은 대기열에서 기다립니다.
+  concurrent_unlimited_note: (무제한 동시 전송)
+  concurrent_queued_note: (추가 다운로드 요청은 자동으로 대기열에서 기다려 게임 서버 패킷이 밀리지 않습니다)
+  web_landing_title: 웹 브라우저 랜딩 페이지 (http://<server_ip>:%{port}/)
+  open_web_admin: 웹 관리자 열기
+  open_web_page: 웹 페이지 열기
+  web_landing_desc: 플레이어가 브라우저에서 Companion 포트에 접속할 때 웹 페이지를 제공할지 여부와 표시 내용을 설정합니다.
+  enable_web_landing: 웹 브라우저 랜딩 페이지 활성화 (GET /)
+  enable_web_landing_hint: 해제하면 브라우저의 / 접속 시 404가 반환되지만 Auger-Client API는 계속 작동합니다.
+  enable_web_admin: 웹 관리자 콘솔 활성화 (/admin)
+  enable_web_admin_hint: 서버 관리자 로그인을 허용합니다(TelnetPassword 또는 Companion 관리자 비밀번호 필요). 랜딩 페이지가 꺼져 있어도 작동합니다.
+  show_admin_link: 공개 랜딩 페이지 (/)에 '서버 관리자' 링크 표시
+  welcome_msg: '환영 메시지:'
+  welcome_msg_hint: 웹 페이지에서 플레이어에게 표시할 선택적 배너 메시지...
+  discord_url: 'Discord 초대 URL:'
+  discord_url_hint: '선택 사항 예: https://discord.gg/yourserver'
+  what_serves: '웹 페이지에 표시할 항목:'
+  show_client_dl_btn: '''Auger-Client 컴패니언 앱 다운로드'' 버튼 표시'
+  show_mods_list: 활성 서버 모드 목록 및 Nexus Mods 링크 표시
+  allow_web_direct_links: 비 Nexus 모드에 대해 웹 페이지에서 직접 .zip 다운로드 링크 허용
+  stats_title: 공개 플레이어 통계 페이지 (/stats)
+  open_stats_page: 통계 페이지 열기
+  stats_desc: 현재 접속 중인 플레이어와 이 세이브에서 플레이한 모든 유저의 레벨, 킬, 사망, 점수 등을 표시합니다. 플레이어 이름만 표시되며 Steam/EOS ID나 IP는 노출되지 않습니다.
+  enable_stats_page: 공개 플레이어 통계 페이지 활성화 (/stats)
+  enable_stats_page_hint: 현재 세이브의 Player/*.ttp 파일에서 /stats 및 /api/stats를 제공합니다.
+  stats_helper_label: '통계 도우미 모드 (AugerStats):'
+  installed_badge: 설치됨
+  not_installed_badge: 미설치
+  remove_stats_helper: 통계 도우미 제거
+  remove_stats_helper_hint: 서버 Mods 폴더에서 AugerStats를 제거합니다(다음 재시작 시 적용).
+  install_stats_helper: 통계 도우미 설치
+  install_stats_helper_hint: /stats용 추가 실시간 통계(게임 스테이지, 플레이 시간, 생존 일수, 이동 거리)를 기록하는 소형 서버 전용 C# 모드(AugerStats)를 설치합니다. 플레이어는 다운로드할 필요가 없습니다.
+  shared_mods_title: 공유 모드 개요 — %{name}
+  shared_mods_desc: '활성화된 각 모드를 접속 플레이어와 공유할 방식을 선택합니다. 기본적으로 로컬 모드는 서버에서 직접 다운로드됩니다. 참고: 타사 모드를 직접 제공하면 파일이 재배포되므로 원작자의 허가를 확인하세요.'
+  badge_client_req: 클라이언트 필수
+  badge_server_only: 서버 전용
+  badge_hidden_builtin: 숨김 / 내장
+  server_download: 서버 다운로드
+  nexus_id_btn: Nexus ID
+modals:
+  select_files: '파일 선택 — %{mod_name} (Nexus #%{mod_id})'
+  new_server: 새 서버 인스턴스 생성 및 설치
+  manage_servers: 서버 설치 및 인스턴스 관리
+  delete_instance: 서버 인스턴스 제거 또는 삭제
+  concurrent_launch: 동시 서버 실행 알림
+  restore_backup: 서버 백업 복원
+wizard:
+  title: 초기 서버 구성 마법사
+  step1: 1. 서버 식별 및 접근
+  step2: 2. 월드 및 맵 생성
+  step3: 3. 난이도 및 블러드 문
+  subtitle: 7 Days to Die 전용 서버를 시작하기 전에 핵심 설정을 확인하세요. 모든 설정은 나중에 변경할 수 있습니다.
+  next_step: 다음 ->
+  prev_step: <- 이전
+  save_and_start: 저장 및 시작
+  save_config: 구성 저장
+client:
+  nav:
+    home: 홈
+    server_mods: 서버 모드
+    my_mods: 내 모드
+    settings: 설정
+  sidebar:
+    server: 서버
+    not_connected: 연결되지 않음
+    profile: 프로필
+    not_set: 설정되지 않음
+  mod_status:
+    ready: 준비됨
+    in_library: 라이브러리
+    update: 업데이트
+    missing: 누락됨
+    unavailable: 사용 불가
+  mod_details:
+    no_description: 설명이 없습니다.
+    server_version: 서버 버전
+    your_version: 내 버전
+  home:
+    join_title: 서버 참가
+    join_subtitle: 서버 주소를 입력하면 Auger-Client가 게임을 준비해 줍니다.
+    server_address: 서버 주소
+    server_password: 서버 비밀번호
+    server_password_hint: 게임 접속 시 사용하는 비밀번호
+    sync_mods: 모드 동기화
+    sync_mods_count: 모드 동기화 (%{count}개 받기)
+    enter_address_first: 먼저 서버 IP 또는 주소를 입력하세요
+    recent: '최근:'
+    join_footer_tip: 주소를 모르나요? 관리자나 서버 Discord에 문의하세요. 개인 모드는 안전하게 보관됩니다.
+    join_discord: 서버 Discord 참가
+    no_mods_needed: 이 서버는 PC에 모드를 설치할 필요가 없습니다
+    mods_ready: 모드 %{required}개 중 %{ready}개 준비됨
+    view_all_mods: 모든 모드 보기
+    extra_mods_off: 여기서 플레이하는 동안 내 모드 %{count}개가 일시 비활성화됩니다.
+    connect_nexus_below: 남은 %{count}개 모드를 받으려면 아래에서 Nexus Mods를 연결하세요.
+    download_nexus_below: 아래 Nexus Mods에서 남은 %{count}개 모드를 다운로드하세요.
+    mods_need_admin: '%{count}개 모드는 서버 관리자의 도움이 필요합니다 (아래 참조).'
+    check_again: 다시 확인
+    check_again_hint: PC에 있는 모드를 다시 확인합니다
+    change_server: 서버 변경
+    eac_off: EAC 끔
+    eac_on: EAC 켬
+    eac_off_hint: 이 서버는 EasyAntiCheat를 꺼야 합니다. 플레이를 누르면 자동으로 그렇게 실행됩니다.
+    eac_on_hint: 이 서버는 EasyAntiCheat가 켜져 있습니다.
+    play_short: 플레이
+    game_not_found: 이 PC에서 7 Days to Die를 찾을 수 없습니다.
+    choose_game_folder: 게임 폴더 선택
+    play_launch: '플레이: 7 Days to Die 실행 및 참가'
+    play_eac_off_note: EasyAntiCheat 없이 게임을 시작하고 자동으로 연결합니다.
+    play_note: 게임을 시작하고 자동으로 연결합니다.
+    recheck_server_hint: 서버의 모드 변경 사항 다시 확인
+    connect_nexus_title: Nexus Mods 계정 연결
+    connect_nexus_desc: 이 서버는 파일을 직접 공유하지 않아 %{count}개 모드를 Nexus Mods에서 받아야 합니다 (무료 계정도 가능).
+    nexus_step1: Nexus Mods API 키 페이지를 열고 로그인하세요.
+    open_api_key_page: API 키 페이지 열기
+    nexus_step2_title: 페이지 맨 아래까지 스크롤하세요.
+    nexus_step2_desc: Personal API Key는 맨 아래 상자에 있습니다. Copy(비어 있으면 먼저 Request an API key)를 누르세요.
+    nexus_step3: 여기에 붙여넣고 연결을 클릭하세요.
+    tier_premium_title: 'Nexus 프리미엄:'
+    tier_premium_desc: 모드가 자동으로 다운로드 및 설치됩니다.
+    tier_free_title: '무료 계정:'
+    tier_free_desc: 목록이 동기화되며, 다운로드를 누른 뒤 웹페이지에서 'Mod Manager Download'를 클릭합니다.
+    free_nexus_title: Nexus Mods에서 다운로드 (%{count})
+    free_nexus_desc: '무료 계정은 모드당 한 번 클릭해야 합니다: 다운로드를 누르고 열린 페이지에서 ''Mod Manager Download''를 누르세요.'
+    open_again: 다시 열기
+    waiting_click: 클릭 대기 중...
+    open_all: 모두 열기 (%{count})
+    open_all_hint: 모든 모드 페이지를 브라우저에서 한 번에 엽니다
+    have_premium_tip: Nexus 프리미엄이 있나요? 설정에서 계정을 연결하면 자동 다운로드됩니다.
+    cant_download_title: '%{count}개 모드를 받을 수 없음'
+    cant_download_desc: 'Nexus Mods에 없고 서버도 파일을 공유하지 않습니다. 관리자에게 문의하세요:'
+  server_mods:
+    title: 서버 모드
+    subtitle: 서버에서 사용 중인 모든 모드와 내 PC의 동기화 상태입니다.
+    empty_title: 아직 서버에 연결되지 않았습니다
+    empty_subtitle: 홈 페이지에서 서버 주소를 입력하고 모드 동기화를 클릭하세요.
+    go_home: 홈으로 이동
+    mods_ready: 필수 모드 %{total}개 중 %{ready}개 준비됨
+    mods_ready_no_direct: '%{total}개 중 %{ready}개 준비됨 · 서버가 파일을 직접 공유하지 않음'
+    play_now: 지금 플레이
+    choose_game_first: 먼저 홈 페이지에서 7 Days to Die 폴더를 선택하세요.
+    sync_now: 지금 동기화
+    filter_all: 모두 필수
+    filter_needs_action: 조치 필요
+    filter_ready: 준비됨
+    filter_server_only: 서버 전용
+    filter_server_only_hint: 서버에서만 실행되는 모드입니다. 다운로드할 필요 없습니다.
+    runs_server_only: 서버에서만 실행됩니다. 설치할 필요 없음.
+    open_nexus_page: Nexus 페이지 열기
+    join_regular: 일반 게임으로 바로 참가할 수 있습니다.
+    everything_ready: 모든 준비 완료
+    nothing_for_filter: 이 필터에 해당하는 항목이 없습니다
+    toggle_off_hint: 이 모드를 잠시 끕니다 (라이브러리에 보관)
+    toggle_on_hint: 이 모드를 켭니다
+    download_first_hint: 먼저 모드를 다운로드하세요
+    turn_on: 켜기
+    turn_on_hint: 이미 다운로드되었습니다. 이 서버용으로 켭니다.
+    download_server_hint: 게임 서버에서 다운로드
+    download_nexus_manual_hint: Nexus Mods를 엽니다. 거기서 'Mod Manager Download'를 누르세요.
+    download_nexus_auto_hint: Nexus 프리미엄 계정으로 자동 다운로드됩니다
+    unavailable_hint: Nexus Mods에 없고 서버도 공유하지 않습니다.
+  my_mods:
+    title: 내 모드
+    subtitle: UI 또는 HUD 모드처럼 직접 설치한 모드입니다. 언제든 켜고 끌 수 있습니다.
+    profile_question: 게임이 어떤 모드를 불러올까요?
+    profile_now: '현재: %{profile}'
+    profile_server_named: 서버 모드 (%{name})
+    connect_first_hint: 먼저 홈 페이지에서 서버에 연결하세요
+    only_my_mods: 내 모드만
+    only_my_mods_hint: 서버 모드를 끄고 내 모드를 켭니다
+    vanilla: 모드 없음 (바닐라)
+    vanilla_hint: 일반 게임을 플레이합니다. 아무것도 삭제되지 않습니다.
+    your_mods_count: 내 모드 (%{count})
+    install_zip: + 모드 설치 (.zip)
+    install_zip_hint: .zip / .7z / .rar 모드를 라이브러리에 설치하고 켭니다
+    open_library: 라이브러리 폴더 열기
+    open_library_hint: Auger-Client가 받은 모든 모드가 여기 보관됩니다
+    empty_title: 내 모드 추가
+    empty_subtitle: '''+ 모드 설치 (.zip)''를 클릭해 직접 받은 모드를 추가하세요.'
+    kept_on_sync: 동기화 시 유지
+    local_only: 로컬 전용
+    toggle_off_hint: 끄기 (라이브러리에 유지됨)
+    toggle_on_hint: 켜기 (서버 동기화 시에도 유지)
+    confirm_delete: 예, 삭제합니다
+    delete_from_library: 라이브러리에서 삭제
+  settings:
+    title: 설정
+    subtitle: 게임 설치 경로, 모드 라이브러리, Nexus 계정 및 언어 설정.
+    folders_title: 게임 폴더
+    folders_desc: 대부분 자동으로 찾습니다. 경로가 다를 때만 변경하세요.
+    mods_folder: Mods 폴더
+    game_folder: 게임 설치 폴더
+    game_not_found: 찾지 못했습니다. 7 Days to Die 설치 폴더를 선택하세요.
+    nexus_title: Nexus Mods 계정
+    nexus_desc: 선택 사항. 서버가 직접 배포하지 않거나 프리미엄 자동 다운로드 시 필요합니다.
+    api_key_label: 개인 API 키
+    api_key_hint: Personal API Key 붙여넣기
+    get_api_key: API 키 받기
+    scroll_bottom: (페이지 맨 아래로 스크롤)
+    nxm_links: Nexus 다운로드 링크
+    nxm_handled_by_client: Auger-Client에서 처리
+    nxm_handled_by_other: 다른 앱에서 처리
+    use_auger_client: Auger-Client 사용
+    use_auger_client_hint: Nexus Mods의 'Mod Manager Download' (nxm://) 링크를 Auger-Client가 받습니다
+    nxm_claimed: 이제 Auger-Client가 Nexus 'Mod Manager Download'를 처리합니다.
+    restore_nxm: 이전 앱으로 되돌리기
+    restore_nxm_hint: '이전 nxm:// 핸들러 복원: %{prev}'
+    nxm_restored: 이전 모드 관리자가 다시 Nexus 다운로드를 처리합니다.
+    saved_servers: 저장된 서버
+    saved_servers_empty: 동기화한 서버가 여기에 표시됩니다.
+    sync_server_hint: 연결 및 이 서버의 모드 동기화
+    last_synced: '%{addr} · 최근 동기화 %{ts}'
+    removed_server: 저장된 서버에서 '%{name}'을(를) 제거했습니다.
+settings:
+  title: 설정
+  language:
+    section: 언어
+    label: 인터페이스 언어
+    description: Auger 언어를 선택하세요. 변경 사항이 즉시 적용됩니다.
+web:
+  title: Auger 컴패니언 모드 동기화
+  online: 온라인
+  offline: 오프라인
+  eac_off_required: EAC 비활성화 필요
+  eac_enabled: EAC 활성화됨
+  password_protected: 이 서버는 비밀번호로 보호되어 있습니다. <strong>Auger-Client</strong>에 비밀번호를 입력하여 모드를 확인하세요.
+  no_mods: 활성화된 커스텀 모드가 없습니다 (바닐라).
+  required_mods: 필수 클라이언트 모드
+  direct_download: 직접 다운로드 (.zip)
+  sync_via_client: Auger-Client로 동기화
+  server_only_mods: 서버 전용 모드 (다운로드 불필요)
+  game_port: 게임 포트
+  branch: 브랜치
+  default_welcome: 이 서버는 커스텀 7 Days to Die 모드를 사용합니다. <strong>Auger-Client</strong>로 자동 설치하세요.
+  dl_title: 참가에 필요한 모드
+  dl_pill: 원클릭 동기화 앱
+  dl_desc: 서버에 참가하려면 커스텀 모드가 필요합니다. <strong>Auger-Client</strong>를 다운로드하여 필요한 모드를 자동으로 설치하고 게임을 실행하세요.
+  dl_github: GitHub에서 다운로드
+  dl_github_sub: 직접 ZIP &bull; Windows &amp; Linux
+  dl_nexus: Nexus Mods에서 다운로드
+  dl_nexus_sub: Nexus Mods 공식 페이지
+  player_stats: 플레이어 통계
+  join_discord: Discord 참가
+  server_admin: 서버 관리
+cli:
+  error_instance_not_found: '[오류] 서버 인스턴스 ''%{target}''을(를) 찾을 수 없습니다.'
+  status_header: Auger v%{version} — 상태
+  status_folder: '서버 폴더      '
+  status_installed: '설치됨         '
+  status_running: '실행 중        '
+  status_branch: '활성 브랜치    '
+  status_installed_build: '설치된 빌드    '
+  status_remote_build: '원격 빌드      '
+  status_update_ready: '업데이트 가능  '
+  status_auger_update: 'Auger 업데이트 '
+  val_yes: 예
+  val_no: 아니요
+  unknown: 알 수 없음
+  unreachable: 연결 불가
+schema:
+  ServerName:
+    label: 서버 이름
+    desc: 7 Days to Die 서버 브라우저에 표시되는 공개 이름입니다.
+  ServerDescription:
+    label: 서버 설명
+    desc: 브라우저에서 서버를 볼 때 플레이어에게 표시되는 짧은 요약입니다.
+  ServerWebsiteURL:
+    label: 웹사이트 / Discord URL
+    desc: 커뮤니티 웹사이트 또는 Discord 초대 URL(선택 사항).
+  ServerPassword:
+    label: 서버 비밀번호
+    desc: 플레이어가 접속할 때 필요한 비밀번호입니다. 비워 두면 공개 서버가 됩니다.
+  ServerLoginConfirmationText:
+    label: 로그인 확인 메시지
+    desc: 설정하면 플레이어가 접속하기 전에 이 메시지가 포함된 규칙 창을 봅니다.
+  Region:
+    label: 서버 지역
+    desc: 서버 브라우저 필터에 표시되는 지리적 지역입니다.
+  Language:
+    label: 기본 언어
+    desc: '서버에서 사용하는 기본 언어의 영어 이름(예: English, Korean).'
+  ServerPort:
+    label: 서버 포트
+    desc: UDP 게임 포트(LAN 검색을 위해 26900-26905 또는 27015-27020 유지).
+  ServerIP:
+    label: 바인딩 IP 주소(선택)
+    desc: 바인딩할 특정 로컬 네트워크 IP(비워 두면 모든 인터페이스 수신).
+  ServerVisibility:
+    label: 서버 공개 여부
+    desc: 서버가 브라우저에 공개적으로 표시될지 제어합니다.
+  ServerDisabledNetworkProtocols:
+    label: 비활성화된 네트워크 프로토콜
+    desc: 비활성화할 네트워크 프로토콜(직접 포트 포워딩 시 SteamNetworking 비활성화).
+  ServerMaxWorldTransferSpeedKiBs:
+    label: 최대 월드 전송 속도 (KiB/s)
+    desc: 새 클라이언트에 월드를 전송하는 최대 속도(KiB/s, 최대 ~1300).
+  ServerMaxPlayerCount:
+    label: 최대 플레이어 수
+    desc: 동시에 접속할 수 있는 최대 플레이어 수입니다.
+  ServerReservedSlots:
+    label: 예약 슬롯
+    desc: 최대 플레이어 수 중 특정 권한이 있는 플레이어만 사용할 수 있는 슬롯 수입니다.
+  ServerReservedSlotsPermission:
+    label: 예약 슬롯 권한 레벨
+    desc: 위 예약 슬롯을 사용하는 데 필요한 권한 레벨입니다.
+  ServerAdminSlots:
+    label: 추가 관리자 슬롯
+    desc: 서버가 최대 인원에 도달해도 추가로 접속할 수 있는 관리자 수입니다.
+  ServerAdminSlotsPermission:
+    label: 관리자 슬롯 권한 레벨
+    desc: 위 추가 관리자 슬롯을 사용하는 데 필요한 권한 레벨입니다.
+  ServerAllowCrossplay:
+    label: 크로스플레이 허용
+    desc: 크로스플레이를 활성화합니다(EACEnabled=true, IgnoreEOSSanctions=false, 8슬롯 이하 필요).
+  ServerEACPeerToPeer:
+    label: EAC P2P 검증
+    desc: 연결된 클라이언트 간 EasyAntiCheat P2P 검증을 활성화합니다.
+  GameWorld:
+    label: 게임 월드 / 커스텀 맵
+    desc: Navezgane, 랜덤 생성(RWG), Pregen 맵 또는 GeneratedWorlds / Data/Worlds의 커스텀 월드를 선택하세요.
+  WorldGenSeed:
+    label: RWG 월드 시드
+    desc: GameWorld = RWG일 때 새 월드를 생성하는 데 사용되는 시드입니다.
+  WorldGenSize:
+    label: RWG 맵 크기 (px)
+    desc: 'RWG 월드의 맵 크기(공식 지원: 6144, 8192, 10240).'
+  GameName:
+    label: 세이브 게임 이름
+    desc: '세이브 폴더 이름 및 장식 시드(허용: [A-Za-z0-9_-. ]).'
+  GameMode:
+    label: 게임 모드
+    desc: 기본 게임 모드 (GameModeSurvival).
+  UserDataFolder:
+    label: UserData 폴더(월드, 세이브 및 관리자 XML)
+    desc: 세이브, 생성된 월드, serveradmin.xml이 저장되는 디렉터리(기본값은 서버 설치 폴더).
+  MaxChunkAge:
+    label: 청크 최대 유지 일수(일)
+    desc: 방문/보호되지 않은 청크가 초기화되기까지의 게임 내 일수(-1은 비활성화).
+  SaveDataLimit:
+    label: 세이브 데이터 제한 (MB)
+    desc: 세이브당 최대 디스크 공간(MB, -1은 제한 없음).
+  SandboxCode:
+    label: 샌드박스 난이도 및 규칙 코드
+    desc: V3.4+ 샌드박스 옵션 코드(새 게임 -> 샌드박스 옵션에서 복사). 기본값 AAAJABJACJADJARFBNC = Adventurer.
+  GameDifficulty:
+    label: 게임 난이도
+    desc: 전반적인 전투 난이도 (0=스캐빈저 ~ 5=인세인).
+  XPMultiplier:
+    label: 경험치 배율 (%)
+    desc: 경험치 획득 배율(%)(100 = 보통).
+  DayNightLength:
+    label: 24시간 낮/밤 주기(실제 분)
+    desc: 게임 내 24시간 하루에 해당하는 실제 분(기본값 60).
+  DayLightLength:
+    label: 게임 내 낮 시간(시간)
+    desc: '하루 중 낮 시간(기본 18시간: 04:00~22:00, 0 = 항상 밤, 24 = 항상 낮).'
+  DeathPenalty:
+    label: 사망 페널티
+    desc: 플레이어가 사망할 때 적용되는 페널티입니다.
+  DropOnDeath:
+    label: 사망 시 아이템 드롭
+    desc: 플레이어가 사망할 때 드롭하는 아이템 범위입니다.
+  DropOnQuit:
+    label: 접속 종료 시 아이템 드롭
+    desc: 플레이어가 로그아웃할 때 드롭하는 아이템입니다.
+  BiomeProgression:
+    label: 바이옴 진행 위험
+    desc: 험한 바이옴에서 생존하려면 진행 배지/장비가 필요합니다.
+  StormFreq:
+    label: 바이옴 폭풍 빈도 (%)
+    desc: 심한 바이옴 폭풍 빈도(%)(0 = 비활성화, 100 = 기본값).
+  QuestProgressionDailyLimit:
+    label: 일일 상인 퀘스트 제한
+    desc: 티어 진행에 반영되는 일일 상인 퀘스트 최대 수(-1 = 무제한).
+  JarRefund:
+    label: 빈 병 반환율 (%)
+    desc: 음료를 마신 후 빈 유리병을 회수할 확률(%)(기본값 60%).
+  PlayerKillingMode:
+    label: PvP / 플레이어 처치 모드
+    desc: 아군 오사 및 PvP 피해 규칙을 제어합니다.
+  PartySharedKillRange:
+    label: 파티 경험치 공유 거리 (m)
+    desc: 파티원 간 좀비 처치 경험치와 퀘스트 진행도를 공유하는 거리입니다.
+  ShowFriendPlayerOnMap:
+    label: 지도에 친구 표시
+    desc: 동맹 플레이어가 나침반과 지도에 표시될지 여부입니다.
+  PlayerSafeZoneLevel:
+    label: 신규 플레이어 안전지대 레벨
+    desc: 이 레벨 이하의 플레이어는 스폰 시 적이 없는 안전지대를 생성합니다.
+  PlayerSafeZoneHours:
+    label: 안전지대 지속 시간(시간)
+    desc: 신규 플레이어 안전지대가 유지되는 게임 내 시간입니다.
+  BedrollDeadZoneSize:
+    label: 침낭 스폰 금지 반경
+    desc: 활성화된 침낭 주변에서 좀비가 스폰되지 않는 반경입니다.
+  BedrollExpiryTime:
+    label: 침낭 만료 기간(실제 일)
+    desc: 소유자가 마지막으로 접속한 후 침낭이 활성 상태로 유지되는 실제 일수입니다.
+  AllowSpawnNearFriend:
+    label: 친구 근처 스폰 허용
+    desc: 처음 접속하는 신규 플레이어가 친구 근처에서 스폰할 수 있는지 여부입니다.
+  AllowSpawnNearBackpack:
+    label: 가방 근처 리스폰 허용
+    desc: 사망 후 떨어뜨린 가방 근처에서 리스폰을 선택할 수 있는지 여부입니다.
+  CameraRestrictionMode:
+    label: 카메라 제한 모드
+    desc: 1인칭 또는 3인칭 카메라 시점을 제한합니다.
+  PersistentPlayerProfiles:
+    label: 플레이어 프로필 유지
+    desc: 활성화하면 플레이어는 항상 마지막으로 사용한 프로필로 접속해야 합니다.
+  BuildCreate:
+    label: 건설 / 크리에이트 치트 모드
+    desc: 서버 전체에서 Build/Create 치트 모드를 활성화합니다.
+  CreativeMenuEnabled:
+    label: 크리에이티브 메뉴 활성화
+    desc: 모든 플레이어에게 게임 내 크리에이티브 아이템 메뉴 접근을 허용합니다.
+  TwitchServerPermission:
+    label: Twitch 연동 권한 레벨
+    desc: 서버에서 Twitch 연동을 사용하기 위해 필요한 권한 레벨입니다.
+  TwitchBloodMoonAllowed:
+    label: 블러드문 중 Twitch 허용
+    desc: 블러드문 호드 중 Twitch 연동 작업을 허용할지 여부입니다.
+  EnemySpawnMode:
+    label: 적 스폰 활성화
+    desc: 월드 전체에서 좀비 적 스폰을 활성화하거나 비활성화합니다.
+  EnemyDifficulty:
+    label: 야성적 적 모드
+    desc: 일반 좀비가 일반 또는 야성적 상태로 스폰될지 제어합니다.
+  ZombieFeralSense:
+    label: 좀비 야성 감각
+    desc: 낮, 밤 또는 둘 다에서 좀비의 감지 범위를 넓힙니다.
+  AISmellMode:
+    label: 좀비 날고기 냄새 민감도
+    desc: 날고기를 소지한 플레이어를 좀비가 얼마나 공격적으로 감지하고 추적하는지 제어합니다.
+  ZombieMove:
+    label: 좀비 낮 이동 속도
+    desc: 낮 시간 동안 일반 좀비의 이동 속도입니다.
+  ZombieMoveNight:
+    label: 좀비 밤 이동 속도
+    desc: 밤 시간 동안 일반 좀비의 이동 속도입니다.
+  ZombieFeralMove:
+    label: 야성적 좀비 이동 속도
+    desc: 야성적 좀비의 이동 속도입니다.
+  ZombieBMMove:
+    label: 블러드문 좀비 이동 속도
+    desc: 블러드문 호드 좀비의 이동 속도입니다.
+  BloodMoonFrequency:
+    label: 블러드문 주기 (일)
+    desc: 블러드문 호드 사이의 게임 내 일수(0 = 비활성화).
+  BloodMoonRange:
+    label: 블러드문 무작위 범위 (일)
+    desc: BloodMoonFrequency에 추가되는 무작위 일수 편차(0 = 정확한 주기).
+  BloodMoonWarning:
+    label: 블러드문 경고 시간
+    desc: 블러드문 당일 날짜 표시가 빨간색으로 바뀌는 시간(-1 = 안 함).
+  BloodMoonEnemyCount:
+    label: 블러드문 플레이어당 좀비 수
+    desc: 블러드문 중 플레이어당 최대 동시 생존 좀비 수(4 - 64).
+  BlockDamagePlayer:
+    label: 플레이어 블록 피해 (%)
+    desc: 플레이어가 블록에 주는 피해 배율(%)(100 = 보통).
+  BlockDamageAI:
+    label: 좀비 블록 피해 (%)
+    desc: 좀비가 블록에 주는 피해 배율(%)(100 = 보통).
+  BlockDamageAIBM:
+    label: 블러드문 좀비 블록 피해 (%)
+    desc: 블러드문 중 좀비가 블록에 주는 피해 배율(%)(100 = 보통).
+  LootAbundance:
+    label: 전리품 풍부도 (%)
+    desc: 전리품 수량 배율(%)(100 = 보통).
+  LootRespawnDays:
+    label: 전리품 리스폰 주기 (일)
+    desc: 파밍한 컨테이너가 다시 채워지기까지의 게임 내 일수(-1 또는 0 = 안 함).
+  AirDropFrequency:
+    label: 보급품 투하 주기 (일)
+    desc: 보급품 투하 간격(게임 내 일수, 0 = 비활성화, 기본값 3).
+  AirDropMarker:
+    label: 지도에 보급품 마커 표시
+    desc: 보급품 상자가 투하될 때 지도와 나침반에 표시합니다.
+  MaxSpawnedZombies:
+    label: 최대 좀비 스폰 수(전체)
+    desc: 월드 전체에서 활성화된 좀비 최대 수(80 초과 시 CPU 부하 급증).
+  MaxSpawnedAnimals:
+    label: 최대 동물 스폰 수(전체)
+    desc: 월드 전체에서 활성화된 야생동물 최대 수입니다.
+  ServerMaxAllowedViewDistance:
+    label: 최대 허용 가시거리
+    desc: 클라이언트가 요청할 수 있는 최대 가시거리(6 - 12).
+  MaxQueuedMeshLayers:
+    label: 최대 대기 메시 레이어 수
+    desc: 메시 생성 중 대기열에 추가할 수 있는 최대 청크 메시 레이어 수입니다.
+  MaxUncoveredMapChunksPerPlayer:
+    label: 플레이어당 최대 지도 탐색 청크
+    desc: 플레이어당 최대 탐색 지도 청크 수(기본값 131072 = 32 km²).
+  DynamicMeshEnabled:
+    label: 다이나믹 메시 활성화
+    desc: 원거리 다이나믹 메시 렌더링 시스템을 활성화합니다.
+  DynamicMeshLandClaimOnly:
+    label: 영토 보호 영역 내에서만 다이나믹 메시
+    desc: 다이나믹 메시 업데이트를 플레이어 영토 보호 영역으로 제한합니다.
+  DynamicMeshLandClaimBuffer:
+    label: 다이나믹 메시 영토 버퍼
+    desc: 다이나믹 메시의 영토 보호 청크 반경입니다.
+  DynamicMeshMaxItemCache:
+    label: 다이나믹 메시 최대 항목 캐시
+    desc: 동시에 처리할 수 있는 다이나믹 메시 항목 수입니다.
+  DynamicMeshMaxRegionCache:
+    label: 다이나믹 메시 최대 지역 캐시
+    desc: RAM에 동시에 캐시되는 다이나믹 메시 지역 수입니다.
+  DynamicMeshDistance:
+    label: 다이나믹 메시 가시거리 (m)
+    desc: 다이나믹 메시가 렌더링되는 최대 거리(미터, 기본값 1000).
+  DynamicMeshUseImposters:
+    label: 다이나믹 메시 임포스터 사용
+    desc: 다이나믹 메시와 함께 원거리 POI 임포스터를 사용합니다.
+  LandClaimCount:
+    label: 플레이어당 최대 영토 보호 블록 수
+    desc: 플레이어당 허용되는 활성 영토 보호 블록의 최대 수입니다.
+  LandClaimSize:
+    label: 영토 보호 크기 (블록)
+    desc: 단일 영토 보호 블록이 보호하는 영역 크기(블록)입니다.
+  LandClaimDeadZone:
+    label: 영토 보호 안전 거리 (블록)
+    desc: 동맹이 아닌 영토 보호 블록 간의 최소 거리(블록)입니다.
+  LandClaimExpiryTime:
+    label: 영토 보호 만료 기간(실제 일)
+    desc: 플레이어가 오프라인 상태일 때 영토 보호가 만료되기까지의 실제 일수입니다.
+  LandClaimDecayMode:
+    label: 영토 보호 감쇠 모드
+    desc: 오프라인 플레이어의 영토 보호가 감쇠하는 방식을 제어합니다.
+  LandClaimOnlineDurabilityModifier:
+    label: 온라인 시 영토 내구도 배율
+    desc: 소유자가 온라인일 때 보호된 블록 경도 배율(0 = 무한).
+  LandClaimOfflineDurabilityModifier:
+    label: 오프라인 시 영토 내구도 배율
+    desc: 소유자가 오프라인일 때 보호된 블록 경도 배율(0 = 무한).
+  LandClaimOfflineDelay:
+    label: 오프라인 보호 전환 지연 (분)
+    desc: 로그아웃 후 영토 경도가 온라인에서 오프라인으로 전환되기까지의 분입니다.
+  EACEnabled:
+    label: Easy Anti-Cheat (EAC)
+    desc: EasyAntiCheat를 활성화/비활성화합니다.
+  IgnoreEOSSanctions:
+    label: EOS 제재 무시
+    desc: 플레이어 접속 허용 시 Epic Online Services 제재를 무시합니다.
+  TelnetEnabled:
+    label: Telnet 관리 활성화
+    desc: Auger가 안전하게 월드를 저장하며 중지하고 실시간 추방/차단을 관리하는 데 필요합니다.
+  TelnetPort:
+    label: Telnet 포트
+    desc: Telnet 관리를 위한 TCP 포트입니다.
+  TelnetPassword:
+    label: Telnet 비밀번호
+    desc: 서버 Telnet 포트 인증에 필요한 비밀번호입니다.
+  TelnetFailedLoginLimit:
+    label: Telnet 로그인 실패 제한
+    desc: 원격 클라이언트가 차단되기 전 잘못된 비밀번호 시도 허용 횟수입니다.
+  TelnetFailedLoginsBlocktime:
+    label: Telnet 실패 차단 시간 (초)
+    desc: Telnet 무차별 대입 차단이 지속되는 시간(초)입니다.
+  TerminalWindowEnabled:
+    label: 터미널 창 활성화
+    desc: Windows에서 별도 Unity 터미널 창을 표시합니다(Auger 관리 시 비활성화 유지).
+  WebDashboardEnabled:
+    label: 웹 대시보드 활성화
+    desc: 내장 웹 대시보드를 활성화/비활성화합니다.
+  WebDashboardPort:
+    label: 웹 대시보드 포트
+    desc: 내장 웹 대시보드의 포트입니다.
+  WebDashboardUrl:
+    label: 웹 대시보드 외부 URL
+    desc: '선택적 외부 리버스 프록시 URL(예: https://panel.example.com:1234/).'
+  EnableMapRendering:
+    label: 지도 타일 렌더링 활성화
+    desc: 탐험 중 지도 타일 이미지를 렌더링합니다(웹 대시보드 지도 보기용).
+  HideCommandExecutionLog:
+    label: 명령 실행 로그 숨기기
+    desc: 0 = 모두 표시, 1 = Telnet/Web에서 숨김, 2 = 클라이언트에서도 숨김, 3 = 모두 숨김.
+  AdminFileName:
+    label: 관리자 XML 파일 이름
+    desc: 'UserDataFolder/Saves 내 서버 관리자 XML 파일 이름(예: serveradmin.xml, v3.4+에서는 ../ 경로 거부).'

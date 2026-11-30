@@ -1,0 +1,874 @@
+app:
+  subtitle: 7D2D サーバーマネージャー
+  full_subtitle: 7 Days to Die 専用サーバーマネージャー
+  client_subtitle: 7 Days to Die MOD同期
+  settings_btn: 設定
+common:
+  browse_ellipsis: 参照...
+  cancel: キャンセル
+  change_ellipsis: 変更...
+  clear: クリア
+  connect: 接続
+  continue: 続行
+  disabled: 無効
+  download: ダウンロード
+  enabled: 有効
+  folder: フォルダ
+  free: 無料
+  none: なし
+  open: 開く
+  premium: プレミアム
+  reload: 再読み込み
+  remove: 削除
+  selecting: 選択中...
+  size: サイズ
+  sync: 同期
+  update: 更新
+  verify: 検証
+  version: バージョン
+cols:
+  name: 名前
+  size: サイズ
+  source: 取得元
+  status: 状態
+  sync: 同期
+  type: 種類
+  version: バージョン
+status:
+  empty: 空
+  not_installed: 未インストール
+  online: オンライン
+  ready: 準備完了
+  starting: 起動中
+  stopping: 停止中
+  working: 処理中
+toast:
+  confirmed: 確認済み
+  dismiss: 閉じる (%{secs}秒)
+  error: エラー
+  info: 情報
+  notice: 通知
+banners:
+  release_notes: リリースノート
+  update_available: Auger v%{latest} が利用可能です（現在 v%{current}）。
+  update_now: 今すぐ v%{latest} に更新
+nav:
+  header: ナビゲーション
+  operations: 運用
+  players_access: プレイヤーと権限
+  configuration: サーバー設定
+  mods: MOD管理
+  scheduler: スケジューラ
+  companion: コンパニオン
+sidebar:
+  badge_on: 'ON'
+  badge_unsaved: 未保存
+  server_header: サーバー
+  switch_instance: サーバーインスタンス切替
+  new_server_install: + 新規サーバーをインストール...
+  manage_servers_menu: サーバー管理 (%{count})...
+  new_server_btn: + 新規サーバー
+  new_server_hint: 自動ポート割り当てで新しい独立サーバーインスタンスを作成・インストール
+  manage_btn: 管理 (%{count})
+  manage_hint: サーバーインスタンスの表示、名前変更、インポート、削除
+  restart_auger: Auger を再起動
+  restart_auger_hint: 稼働中の 7 Days to Die サーバーを停止せずに Auger を再起動します
+  edit_admin_xml: Admin XML を編集
+  edit_admin_xml_hint: 既定のテキストエディタで serveradmin.xml を開きます
+  edit_config_xml: Config XML を編集
+  edit_config_xml_hint: 既定のテキストエディタで serverconfig.auger.xml を開きます
+  open_server_folder: サーバーフォルダを開く
+  open_server_folder_hint: 現在のサーバーディレクトリをエクスプローラーで開きます
+  quick_tools: クイックツール
+ops:
+  checking: 確認中...
+  not_installed_dash: '- 未インストール'
+  onboarding_desc: 下で 7 Days to Die のバージョンを選択し、「インストール」をクリックしてサーバーとツールを自動ダウンロードします。
+  server_version: 'サーバーバージョン:'
+  check_updates: 更新を確認
+  install_1click: 7DTD サーバーとツールをインストール (1クリック)
+  install_branch: 7DTD サーバー (%{branch}) とツールをインストール
+  hide_install_details: インストールフォルダとビルド詳細を隠す [-]
+  show_install_details: インストールフォルダとビルド詳細 [+]
+  folder_line: 'フォルダ: %{path}'
+  install_folder: 'インストールフォルダ:'
+  downloader_target_build: 'ダウンローダ: %{tool}  •  対象 Steam ビルド: %{build}'
+  update_available_badge: 更新あり
+  stop_server: サーバー停止
+  restart: 再起動
+  start_server: サーバー起動
+  version_files_hide: バージョン・ファイル [-]
+  version_files_show: バージョン・ファイル [+]
+  update_server_show: サーバーを更新 [+]
+  setup_wizard: ウィザード
+  udp_port: 'UDP ポート:'
+  players_label: 'プレイヤー:'
+  players_online: '%{count} オンライン'
+  world_label: 'ワールド:'
+  world_missing: '%{name} (見つかりません)'
+  mods_label: 'MOD:'
+  mods_conflict: '%{active}/%{total} 有効 (EAC 競合)'
+  mods_active: '%{active}/%{total} 有効 (%{eac})'
+  process_label: 'プロセス:'
+  drawer_title: サーバーバージョン・更新・ファイル
+  drawer_meta: 'ダウンローダ: %{tool}  •  現在: %{inst}  •  Steam 最新: %{rem}'
+  version_branch: 'バージョン / ブランチ:'
+  verify_files: ファイル検証
+  verify_files_hint: SteamCMD / DepotDownloader で破損・不足ファイルを修復します
+  overwrite_with: '%{branch} で上書き'
+  update_to_build: Build %{build} に更新
+  reinstall_update: 再インストール / 更新
+  console_header: ライブサーバーコンソール & アクティビティログ
+  clear_log: ログ消去
+  hide_polling: ポーリングを隠す
+  hide_polling_hint: 定期的な lp / mem / augerstats / gettime / Telnet ログを非表示にします
+  quick_telnet: 'クイック Telnet:'
+  telnet_console: 'Telnet コンソール:'
+  telnet_hint: '7DTD コマンドを入力 (例: say "5分後に再起動", saveworld, kick ...)'
+  send_command: 送信
+players:
+  live_header: オンライン中のプレイヤー (%{count})
+  offline_note: (オフライン — ライブ管理するにはサーバーを起動してください)
+  refresh_now: 今すぐ更新
+  reason_label: 'キック / BAN 理由:'
+  ban_duration: 'BAN 期間:'
+  col_id: ID
+  col_name: プレイヤー名
+  col_platform: プラットフォーム ID
+  col_ip_ping: IP / PING
+  col_lvl_hp: LVL / HP
+  col_perm: 権限レベル
+  col_actions: 操作
+  none_connected: 現在接続しているプレイヤーはいません。
+  kick: キック
+  ban: BAN
+  xml_header: 永続アクセス制御 (serveradmin.xml)
+  file_line: 'ファイル: %{path}'
+  save_xml: serveradmin.xml を保存
+  tab_admins: 管理者・モデレーター (%{count})
+  tab_whitelist: ホワイトリスト (%{count})
+  tab_blacklist: BAN 済み (%{count})
+  tab_commands: コマンド権限 (%{count})
+  unit:
+    minutes: 分
+    hours: 時間
+    days: 日
+    weeks: 週間
+    months: ヶ月
+    years: 年
+  userid_hint: 'ユーザー ID (例: 76561198...)'
+  display_name_hint: 表示名
+  level_n: レベル %{lvl}
+  add_admin: 管理者を追加
+  col_platform_short: プラットフォーム
+  col_userid: ユーザー ID
+  col_action: 操作
+config:
+  filter: 'フィルタ:'
+  search_hint: 設定を検索...
+  save: 設定を保存
+  open_xml: XML を開く
+  import_export: インポート / エクスポート  v
+  export_backup: サーバーバックアップをエクスポート (.zip)...
+  export_backup_hint: serverconfig.auger.xml、serveradmin.xml、MODリストをバックアップ
+  restore_backup: バックアップから復元 (.zip)...
+  restore_backup_hint: Auger バックアップから設定・管理者ルール・MOD を復元
+  import_raw_xml: 生の Config XML をインポート...
+  import_raw_xml_hint: ディスクから単独の serverconfig.xml をインポート
+  reset_defaults: 初期値に戻す
+  categories: カテゴリ
+  cat:
+    identity: サーバー識別と地域
+    networking: ネットワークとスロット
+    world: ワールドとセーブ管理
+    gameplay: ゲームプレイとサバイバル
+    zombies: ゾンビ・ブラッドムーン・戦利品
+    sandbox: サンドボックス設定 (V3.4+)
+    performance: パフォーマンスとメッシュ
+    land_claim: 土地主張とアンチチート
+    admin: Telnet・Web管理画面
+  import_map: + マップをインポート...
+  import_zip: .zip アーカイブから...
+  import_zip_hint: ダウンロードしたカスタムマップ .zip を GeneratedWorlds に直接展開
+  import_folder: マップフォルダから...
+  import_folder_hint: 展開済みマップフォルダ（map_info.xml を含む）を GeneratedWorlds にコピー
+  open_worlds_folder: GeneratedWorlds フォルダを開く
+  open_worlds_folder_hint: サーバーの GeneratedWorlds ディレクトリをエクスプローラーで開く
+  rescan_worlds: ディスク上のワールドを再スキャン
+  sandbox_custom: カスタム
+  sandbox_summary: V3.4+ · %{preset} · %{count} 件の上書き
+  sandbox_inspect: 確認
+  sandbox_hide: 非表示
+  sandbox_preset: 'プリセット:'
+  sandbox_reset: サンドボックスの既定値に戻す
+  sandbox_all: すべて (%{count})
+  sandbox_modified: 変更済み (%{count})
+  sandbox_cat:
+    general: 一般
+    entities: エンティティ
+    world: ワールド
+    resources: 資源
+    crafting: クラフト
+    tasks: タスク
+    traders: トレーダー
+    misc: その他
+mods:
+  tab_installed: 導入済み (%{active}/%{total})
+  tab_nexus: Nexus Mods
+  tab_catalog: カタログ & URL
+  folders_menu: フォルダ  v
+  open_global_library: グローバルMODライブラリを開く
+  open_server_folder: サーバーの Mods フォルダを開く
+  rescan_folders: フォルダを再スキャン
+  rescan_folders_hint: ライブラリとサーバーの Mods フォルダを再スキャンします
+  compat_warning_badge: 互換性の警告
+  disable_eac_fix: EAC & クロスプレイを無効化 (1クリック修復)
+  server_online_badge: サーバー稼働中
+  staged_restart_msg: MOD変更が準備されました。反映するにはサーバーを再起動してください。
+  startup_load_note: 7 Days to Die は起動時に MOD を読み込みます。DLL MOD を外す前に停止するか、導入後に再起動してください。
+  restart_to_apply: 再起動して MOD を適用
+  filter_all: すべて
+  filter_updates: 更新あり
+  filter_needs_client: クライアント必須
+  add_mods_menu: + MOD を追加  v
+  import_archive: アーカイブをインポート (.zip / .7z / .rar)...
+  import_folder: 展開済みフォルダをインポート...
+  import_folder_hint: ModInfo.xml を含むフォルダ
+  import_client: ローカルの 7DTD クライアントから取込
+  browse_nexus: Nexus Mods を閲覧
+  curated_catalog_url: カタログ / URL から導入
+  install_zip: .zip 導入
+  install_zip_hint: .zip / .7z / .rar MOD アーカイブを選択して導入
+  compat:
+    builtin: 内蔵
+    builtin_desc: 公式ビルトイン MOD。EAC & クロスプレイ対応。
+    xml: XML
+    xml_desc: XML 設定 MOD。サーバー専用でプレイヤーは導入不要です。
+    assets: アセット
+    assets_desc: カスタムアセット。プレイヤーも導入が必要です。
+    dll: C# DLL
+    dll_desc: C# / Harmony コード。プレイヤー導入必須、EAC & クロスプレイ無効が必要です。
+  col_on_name: 有効  名前
+  by_author: '作者: %{author}'
+  showing_footer: '%{total} 件中 %{shown} 件の MOD を表示  ·  行をクリックして詳細・操作を表示'
+  check_updates_hint: 追跡中の MOD の新しいバージョンを Nexus Mods で確認
+  bundle_players: プレイヤー用にパック化
+  bundle_players_hint: 有効なクライアント必須 MOD を 1 つの .zip にまとめてプレイヤーと共有
+  bundle_players_disabled: パック化できる有効なクライアント必須 MOD がありません
+  search_hint: 名前、フォルダ、作者で検索...
+  sort_label: 並び替え
+  sort_name: 名前
+  sort_enabled: 有効優先
+  sort_type: 種類
+  sort_source: 取得元
+  bulk_menu: 一括操作 v
+  enable_all_shown: 表示中をすべて有効化 (%{count})
+  disable_all_shown: 表示中をすべて無効化 (%{count})
+  disable_all_hint: DLL MOD を無効化する前にサーバーを停止してください
+scheduler:
+  title: コマンド & 再起動スケジューラ
+  subtitle: 定期的なチャット告知、RCON コマンド、カウントダウン付き再起動を自動化します。
+  new_btn: + 新規スケジュール
+  preset_chat_btn: + 30分ごとチャット
+  preset_restart_btn: + 毎日4時再起動
+  timezone: 'タイムゾーン:'
+  current_time: '現在時刻: %{time}'
+  empty_msg: スケジュールされたタスクはまだありません。上の「+ 毎日午前4時再起動」「+ 30分ごとのチャット通知」「+ 新規スケジュール」から追加してください。
+companion:
+  title: コンパニオン同期 & 接続設定
+  listening_port: 待受中 :%{port}
+  active_dl_unlim: '現在のダウンロード: %{active}'
+  active_dl_capped: '現在のダウンロード: %{active}/%{max}'
+  desc: Auger-Client を使用するプレイヤーがサーバーに接続して MOD を取得する方法を設定します。
+  enable_api: Auger-Client 同期 API を許可（Web ページ無効時も動作）
+  enable_api_hint: HTML ページが無効でも Auger-Client 向けの API と MOD 配信を維持します。
+  tcp_port: 'TCP ポート:'
+  apply_port: ポート適用
+  public_mod_list: ServerPassword 設定時も MOD リストと DL を公開する
+  public_mod_list_hint: オフの場合、Auger-Client は一覧・ダウンロード前にサーバーパスワードを要求します。
+  allow_direct_dl: プレイヤーがこのサーバーから直接 MOD をダウンロードできるようにする
+  allow_direct_dl_hint: オフの場合、Auger-Client はプレイヤーの Nexus API キーを使って Nexus Mods から取得します。
+  bandwidth_limit: '合計アップロード帯域制限:'
+  unlimited: 無制限
+  mbps_total_cap: (合計上限 %{mbps} Mbps)
+  max_concurrent: '最大同時 MOD ダウンロード数:'
+  max_concurrent_hint: 同時に配信する MOD アーカイブの最大数（0 = 無制限）。超過分は待機列に入ります。
+  concurrent_unlimited_note: (同時転送数無制限)
+  concurrent_queued_note: (超過リクエストは自動的に待機列に入り、ゲームサーバーの通信を圧迫しません)
+  web_landing_title: Web ブラウザ用ランディングページ (http://<server_ip>:%{port}/)
+  open_web_admin: Web 管理を開く
+  open_web_page: Web ページを開く
+  web_landing_desc: プレイヤーがブラウザで Companion ポートにアクセスした際に Web ページを表示するか、および表示内容を設定します。
+  enable_web_landing: Web ブラウザ用ランディングページを有効化 (GET /)
+  enable_web_landing_hint: オフにするとブラウザの / アクセスは 404 になりますが、Auger-Client API は引き続き動作します。
+  enable_web_admin: Web 管理コンソールを有効化 (/admin)
+  enable_web_admin_hint: サーバー管理者のログインを許可します（TelnetPassword または Companion 管理パスワードが必要）。ランディングページが無効でも動作します。
+  show_admin_link: 公開ランディングページ (/) に「サーバー管理」リンクを表示
+  welcome_msg: 'ウェルカムメッセージ:'
+  welcome_msg_hint: Web ページ上でプレイヤーに表示する任意のバナーメッセージ...
+  discord_url: 'Discord 招待 URL:'
+  discord_url_hint: '任意 例: https://discord.gg/yourserver'
+  what_serves: 'Web ページで公開する内容:'
+  show_client_dl_btn: 「Auger-Client コンパニオンアプリをダウンロード」ボタンを表示
+  show_mods_list: 有効なサーバー MOD 一覧と Nexus Mods リンクを表示
+  allow_web_direct_links: 非 Nexus MOD 向けに Web ページでの直接 .zip ダウンロードリンクを許可
+  stats_title: 公開プレイヤー統計ページ (/stats)
+  open_stats_page: 統計ページを開く
+  stats_desc: オンライン中のプレイヤーと現在のセーブで遊んだ全員のレベル・キル数・死亡数・スコアなどを表示します。プレイヤー名のみ表示され、Steam/EOS ID や IP は公開されません。
+  enable_stats_page: 公開プレイヤー統計ページを有効化 (/stats)
+  enable_stats_page_hint: 現在のセーブの Player/*.ttp ファイルから /stats と /api/stats を配信します。
+  stats_helper_label: '統計ヘルパー MOD (AugerStats):'
+  installed_badge: インストール済み
+  not_installed_badge: 未インストール
+  remove_stats_helper: 統計ヘルパーを削除
+  remove_stats_helper_hint: サーバーの Mods フォルダから AugerStats を削除します（次回再起動時に反映）。
+  install_stats_helper: 統計ヘルパーをインストール
+  install_stats_helper_hint: /stats 用の追加統計（ゲームステージ、プレイ時間、生存日数、移動距離）を記録する軽量なサーバー専用 C# MOD（AugerStats）をインストールします。プレイヤーのダウンロードは不要です。
+  shared_mods_title: 共有 MOD 概要 — %{name}
+  shared_mods_desc: 有効な各 MOD を接続プレイヤーとどのように共有するかを選択します。既定ではローカル MOD はサーバーから直接ダウンロードされます。注：サードパーティ製 MOD の直接配信には作者の許可が必要です。
+  badge_client_req: クライアント必須
+  badge_server_only: サーバー専用
+  badge_hidden_builtin: 非表示 / 組み込み
+  server_download: サーバーからダウンロード
+  nexus_id_btn: Nexus ID
+modals:
+  select_files: 'ファイル選択 — %{mod_name} (Nexus #%{mod_id})'
+  new_server: 新規サーバーインスタンスを作成・インストール
+  manage_servers: サーバーインストールとインスタンス管理
+  delete_instance: サーバーインスタンスを削除
+  concurrent_launch: 同時サーバー起動の注意
+  restore_backup: サーバーバックアップを復元
+wizard:
+  title: 初期サーバー設定ウィザード
+  step1: 1. サーバー情報とアクセス
+  step2: 2. ワールドとマップ生成
+  step3: 3. 難易度とブラッドムーン
+  subtitle: 7 Days to Die 専用サーバーを起動する前に基本設定を確認してください。後からいつでも変更できます。
+  next_step: 次へ ->
+  prev_step: <- 戻る
+  save_and_start: 保存して起動
+  save_config: 設定を保存
+client:
+  nav:
+    home: ホーム
+    server_mods: サーバーMOD
+    my_mods: マイMOD
+    settings: 設定
+  sidebar:
+    server: サーバー
+    not_connected: 未接続
+    profile: プロファイル
+    not_set: 未設定
+  mod_status:
+    ready: 準備完了
+    in_library: ライブラリ済
+    update: 更新あり
+    missing: 不足
+    unavailable: 利用不可
+  mod_details:
+    no_description: 説明はありません。
+    server_version: サーバー版
+    your_version: ローカル版
+  home:
+    join_title: サーバーに参加
+    join_subtitle: サーバーアドレスを入力すると、Auger-Client がゲームを準備します。
+    server_address: サーバーアドレス
+    server_password: サーバーパスワード
+    server_password_hint: ゲーム参加時のパスワード
+    sync_mods: MOD 同期
+    sync_mods_count: MOD 同期 (%{count} 件取得)
+    enter_address_first: 先にサーバーの IP またはアドレスを入力してください
+    recent: '最近:'
+    join_footer_tip: アドレスが不明な場合は管理者やサーバーの Discord を確認してください。個人 MOD は安全に保持されます。
+    join_discord: サーバーの Discord に参加
+    no_mods_needed: このサーバーでは PC への MOD 導入は不要です
+    mods_ready: '%{required} 個中 %{ready} 個の MOD が準備完了'
+    view_all_mods: すべての MOD を表示
+    extra_mods_off: プレイ中は個人 MOD %{count} 個が一時オフになります（ライブラリに安全に保持）。
+    connect_nexus_below: 残り %{count} 個の MOD を取得するには下で Nexus Mods を接続してください。
+    download_nexus_below: 下のリストから残り %{count} 個の MOD を Nexus Mods でダウンロードしてください。
+    mods_need_admin: '%{count} 個の MOD は管理者の対応が必要です（下記参照）。'
+    check_again: 再確認
+    check_again_hint: PC 上の MOD 状態を再確認します
+    change_server: サーバー変更
+    eac_off: EAC オフ
+    eac_on: EAC オン
+    eac_off_hint: このサーバーは EasyAntiCheat オフが必要です。「プレイ」で自動的にその設定で起動します。
+    eac_on_hint: このサーバーは EasyAntiCheat オンで動作しています。
+    play_short: プレイ
+    game_not_found: この PC で 7 Days to Die が見つかりませんでした。
+    choose_game_folder: ゲームフォルダを選択
+    play_launch: 'プレイ: 7 Days to Die を起動して参加'
+    play_eac_off_note: EasyAntiCheat をオフにしてゲームを起動し、自動接続します。
+    play_note: ゲームを起動して自動接続します。
+    recheck_server_hint: サーバーの MOD 変更を再確認
+    connect_nexus_title: Nexus Mods アカウントを接続
+    connect_nexus_desc: このサーバーは直接配布していないため、%{count} 個の MOD を Nexus Mods から取得します（無料アカウント可）。
+    nexus_step1: Nexus Mods API キーページを開いてサインインします。
+    open_api_key_page: API キーページを開く
+    nexus_step2_title: ページの一番下までスクロールしてください。
+    nexus_step2_desc: Personal API Key はページ最下部にあります。Copy（空なら先に Request an API key）をクリックしてください。
+    nexus_step3: ここに貼り付けて「接続」をクリックします。
+    tier_premium_title: 'Nexus プレミアム:'
+    tier_premium_desc: MOD が自動でダウンロード・導入されます。
+    tier_free_title: '無料アカウント:'
+    tier_free_desc: リスト同期後、各 MOD のダウンロードを押してページで 'Mod Manager Download' をクリックします。
+    free_nexus_title: Nexus Mods からダウンロード (%{count})
+    free_nexus_desc: 無料アカウントは 1 つずつ操作が必要です。下の「ダウンロード」を押し、開いたページで 'Mod Manager Download' を押してください。
+    open_again: もう一度開く
+    waiting_click: クリック待機中...
+    open_all: すべて開く (%{count})
+    open_all_hint: すべての MOD ページをブラウザで同時に開きます
+    have_premium_tip: Nexus プレミアムをお持ちですか？設定で連携すると自動ダウンロードできます。
+    cant_download_title: '%{count} 個の MOD を取得できません'
+    cant_download_desc: 'Nexus Mods に無く、サーバーも直接配布していません。管理者にお問い合わせください:'
+  server_mods:
+    title: サーバーMOD
+    subtitle: サーバーで使用中の全MODとPC上の同期状態。
+    empty_title: まだサーバーに接続されていません
+    empty_subtitle: ホームページでサーバーアドレスを入力し、MOD同期をクリックしてください。
+    go_home: ホームへ
+    mods_ready: 必須 MOD %{total} 個中 %{ready} 個準備完了
+    mods_ready_no_direct: '%{total} 個中 %{ready} 個準備完了 · このサーバーはファイルを直接配布していません'
+    play_now: 今すぐプレイ
+    choose_game_first: 先にホーム画面で 7 Days to Die フォルダを選択してください。
+    sync_now: 今すぐ同期
+    filter_all: すべて必須
+    filter_needs_action: 要対応
+    filter_ready: 準備完了
+    filter_server_only: サーバー専用
+    filter_server_only_hint: サーバー側のみで動作する MOD。ダウンロード不要です。
+    runs_server_only: サーバー専用で動作します。インストール不要です。
+    open_nexus_page: Nexus ページを開く
+    join_regular: 通常のゲームでそのまま参加できます。
+    everything_ready: すべて準備完了です
+    nothing_for_filter: 該当する MOD はありません
+    toggle_off_hint: この MOD を一時的にオフにします（ライブラリに残ります）
+    toggle_on_hint: この MOD をオンにします
+    download_first_hint: 先に MOD をダウンロードしてください
+    turn_on: 有効化
+    turn_on_hint: 既にダウンロード済みです。このサーバー向けに有効化します。
+    download_server_hint: ゲームサーバーからダウンロード
+    download_nexus_manual_hint: Nexus Mods を開きます。ページで 'Mod Manager Download' を押してください。
+    download_nexus_auto_hint: Nexus プレミアムアカウントで自動ダウンロードします
+    unavailable_hint: Nexus Mods に無く、サーバーも配布していません。
+  my_mods:
+    title: マイMOD
+    subtitle: UIやHUDなど自分で導入したMOD。いつでも有効/無効を切り替えられます。
+    profile_question: ゲームにどの MOD を読み込ませますか？
+    profile_now: '現在: %{profile}'
+    profile_server_named: サーバー MOD (%{name})
+    connect_first_hint: 先にホーム画面でサーバーに接続してください
+    only_my_mods: マイ MOD のみ
+    only_my_mods_hint: サーバー MOD をオフにして自分の MOD を有効にします
+    vanilla: MOD なし (バニラ)
+    vanilla_hint: 通常のゲームをプレイします。何も削除されません。
+    your_mods_count: あなたの MOD (%{count})
+    install_zip: + MOD を導入 (.zip)
+    install_zip_hint: .zip / .7z / .rar MOD をライブラリに導入して有効化
+    open_library: ライブラリを開く
+    open_library_hint: Auger-Client がダウンロードした全 MOD がここに保存されます
+    empty_title: 自分の MOD を追加
+    empty_subtitle: 「+ MOD を導入 (.zip)」から UI/HUD などの個人 MOD を追加できます。
+    kept_on_sync: 同期時も維持
+    local_only: ローカルのみ
+    toggle_off_hint: オフにする（ライブラリに残ります）
+    toggle_on_hint: オンにする（サーバー同期時も有効を維持）
+    confirm_delete: はい、削除します
+    delete_from_library: ライブラリから削除
+  settings:
+    title: 設定
+    subtitle: ゲームフォルダ、MODライブラリ、Nexusアカウント、言語設定。
+    folders_title: ゲームフォルダ
+    folders_desc: 通常は自動検出されます。特殊な場所にある場合のみ変更してください。
+    mods_folder: Mods フォルダ
+    game_folder: ゲームインストールフォルダ
+    game_not_found: 見つかりません。7 Days to Die のインストール先を選択してください。
+    nexus_title: Nexus Mods アカウント
+    nexus_desc: 任意。サーバーが直接配布しない場合や、プレミアム自動DLを使う場合に必要です。
+    api_key_label: Personal API Key
+    api_key_hint: Personal API Key を貼り付け
+    get_api_key: API キーを取得
+    scroll_bottom: （ページの一番下までスクロール）
+    nxm_links: Nexus ダウンロードリンク
+    nxm_handled_by_client: Auger-Client が処理
+    nxm_handled_by_other: 他のアプリが処理
+    use_auger_client: Auger-Client を使用
+    use_auger_client_hint: Nexus Mods の 'Mod Manager Download' (nxm://) を Auger-Client で受け取ります
+    nxm_claimed: Auger-Client が Nexus 'Mod Manager Download' を処理するようになりました。
+    restore_nxm: 前のアプリに戻す
+    restore_nxm_hint: '以前の nxm:// ハンドラを復元: %{prev}'
+    nxm_restored: 以前の MOD マネージャーが再び Nexus ダウンロードを処理します。
+    saved_servers: 保存済みサーバー
+    saved_servers_empty: 同期したサーバーがここに表示されます。
+    sync_server_hint: 接続してこのサーバーの MOD を同期
+    last_synced: '%{addr} · 最終同期 %{ts}'
+    removed_server: '''%{name}'' を保存済みサーバーから削除しました。'
+settings:
+  title: 設定
+  language:
+    section: 言語
+    label: 表示言語
+    description: Augerの表示言語を選択します。変更は即座に適用されます。
+web:
+  title: Auger コンパニオン MOD同期
+  online: オンライン
+  offline: オフライン
+  eac_off_required: EAC 無効が必要
+  eac_enabled: EAC 有効
+  password_protected: このサーバーはパスワードで保護されています。<strong>Auger-Client</strong> にパスワードを入力してMODを確認してください。
+  no_mods: 有効なカスタムMODはありません (バニラ)。
+  required_mods: 必要なクライアントMOD
+  direct_download: 直接ダウンロード (.zip)
+  sync_via_client: Auger-Client で同期
+  server_only_mods: サーバー専用MOD（ダウンロード不要）
+  game_port: ゲームポート
+  branch: ブランチ
+  default_welcome: このサーバーは 7 Days to Die のカスタムMODを使用しています。<strong>Auger-Client</strong> で自動導入できます。
+  dl_title: 参加に必要なMOD
+  dl_pill: ワンクリック同期アプリ
+  dl_desc: 参加にはカスタムMODが必要です。<strong>Auger-Client</strong> をダウンロードして必要なMODを自動インストールし、ゲームを起動してください。
+  dl_github: GitHub でダウンロード
+  dl_github_sub: 直接 ZIP &bull; Windows &amp; Linux
+  dl_nexus: Nexus Mods でダウンロード
+  dl_nexus_sub: Nexus Mods 公式ページ
+  player_stats: プレイヤー統計
+  join_discord: Discord に参加
+  server_admin: サーバー管理
+cli:
+  error_instance_not_found: '[エラー] サーバーインスタンス ''%{target}'' が見つかりません。'
+  status_header: Auger v%{version} — ステータス
+  status_folder: サーバーフォルダ
+  status_installed: インストール済み
+  status_running: '稼働中          '
+  status_branch: 'ブランチ        '
+  status_installed_build: '導入ビルド      '
+  status_remote_build: '最新ビルド      '
+  status_update_ready: '更新あり        '
+  status_auger_update: 'Auger 更新      '
+  val_yes: はい
+  val_no: いいえ
+  unknown: 不明
+  unreachable: 到達不可
+schema:
+  ServerName:
+    label: サーバー名
+    desc: 7 Days to Die サーバーブラウザに表示される公開名。
+  ServerDescription:
+    label: サーバー説明
+    desc: ブラウザでサーバーを確認するプレイヤーに表示される短い概要。
+  ServerWebsiteURL:
+    label: Web サイト / Discord URL
+    desc: コミュニティサイトまたは Discord 招待リンク（任意）。
+  ServerPassword:
+    label: サーバーパスワード
+    desc: 参加に必要なパスワード。空欄で公開サーバーになります。
+  ServerLoginConfirmationText:
+    label: ログイン確認メッセージ
+    desc: 設定すると、参加前にこのメッセージを含むルールダイアログが表示されます。
+  Region:
+    label: サーバー地域
+    desc: サーバーブラウザのフィルターに通知される地域。
+  Language:
+    label: 主な言語
+    desc: 'サーバーで使用される主な言語の英語名（例: English, Japanese）。'
+  ServerPort:
+    label: サーバーポート
+    desc: UDP ゲームポート（LAN 検出のため 26900-26905 または 27015-27020 推奨）。
+  ServerIP:
+    label: バインド IP アドレス（任意）
+    desc: バインドする特定のローカル IP（空欄ですべてのインターフェースを待機）。
+  ServerVisibility:
+    label: サーバー公開設定
+    desc: サーバーブラウザに公開表示するかどうかを制御します。
+  ServerDisabledNetworkProtocols:
+    label: 無効化するネットワークプロトコル
+    desc: 無効にするプロトコル（直接ポート転送時は SteamNetworking を無効化）。
+  ServerMaxWorldTransferSpeedKiBs:
+    label: 最大ワールド転送速度 (KiB/s)
+    desc: 新規クライアントへのワールド転送最大速度（KiB/s、最大約 1300）。
+  ServerMaxPlayerCount:
+    label: 最大プレイヤー数
+    desc: 同時接続できる最大プレイヤー数。
+  ServerReservedSlots:
+    label: 予約スロット数
+    desc: 最大プレイヤー数のうち、特定権限を持つプレイヤー専用のスロット数。
+  ServerReservedSlotsPermission:
+    label: 予約スロットの必要権限
+    desc: 上記の予約スロットを使用するために必要な権限レベル。
+  ServerAdminSlots:
+    label: 追加管理者スロット
+    desc: 最大プレイヤー数に達していても参加できる管理者の数。
+  ServerAdminSlotsPermission:
+    label: 管理者スロットの必要権限
+    desc: 上記の追加管理者スロットを使用するために必要な権限レベル。
+  ServerAllowCrossplay:
+    label: クロスプレイを許可
+    desc: クロスプレイを有効化します（EACEnabled=true、IgnoreEOSSanctions=false、8 枠以下が必要）。
+  ServerEACPeerToPeer:
+    label: EAC P2P 検証
+    desc: 接続中のクライアント間で EasyAntiCheat P2P 検証を有効にします。
+  GameWorld:
+    label: ゲームワールド / カスタムマップ
+    desc: Navezgane、ランダム生成 (RWG)、Pregen、または GeneratedWorlds / Data/Worlds のカスタムマップを選択します。
+  WorldGenSeed:
+    label: RWG ワールドシード
+    desc: GameWorld = RWG の場合に新しいワールドを生成するシード値。
+  WorldGenSize:
+    label: RWG マップサイズ (px)
+    desc: 'RWG ワールドのマップサイズ（公式対応: 6144、8192、10240）。'
+  GameName:
+    label: セーブデータ名
+    desc: 'セーブフォルダ名と装飾シード（使用可能: [A-Za-z0-9_-. ]）。'
+  GameMode:
+    label: ゲームモード
+    desc: 基本ゲームモード (GameModeSurvival)。
+  UserDataFolder:
+    label: UserData フォルダ（ワールド、セーブ、管理 XML）
+    desc: セーブ、生成ワールド、serveradmin.xml を保存するディレクトリ（既定はサーバーフォルダ）。
+  MaxChunkAge:
+    label: チャンク最大保持日数 (日)
+    desc: 未訪問・未保護チャンクがリセットされるまでのゲーム内日数（-1 で無効）。
+  SaveDataLimit:
+    label: セーブデータ上限 (MB)
+    desc: セーブごとの最大ディスク容量 (MB、-1 で無制限)。
+  SandboxCode:
+    label: サンドボックス難易度・ルールコード
+    desc: V3.4+ サンドボックス設定コード（新規ゲーム -> サンドボックスオプションからコピー）。既定 AAAJABJACJADJARFBNC = Adventurer。
+  GameDifficulty:
+    label: ゲーム難易度
+    desc: 全体の戦闘難易度（0=スカベンジャー〜5=インセイン）。
+  XPMultiplier:
+    label: 経験値倍率 (%)
+    desc: 経験値獲得倍率のパーセント（100 = 標準）。
+  DayNightLength:
+    label: 24時間サイクル (実時間・分)
+    desc: ゲーム内 24 時間あたりの現実時間（分、既定 60）。
+  DayLightLength:
+    label: ゲーム内の昼の長さ (時間)
+    desc: '1 日あたりの昼の時間（既定 18 時間: 04:00〜22:00、0 = 常夜、24 = 常昼）。'
+  DeathPenalty:
+    label: 死亡ペナルティ
+    desc: プレイヤー死亡時に適用されるペナルティ。
+  DropOnDeath:
+    label: 死亡時のドロップ
+    desc: プレイヤー死亡時にドロップするアイテムの範囲。
+  DropOnQuit:
+    label: 切断時のドロップ
+    desc: プレイヤーがログアウト時にドロップするアイテム。
+  BiomeProgression:
+    label: バイオーム進行ハザード
+    desc: 過酷なバイオームで生存するために進行バッジや装備が必要になります。
+  StormFreq:
+    label: バイオーム嵐の発生頻度 (%)
+    desc: 激しいバイオーム嵐の発生頻度（0 = 無効、100 = 既定）。
+  QuestProgressionDailyLimit:
+    label: 1日のトレーダークエスト上限
+    desc: ティア進行にカウントされる 1 日のトレーダークエスト上限（-1 = 無制限）。
+  JarRefund:
+    label: 空き瓶の回収率 (%)
+    desc: 飲用後に空きガラス瓶を回収できる確率（既定 60%）。
+  PlayerKillingMode:
+    label: PvP / プレイヤーキルモード
+    desc: フレンドリーファイアおよび PvP ダメージのルールを制御します。
+  PartySharedKillRange:
+    label: パーティ経験値共有範囲 (m)
+    desc: パーティメンバー間でキル経験値とクエスト進捗を共有する距離。
+  ShowFriendPlayerOnMap:
+    label: マップにフレンドを表示
+    desc: 味方プレイヤーをコンパスとマップに表示するかどうか。
+  PlayerSafeZoneLevel:
+    label: 新規プレイヤー安全地帯レベル
+    desc: このレベル以下のプレイヤーはスポーン時に敵の出ない安全地帯を作ります。
+  PlayerSafeZoneHours:
+    label: 安全地帯の持続時間 (時間)
+    desc: 新規プレイヤーの安全地帯が維持されるゲーム内時間（時間）。
+  BedrollDeadZoneSize:
+    label: 寝袋スポーン禁止半径
+    desc: 有効な寝袋の周囲でゾンビがスポーンしない範囲の半径。
+  BedrollExpiryTime:
+    label: 寝袋の有効期限 (現実日数)
+    desc: 所有者の最終オンライン後に寝袋が有効のままになる現実の日数。
+  AllowSpawnNearFriend:
+    label: フレンドの近くでスポーン許可
+    desc: 初参加の新規プレイヤーがフレンドの近くでスポーンできるかどうか。
+  AllowSpawnNearBackpack:
+    label: バックパック付近でのリスポーン許可
+    desc: 死亡後に落としたバックパックの近くでリスポーンできるかどうか。
+  CameraRestrictionMode:
+    label: カメラ制限モード
+    desc: 一人称・三人称視点のカメラ切り替えを制限します。
+  PersistentPlayerProfiles:
+    label: プレイヤープロファイルの永続化
+    desc: 有効にすると、プレイヤーは前回使用したプロフィールで参加する必要があります。
+  BuildCreate:
+    label: 建築 / クリエイトチートモード
+    desc: サーバー全体で Build/Create チートモードを有効にします。
+  CreativeMenuEnabled:
+    label: クリエイティブメニュー有効
+    desc: すべてのプレイヤーにゲーム内クリエイティブメニューへのアクセスを許可します。
+  TwitchServerPermission:
+    label: Twitch 連携の必要権限
+    desc: サーバーで Twitch 連携を使用するために必要な権限レベル。
+  TwitchBloodMoonAllowed:
+    label: ブラッドムーン中の Twitch 許可
+    desc: ブラッドムーンホード中に Twitch 連携アクションを許可するかどうか。
+  EnemySpawnMode:
+    label: 敵のスポーンを有効化
+    desc: ワールド全体のゾンビ敵スポーンを有効/無効にします。
+  EnemyDifficulty:
+    label: フェラル敵モード
+    desc: 通常ゾンビを通常状態とフェラル状態のどちらでスポーンさせるか。
+  ZombieFeralSense:
+    label: ゾンビフェラルセンス
+    desc: 昼、夜、または両方でゾンビの感知範囲を拡大します。
+  AISmellMode:
+    label: ゾンビの生肉嗅覚感度
+    desc: 生肉を持つプレイヤーをゾンビがどれだけ積極的に感知・追跡するか。
+  ZombieMove:
+    label: ゾンビの昼間移動速度
+    desc: 日中の通常ゾンビの移動速度。
+  ZombieMoveNight:
+    label: ゾンビの夜間移動速度
+    desc: 夜間の通常ゾンビの移動速度。
+  ZombieFeralMove:
+    label: フェラルゾンビ移動速度
+    desc: フェラルゾンビの移動速度。
+  ZombieBMMove:
+    label: ブラッドムーンゾンビ速度
+    desc: ブラッドムーンホード時のゾンビ移動速度。
+  BloodMoonFrequency:
+    label: ブラッドムーン頻度 (日)
+    desc: ブラッドムーンホードの間隔（ゲーム内日数、0 = 無効）。
+  BloodMoonRange:
+    label: ブラッドムーン揺らぎ幅 (日)
+    desc: BloodMoonFrequency に加算されるランダム日数幅（0 = 固定間隔）。
+  BloodMoonWarning:
+    label: ブラッドムーン警告時刻
+    desc: ブラッドムーン当日に日数表示が赤くなる時刻（-1 = 表示しない）。
+  BloodMoonEnemyCount:
+    label: ブラッドムーンのプレイヤー別ゾンビ数
+    desc: ブラッドムーン時のプレイヤー 1 人あたりの最大同時出現数（4 - 64）。
+  BlockDamagePlayer:
+    label: プレイヤーのブロックダメージ (%)
+    desc: プレイヤーのブロックへのダメージ倍率（100 = 標準）。
+  BlockDamageAI:
+    label: ゾンビのブロックダメージ (%)
+    desc: ゾンビのブロックへのダメージ倍率（100 = 標準）。
+  BlockDamageAIBM:
+    label: 血月ゾンビのブロックダメージ (%)
+    desc: ブラッドムーン中のゾンビのブロックダメージ倍率（100 = 標準）。
+  LootAbundance:
+    label: ルート品倍率 (%)
+    desc: 戦利品量のパーセント倍率（100 = 標準）。
+  LootRespawnDays:
+    label: ルート品リスポーン周期 (日)
+    desc: 漁ったコンテナが再補充されるまでの日数（-1 または 0 = 無効）。
+  AirDropFrequency:
+    label: 支援物資投下頻度 (日)
+    desc: 支援物資機が投下する間隔（ゲーム内日数、0 = 無効、既定 3）。
+  AirDropMarker:
+    label: マップに支援物資マーカー表示
+    desc: 投下された補給物資をマップとコンパスに表示します。
+  MaxSpawnedZombies:
+    label: 最大ゾンビ同時出現数 (全体)
+    desc: ワールド全体で同時に活動するゾンビの上限（80 超で CPU 負荷が大幅増加）。
+  MaxSpawnedAnimals:
+    label: 最大動物同時出現数 (全体)
+    desc: ワールド全体で同時に活動する野生動物の上限。
+  ServerMaxAllowedViewDistance:
+    label: 最大許可描画距離
+    desc: クライアントが要求できる最大描画距離（6 - 12）。
+  MaxQueuedMeshLayers:
+    label: 最大キューメッシュレイヤー数
+    desc: メッシュ生成中にキューに入れられるチャンクメッシュレイヤーの最大数。
+  MaxUncoveredMapChunksPerPlayer:
+    label: プレイヤーあたりの最大マップ探索チャンク
+    desc: プレイヤー 1 人あたりの最大探索済みチャンク数（既定 131072 = 32 km²）。
+  DynamicMeshEnabled:
+    label: ダイナミックメッシュ有効
+    desc: 遠距離ダイナミックメッシュ描画システムを有効にします。
+  DynamicMeshLandClaimOnly:
+    label: 領地内のみダイナミックメッシュ
+    desc: ダイナミックメッシュの更新をプレイヤーの領地内に制限します。
+  DynamicMeshLandClaimBuffer:
+    label: ダイナミックメッシュ領地バッファ
+    desc: ダイナミックメッシュ用の領地石チャンクバッファ半径。
+  DynamicMeshMaxItemCache:
+    label: ダイナミックメッシュ最大アイテムキャッシュ
+    desc: 同時に処理できるダイナミックメッシュアイテム数。
+  DynamicMeshMaxRegionCache:
+    label: ダイナミックメッシュ最大リージョンキャッシュ
+    desc: RAM に同時キャッシュするダイナミックメッシュリージョン数。
+  DynamicMeshDistance:
+    label: ダイナミックメッシュ描画距離 (m)
+    desc: ダイナミックメッシュが描画される最大距離（メートル、既定 1000）。
+  DynamicMeshUseImposters:
+    label: ダイナミックメッシュでインポスター使用
+    desc: ダイナミックメッシュと併用して遠距離 POI インポスターを使用します。
+  LandClaimCount:
+    label: プレイヤーあたりの最大領地石数
+    desc: プレイヤー 1 人あたり有効にできる領地石の最大数。
+  LandClaimSize:
+    label: 領地保護サイズ (ブロック)
+    desc: 1 つの領地石で保護される範囲（ブロック数）。
+  LandClaimDeadZone:
+    label: 領地石間の最小距離 (ブロック)
+    desc: 非同盟プレイヤーの領地石同士の最小距離（ブロック）。
+  LandClaimExpiryTime:
+    label: 領地の有効期限 (現実日数)
+    desc: 所有者がオフラインになってから領地保護が失効するまでの現実日数。
+  LandClaimDecayMode:
+    label: 領地減衰モード
+    desc: オフラインプレイヤーの領地保護が時間とともにどう減衰するかを制御します。
+  LandClaimOnlineDurabilityModifier:
+    label: オンライン時領地耐久倍率
+    desc: 所有者がオンライン時の保護ブロック硬度倍率（0 = 無限）。
+  LandClaimOfflineDurabilityModifier:
+    label: オフライン時領地耐久倍率
+    desc: 所有者がオフライン時の保護ブロック硬度倍率（0 = 無限）。
+  LandClaimOfflineDelay:
+    label: オフライン保護移行遅延 (分)
+    desc: ログアウト後に領地硬度がオンラインからオフラインに切り替わるまでの分数。
+  EACEnabled:
+    label: Easy Anti-Cheat (EAC)
+    desc: EasyAntiCheat を有効/無効にします。
+  IgnoreEOSSanctions:
+    label: EOS 制裁を無視
+    desc: プレイヤー参加時に Epic Online Services の制裁を無視します。
+  TelnetEnabled:
+    label: Telnet 管理を有効化
+    desc: Auger が安全なワールド保存停止やプレイヤーのキック/BAN 管理を行うために必要です。
+  TelnetPort:
+    label: Telnet ポート
+    desc: Telnet 管理用の TCP ポート。
+  TelnetPassword:
+    label: Telnet パスワード
+    desc: サーバーの Telnet ポート認証に必要なパスワード。
+  TelnetFailedLoginLimit:
+    label: Telnet ログイン失敗上限
+    desc: リモートクライアントがブロックされるまでのパスワード誤入力回数。
+  TelnetFailedLoginsBlocktime:
+    label: Telnet 失敗ブロック時間 (秒)
+    desc: Telnet ブルートフォースブロックが持続する秒数。
+  TerminalWindowEnabled:
+    label: ターミナルウィンドウ有効
+    desc: Windows で独立した Unity ターミナルを表示します（Auger 管理時は無効を推奨）。
+  WebDashboardEnabled:
+    label: Web ダッシュボードを有効化
+    desc: 組み込み Web ダッシュボードを有効/無効にします。
+  WebDashboardPort:
+    label: Web ダッシュボードポート
+    desc: 組み込み Web ダッシュボードのポート。
+  WebDashboardUrl:
+    label: Web ダッシュボード外部 URL
+    desc: '任意のリバースプロキシ外部 URL（例: https://panel.example.com:1234/）。'
+  EnableMapRendering:
+    label: マップタイル描画を有効化
+    desc: 探索中にマップタイル画像を生成します（Web ダッシュボードのマップ表示用）。
+  HideCommandExecutionLog:
+    label: コマンド実行ログの非表示
+    desc: 0 = すべて表示、1 = Telnet/Web から隠す、2 = クライアントからも隠す、3 = すべて非表示。
+  AdminFileName:
+    label: 管理者 XML ファイル名
+    desc: 'UserDataFolder/Saves 内の管理者 XML ファイル名（例: serveradmin.xml。v3.4+ では ../ を含む相対パス不可）。'

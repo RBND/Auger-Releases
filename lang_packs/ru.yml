@@ -1,0 +1,874 @@
+app:
+  subtitle: Менеджер сервера 7D2D
+  full_subtitle: Менеджер выделенного сервера 7 Days to Die
+  client_subtitle: Синхронизация модов 7 Days to Die
+  settings_btn: Настройки
+common:
+  browse_ellipsis: Обзор...
+  cancel: Отмена
+  change_ellipsis: Изменить...
+  clear: Очистить
+  connect: Подключить
+  continue: Продолжить
+  disabled: Отключён
+  download: Скачать
+  enabled: Включён
+  folder: Папка
+  free: Бесплатный
+  none: Нет
+  open: Открыть
+  premium: Премиум
+  reload: Перезагрузить
+  remove: Удалить
+  selecting: Выбор...
+  size: Размер
+  sync: Синхрониз.
+  update: Обновить
+  verify: Проверить
+  version: Версия
+cols:
+  name: НАЗВАНИЕ
+  size: РАЗМЕР
+  source: ИСТОЧНИК
+  status: СТАТУС
+  sync: СИНХР.
+  type: ТИП
+  version: ВЕРСИЯ
+status:
+  empty: ПУСТО
+  not_installed: НЕ УСТАНОВЛЕН
+  online: ОНЛАЙН
+  ready: ГОТОВ
+  starting: ЗАПУСК
+  stopping: ОСТАНОВКА
+  working: РАБОТАЕТ
+toast:
+  confirmed: ПОДТВЕРЖДЕНО
+  dismiss: Скрыть (%{secs}с)
+  error: ОШИБКА
+  info: ИНФО
+  notice: ВНИМАНИЕ
+banners:
+  release_notes: Список изменений
+  update_available: Доступен Auger v%{latest} (сейчас запущен v%{current}).
+  update_now: Обновить до v%{latest}
+nav:
+  header: НАВИГАЦИЯ
+  operations: Управление
+  players_access: Игроки и доступ
+  configuration: Конфигурация
+  mods: Моды
+  scheduler: Планировщик
+  companion: Компаньон
+sidebar:
+  badge_on: ВКЛ
+  badge_unsaved: НЕ СОХР.
+  server_header: СЕРВЕР
+  switch_instance: ПЕРЕКЛЮЧИТЬ ЭКЗЕМПЛЯР СЕРВЕРА
+  new_server_install: + Новая установка сервера...
+  manage_servers_menu: Управление серверами (%{count})...
+  new_server_btn: + Новый сервер
+  new_server_hint: Создать и установить новый изолированный сервер с авто-портами
+  manage_btn: Серверы (%{count})
+  manage_hint: Просмотр, переименование, импорт, сканирование или удаление серверов
+  restart_auger: Перезапустить Auger
+  restart_auger_hint: Перезапустить Auger без остановки запущенных серверов 7 Days to Die
+  edit_admin_xml: Редактировать Admin XML
+  edit_admin_xml_hint: Открыть serveradmin.xml в текстовом редакторе по умолчанию
+  edit_config_xml: Редактировать Config XML
+  edit_config_xml_hint: Открыть serverconfig.auger.xml в текстовом редакторе по умолчанию
+  open_server_folder: Открыть папку сервера
+  open_server_folder_hint: Открыть папку активного сервера в проводнике
+  quick_tools: БЫСТРЫЕ ИНСТРУМЕНТЫ
+ops:
+  checking: Проверка...
+  not_installed_dash: '- Не установлен'
+  onboarding_desc: Выберите версию 7 Days to Die ниже и нажмите «Установить» для автоматической загрузки сервера и инструментов.
+  server_version: 'Версия сервера:'
+  check_updates: Проверить обновления
+  install_1click: Установить сервер 7DTD и инструменты (в 1 клик)
+  install_branch: Установить сервер 7DTD (%{branch}) и инструменты
+  hide_install_details: Скрыть папку установки и детали сборки [-]
+  show_install_details: Папка установки и детали сборки [+]
+  folder_line: 'Папка: %{path}'
+  install_folder: 'Папка установки:'
+  downloader_target_build: 'Загрузчик: %{tool}  •  Целевая сборка Steam: %{build}'
+  update_available_badge: ДОСТУПНО ОБНОВЛЕНИЕ
+  stop_server: Остановить сервер
+  restart: Перезапуск
+  start_server: Запустить сервер
+  version_files_hide: Версия и файлы [-]
+  version_files_show: Версия и файлы [+]
+  update_server_show: Обновить сервер [+]
+  setup_wizard: Мастер настройки
+  udp_port: 'Порт UDP:'
+  players_label: 'Игроки:'
+  players_online: '%{count} онлайн'
+  world_label: 'Мир:'
+  world_missing: '%{name} (отсутствует)'
+  mods_label: 'Моды:'
+  mods_conflict: '%{active}/%{total} актив. (конфликт EAC)'
+  mods_active: '%{active}/%{total} актив. (%{eac})'
+  process_label: 'Процесс:'
+  drawer_title: ВЕРСИЯ СЕРВЕРА, ОБНОВЛЕНИЯ И ФАЙЛЫ
+  drawer_meta: 'Загрузчик: %{tool}  •  Установлена: %{inst}  •  В Steam: %{rem}'
+  version_branch: 'Версия / ветка:'
+  verify_files: Проверить файлы
+  verify_files_hint: Запустить проверку SteamCMD / DepotDownloader для восстановления файлов
+  overwrite_with: Перезаписать (%{branch})
+  update_to_build: Обновить до %{build}
+  reinstall_update: Переустановить / Обновить
+  console_header: ЖИВАЯ КОНСОЛЬ СЕРВЕРА И ЖУРНАЛ АКТИВНОСТИ
+  clear_log: Очистить
+  hide_polling: Скрыть опросы
+  hide_polling_hint: Скрывать периодические строки lp, mem, augerstats, gettime и подключения Telnet
+  quick_telnet: 'Быстрый Telnet:'
+  telnet_console: 'Консоль Telnet:'
+  telnet_hint: Введите команду консоли 7DTD (напр. say "Рестарт через 5 мин", saveworld, kick ...)
+  send_command: Отправить
+players:
+  live_header: ИГРОКИ ОНЛАЙН (%{count})
+  offline_note: (Сервер не запущен — запустите для живого управления)
+  refresh_now: Обновить
+  reason_label: 'Причина кика / бана:'
+  ban_duration: 'Срок бана:'
+  col_id: ID
+  col_name: ИМЯ ИГРОКА
+  col_platform: ID ПЛАТФОРМЫ
+  col_ip_ping: IP / ПИНГ
+  col_lvl_hp: УР. / HP
+  col_perm: УРОВЕНЬ ДОСТУПА
+  col_actions: ДЕЙСТВИЯ
+  none_connected: Сейчас нет подключённых игроков.
+  kick: Кик
+  ban: Бан
+  xml_header: ПОСТОЯННЫЙ КОНТРОЛЬ ДОСТУПА (serveradmin.xml)
+  file_line: 'Файл: %{path}'
+  save_xml: Сохранить serveradmin.xml
+  tab_admins: Админы и модераторы (%{count})
+  tab_whitelist: Белый список (%{count})
+  tab_blacklist: Заблокированные (%{count})
+  tab_commands: Права на команды (%{count})
+  unit:
+    minutes: минут
+    hours: часов
+    days: дней
+    weeks: недель
+    months: месяцев
+    years: лет
+  userid_hint: ID пользователя (напр. 76561198...)
+  display_name_hint: Отображаемое имя
+  level_n: Уровень %{lvl}
+  add_admin: Добавить админа
+  col_platform_short: ПЛАТФОРМА
+  col_userid: ID ПОЛЬЗОВАТЕЛЯ
+  col_action: ДЕЙСТВИЕ
+config:
+  filter: 'Фильтр:'
+  search_hint: Поиск настроек...
+  save: Сохранить конфиг
+  open_xml: Открыть XML
+  import_export: Импорт / Экспорт  v
+  export_backup: Экспорт резервной копии (.zip)...
+  export_backup_hint: Сохранить serverconfig.auger.xml, serveradmin.xml и список модов
+  restore_backup: Восстановить из копии (.zip)...
+  restore_backup_hint: Восстановить конфигурацию, права и моды из архива Auger
+  import_raw_xml: Импорт обычного XML...
+  import_raw_xml_hint: Импортировать сторонний serverconfig.xml с диска
+  reset_defaults: Сброс по умолчанию
+  categories: КАТЕГОРИИ
+  cat:
+    identity: Имя сервера и регион
+    networking: Сеть и слоты
+    world: Мир и сохранения
+    gameplay: Геймплей, песочница и выживание
+    zombies: Зомби, кровавая луна и лут
+    sandbox: Параметры песочницы (V3.4+)
+    performance: Производительность и сетка
+    land_claim: Клейм земли и античит
+    admin: Telnet, веб-панель и админка
+  import_map: + Импорт карты...
+  import_zip: Из .zip-архива...
+  import_zip_hint: Распаковать скачанный .zip с картой прямо в GeneratedWorlds
+  import_folder: Из папки карты...
+  import_folder_hint: Скопировать распакованную папку карты (с map_info.xml) в GeneratedWorlds
+  open_worlds_folder: Открыть папку GeneratedWorlds
+  open_worlds_folder_hint: Открыть каталог GeneratedWorlds сервера в проводнике
+  rescan_worlds: Пересканировать миры на диске
+  sandbox_custom: Пользовательский
+  sandbox_summary: V3.4+ · %{preset} · %{count} изм.
+  sandbox_inspect: Просмотр
+  sandbox_hide: Скрыть
+  sandbox_preset: 'Пресет:'
+  sandbox_reset: Сбросить настройки песочницы
+  sandbox_all: Все (%{count})
+  sandbox_modified: Изменено (%{count})
+  sandbox_cat:
+    general: Общие
+    entities: Сущности
+    world: Мир
+    resources: Ресурсы
+    crafting: Крафт
+    tasks: Задания
+    traders: Торговцы
+    misc: Разное
+mods:
+  tab_installed: Установлено (%{active}/%{total})
+  tab_nexus: Nexus Mods
+  tab_catalog: Каталог и URL
+  folders_menu: Папки  v
+  open_global_library: Открыть общую библиотеку модов
+  open_server_folder: Открыть папку Mods сервера
+  rescan_folders: Пересканировать папки
+  rescan_folders_hint: Пересканировать библиотеку модов и папку Mods сервера
+  compat_warning_badge: СОВМЕСТИМОСТЬ
+  disable_eac_fix: Откл. EAC и кроссплей (исправить)
+  server_online_badge: СЕРВЕР ЗАПУЩЕН
+  staged_restart_msg: Изменения модов подготовлены. Перезапустите сервер для загрузки обновлённой папки Mods.
+  startup_load_note: 7 Days to Die загружает моды при старте. Остановите сервер перед отключением DLL-модов или перезапустите после установки.
+  restart_to_apply: Перезапустить для применения модов
+  filter_all: Все
+  filter_updates: Обновления
+  filter_needs_client: Нужны игрокам
+  add_mods_menu: + Добавить моды  v
+  import_archive: Импорт архива (.zip / .7z / .rar)...
+  import_folder: Импорт распакованной папки...
+  import_folder_hint: Папка с ModInfo.xml (или несколькими модами)
+  import_client: Импорт из моего клиента 7DTD
+  browse_nexus: Обзор Nexus Mods
+  curated_catalog_url: Каталог / установка по URL
+  install_zip: Установить .zip
+  install_zip_hint: Выбрать архивы .zip / .7z / .rar для установки
+  compat:
+    builtin: Встроенный
+    builtin_desc: Официальный встроенный мод Fun Pimps. Совместим с EAC и кроссплеем.
+    xml: XML
+    xml_desc: XML-модлет. Работает только на сервере; игрокам не нужен.
+    assets: Ресурсы
+    assets_desc: Пользовательские ресурсы. Игроки тоже должны установить.
+    dll: C# DLL
+    dll_desc: Код C# / Harmony. Игроки должны установить, EAC и кроссплей должны быть отключены.
+  col_on_name: ВКЛ  НАЗВАНИЕ
+  by_author: от %{author}
+  showing_footer: Показано %{shown} из %{total} модов  ·  нажмите на строку для подробностей
+  check_updates_hint: Проверить наличие новых версий отслеживаемых модов на Nexus Mods
+  bundle_players: Собрать пакет для игроков
+  bundle_players_hint: Создать единый .zip-архив включённых клиентских модов для отправки игрокам
+  bundle_players_disabled: Нет включённых клиентских модов для сборки
+  search_hint: Поиск по названию, папке, автору...
+  sort_label: Сортировка
+  sort_name: По имени
+  sort_enabled: Сначала включённые
+  sort_type: По типу
+  sort_source: По источнику
+  bulk_menu: Массово v
+  enable_all_shown: Включить все показанные (%{count})
+  disable_all_shown: Отключить все показанные (%{count})
+  disable_all_hint: Остановите сервер перед отключением DLL-модов
+scheduler:
+  title: Планировщик команд и перезапусков
+  subtitle: Автоматизируйте объявления в чат, команды RCON и плавные перезапуски с обратным отсчётом.
+  new_btn: + Новая задача
+  preset_chat_btn: + Сообщение раз в 30м
+  preset_restart_btn: + Рестарт в 4:00
+  timezone: 'Часовой пояс планировщика:'
+  current_time: 'Текущее время: %{time}'
+  empty_msg: Запланированных задач пока нет. Нажмите '+ Ежедневный рестарт в 4:00', '+ Сообщение в чат каждые 30м' или '+ Новая задача' выше.
+companion:
+  title: Синхронизация Companion и настройки подключения
+  listening_port: СЛУШАЕТ :%{port}
+  active_dl_unlim: 'Активные загрузки: %{active}'
+  active_dl_capped: 'Активные загрузки: %{active}/%{max}'
+  desc: Управляет тем, как игроки с Auger-Client подключаются к этому серверу и скачивают моды.
+  enable_api: Разрешить API синхронизации Auger-Client (даже если веб-страницы выкл.)
+  enable_api_hint: Сохраняет /api/v1/servers, манифесты и загрузку модов для Auger-Client.
+  tcp_port: 'Порт TCP:'
+  apply_port: Применить
+  public_mod_list: Разрешить публичный список модов даже при наличии ServerPassword
+  public_mod_list_hint: Если выключено, Auger-Client запрашивает пароль сервера перед показом и загрузкой модов.
+  allow_direct_dl: Разрешить игрокам скачивать моды напрямую с этого сервера
+  allow_direct_dl_hint: Если выключено, Auger-Client использует Nexus API ключ игроков для загрузки с Nexus Mods.
+  bandwidth_limit: 'Общий лимит скорости отдачи:'
+  unlimited: Без ограничений
+  mbps_total_cap: (общий лимит %{mbps} Мбит/с)
+  max_concurrent: 'Макс. одновременных загрузок модов:'
+  max_concurrent_hint: Максимум архивов модов, отдаваемых одновременно (0 = без ограничений). Лишние запросы встают в очередь.
+  concurrent_unlimited_note: (Без ограничения одновременных передач)
+  concurrent_queued_note: (Лишние запросы автоматически ждут в очереди, чтобы не мешать пакетам игрового сервера)
+  web_landing_title: Веб-страница для браузера (http://<server_ip>:%{port}/)
+  open_web_admin: Открыть веб-админку
+  open_web_page: Открыть веб-страницу
+  web_landing_desc: Настройте, отображается ли веб-страница при открытии порта Companion в браузере и что на ней показано.
+  enable_web_landing: Включить веб-страницу в браузере (GET /)
+  enable_web_landing_hint: Если снято, браузеры получат 404 на /, но API для Auger-Client продолжит работать.
+  enable_web_admin: Включить веб-консоль администратора (/admin)
+  enable_web_admin_hint: Позволяет вход администратора сервера (требуется TelnetPassword или пароль админа Companion). Работает даже без главной страницы.
+  show_admin_link: Показывать ссылку «Админ сервера» на публичной странице (/)
+  welcome_msg: 'Приветственное сообщение:'
+  welcome_msg_hint: Необязательное сообщение-баннер для игроков на веб-странице...
+  discord_url: 'Ссылка-приглашение Discord:'
+  discord_url_hint: Необязательно, напр. https://discord.gg/yourserver
+  what_serves: 'Что отображается на веб-странице:'
+  show_client_dl_btn: Показывать кнопку «Скачать приложение Auger-Client»
+  show_mods_list: Показывать список активных модов и ссылки на Nexus Mods
+  allow_web_direct_links: Разрешить прямые ссылки на .zip для модов не с Nexus
+  stats_title: Публичная страница статистики игроков (/stats)
+  open_stats_page: Открыть статистику
+  stats_desc: 'Показывает игроков онлайн и всех, кто играл в текущем сохранении: уровень, убийства, смерти, очки и т. д. Отображаются только имена — без Steam/EOS ID и IP.'
+  enable_stats_page: Включить публичную страницу статистики (/stats)
+  enable_stats_page_hint: Отдаёт /stats и /api/stats из файлов Player/*.ttp текущего сохранения.
+  stats_helper_label: 'Мод-помощник статистики (AugerStats):'
+  installed_badge: Установлен
+  not_installed_badge: Не установлен
+  remove_stats_helper: Удалить помощник статистики
+  remove_stats_helper_hint: Удаляет AugerStats из папки Mods сервера (вступит в силу после перезапуска).
+  install_stats_helper: Установить помощник статистики
+  install_stats_helper_hint: Устанавливает лёгкий серверный C#-мод (AugerStats), записывающий доп. статистику (стадия игры, время игры, дни выживания, пройденное расстояние) для /stats. Игрокам скачивать не нужно.
+  shared_mods_title: Обзор общих модов — %{name}
+  shared_mods_desc: 'Выберите способ раздачи каждого включённого мода игрокам. Локальные моды по умолчанию скачиваются напрямую с вашего сервера. Примечание: прямая раздача сторонних модов требует разрешения их авторов.'
+  badge_client_req: НУЖЕН КЛИЕНТУ
+  badge_server_only: ТОЛЬКО СЕРВЕР
+  badge_hidden_builtin: СКРЫТ / ВСТРОЕН
+  server_download: Загрузка с сервера
+  nexus_id_btn: Nexus ID
+modals:
+  select_files: 'Выбор файлов — %{mod_name} (Nexus #%{mod_id})'
+  new_server: Создать и установить новый экземпляр сервера
+  manage_servers: Управление установками и экземплярами серверов
+  delete_instance: Удалить экземпляр сервера
+  concurrent_launch: Уведомление о параллельном запуске
+  restore_backup: Восстановить резервную копию
+wizard:
+  title: МАСТЕР ПЕРВОНАЧАЛЬНОЙ НАСТРОЙКИ СЕРВЕРА
+  step1: 1. ИМЯ И ДОСТУП
+  step2: 2. МИР И КАРТА
+  step3: 3. СЛОЖНОСТЬ И КРОВАВАЯ ЛУНА
+  subtitle: Проверьте основные параметры перед запуском выделенного сервера 7 Days to Die. Их можно изменить позже.
+  next_step: Далее ->
+  prev_step: <- Назад
+  save_and_start: Сохранить и запустить
+  save_config: Сохранить конфиг
+client:
+  nav:
+    home: Главная
+    server_mods: Моды сервера
+    my_mods: Мои моды
+    settings: Настройки
+  sidebar:
+    server: Сервер
+    not_connected: Не подключён
+    profile: Профиль
+    not_set: Не задан
+  mod_status:
+    ready: Готов
+    in_library: В библиотеке
+    update: Обновить
+    missing: Отсутствует
+    unavailable: Недоступен
+  mod_details:
+    no_description: Описание отсутствует.
+    server_version: Версия сервера
+    your_version: Ваша версия
+  home:
+    join_title: Подключиться к серверу
+    join_subtitle: Введите адрес сервера, и Auger-Client подготовит игру.
+    server_address: Адрес сервера
+    server_password: Пароль сервера
+    server_password_hint: Пароль для входа в игру
+    sync_mods: Синхронизировать моды
+    sync_mods_count: Синхронизировать (скачать %{count})
+    enter_address_first: Сначала введите IP или адрес сервера
+    recent: 'Недавние:'
+    join_footer_tip: Не знаете адрес? Спросите у администратора или в Discord сервера. Ваши собственные моды останутся в безопасности.
+    join_discord: Открыть Discord сервера
+    no_mods_needed: Этому серверу не требуются моды на вашем ПК
+    mods_ready: Готово %{ready} из %{required} модов
+    view_all_mods: Все моды
+    extra_mods_off: '%{count} ваших модов будут временно отключены на время игры здесь.'
+    connect_nexus_below: Подключите Nexus Mods ниже для загрузки %{count} мод(ов).
+    download_nexus_below: Скачайте оставшиеся %{count} мод(ов) с Nexus Mods ниже.
+    mods_need_admin: Для %{count} мод(ов) требуется помощь администратора (см. ниже).
+    check_again: Проверить снова
+    check_again_hint: Повторно проверить установленные моды
+    change_server: Сменить сервер
+    eac_off: EAC выкл.
+    eac_on: EAC вкл.
+    eac_off_hint: Этому серверу требуется отключённый EasyAntiCheat. Кнопка «Играть» запустит игру правильно.
+    eac_on_hint: На этом сервере включён EasyAntiCheat.
+    play_short: Играть
+    game_not_found: Не удалось найти 7 Days to Die на этом ПК.
+    choose_game_folder: Выбрать папку игры
+    play_launch: 'Играть: запустить 7 Days to Die и подключиться'
+    play_eac_off_note: Запускает игру без EasyAntiCheat и автоматически подключает к серверу.
+    play_note: Запускает игру и автоматически подключает к серверу.
+    recheck_server_hint: Проверить изменения модов на сервере
+    connect_nexus_title: Подключите аккаунт Nexus Mods
+    connect_nexus_desc: Этот сервер не раздаёт файлы напрямую, поэтому %{count} мод(ов) нужно скачать с Nexus Mods (подойдёт бесплатный аккаунт).
+    nexus_step1: Откройте страницу API-ключа Nexus Mods и войдите (или создайте бесплатный аккаунт).
+    open_api_key_page: Открыть страницу API-ключа
+    nexus_step2_title: Прокрутите страницу в самый низ.
+    nexus_step2_desc: Ваш Personal API Key находится в самом последнем поле. Нажмите Copy (или Request an API key).
+    nexus_step3: Вставьте ключ сюда и нажмите «Подключить».
+    tier_premium_title: 'Nexus Премиум:'
+    tier_premium_desc: моды скачиваются и устанавливаются автоматически.
+    tier_free_title: 'Бесплатный аккаунт:'
+    tier_free_desc: список синхронизируется, вы нажимаете «Скачать», затем 'Mod Manager Download' в браузере.
+    free_nexus_title: Скачайте с Nexus Mods (%{count})
+    free_nexus_desc: 'Для бесплатных аккаунтов: нажмите «Скачать», затем нажмите ''Mod Manager Download'' на открывшейся странице.'
+    open_again: Открыть снова
+    waiting_click: Ожидание клика...
+    open_all: Открыть все %{count}
+    open_all_hint: Открыть страницы всех модов в браузере сразу
+    have_premium_tip: Есть Nexus Премиум? Привяжите аккаунт в настройках для автозагрузки.
+    cant_download_title: Не удалось скачать %{count} мод(ов)
+    cant_download_desc: 'Этих модов нет на Nexus Mods, а сервер не раздаёт файлы. Уточните у администратора:'
+  server_mods:
+    title: Моды сервера
+    subtitle: Все моды сервера и их состояние на вашем ПК.
+    empty_title: Вы ещё не подключены к серверу
+    empty_subtitle: Введите адрес сервера на главной странице и нажмите Синхронизировать.
+    go_home: На главную
+    mods_ready: Готово %{ready} из %{total} требуемых модов
+    mods_ready_no_direct: Готово %{ready} из %{total} · этот сервер не раздаёт файлы напрямую
+    play_now: Играть сейчас
+    choose_game_first: Сначала выберите папку 7 Days to Die на главной странице.
+    sync_now: Синхронизировать
+    filter_all: Все нужные
+    filter_needs_action: Требуют действий
+    filter_ready: Готово
+    filter_server_only: Только на сервере
+    filter_server_only_hint: Моды, работающие только на сервере. Скачивать не нужно.
+    runs_server_only: Работает только на сервере. Установка не требуется.
+    open_nexus_page: Открыть на Nexus
+    join_regular: Вы можете зайти с обычной версией игры.
+    everything_ready: Всё готово
+    nothing_for_filter: Нет модов для этого фильтра
+    toggle_off_hint: Временно отключить этот мод (останется в библиотеке)
+    toggle_on_hint: Включить этот мод
+    download_first_hint: Сначала скачайте мод
+    turn_on: Включить
+    turn_on_hint: Мод уже скачан. Включить его для этого сервера.
+    download_server_hint: Скачать с игрового сервера
+    download_nexus_manual_hint: Открывает страницу на Nexus Mods. Нажмите там 'Mod Manager Download'.
+    download_nexus_auto_hint: Скачивается автоматически с аккаунтом Nexus Премиум
+    unavailable_hint: Нет на Nexus Mods и сервер не раздаёт файл. Спросите у админа.
+  my_mods:
+    title: Мои моды
+    subtitle: Моды, установленные вами вручную (например, HUD). Они хранятся в вашей библиотеке.
+    profile_question: Какие моды должна загружать игра?
+    profile_now: 'Сейчас: %{profile}'
+    profile_server_named: Моды сервера (%{name})
+    connect_first_hint: Сначала подключитесь к серверу на главной странице
+    only_my_mods: Только мои моды
+    only_my_mods_hint: Отключить моды сервера и включить ваши собственные
+    vanilla: Без модов (ваниль)
+    vanilla_hint: Играть в обычную игру. Ничего не удаляется.
+    your_mods_count: Ваши моды (%{count})
+    install_zip: + Установить мод (.zip)
+    install_zip_hint: Установить .zip / .7z / .rar мод в библиотеку и включить его
+    open_library: Открыть папку библиотеки
+    open_library_hint: Здесь хранятся все моды, скачанные Auger-Client
+    empty_title: Добавьте свои моды
+    empty_subtitle: Нажмите «+ Установить мод (.zip)», чтобы добавить скачанный вручную мод (например, HUD).
+    kept_on_sync: Остаётся при синхр.
+    local_only: Только локально
+    toggle_off_hint: Отключить (останется в библиотеке)
+    toggle_on_hint: Включить (и оставлять включённым при синхронизации)
+    confirm_delete: Да, удалить
+    delete_from_library: Удалить из библиотеки
+  settings:
+    title: Настройки
+    subtitle: Папка игры, библиотека модов, аккаунт Nexus и язык интерфейса.
+    folders_title: Папки игры
+    folders_desc: Обычно определяются автоматически. Меняйте только при нестандартном пути.
+    mods_folder: Папка Mods
+    game_folder: Папка с игрой
+    game_not_found: Не найдено. Укажите папку установки 7 Days to Die.
+    nexus_title: Аккаунт Nexus Mods
+    nexus_desc: Необязательно. Нужен, если сервер не раздаёт моды напрямую, или для автозагрузки с Премиум.
+    api_key_label: Личный API-ключ
+    api_key_hint: Вставьте ваш Personal API Key
+    get_api_key: Получить API-ключ
+    scroll_bottom: (прокрутите страницу в самый низ)
+    nxm_links: Ссылки загрузки Nexus
+    nxm_handled_by_client: Обрабатывается Auger-Client
+    nxm_handled_by_other: Обрабатывается другим приложением
+    use_auger_client: Использовать Auger-Client
+    use_auger_client_hint: Позволяет Auger-Client перехватывать 'Mod Manager Download' (nxm://)
+    nxm_claimed: Теперь Auger-Client обрабатывает ссылки Nexus 'Mod Manager Download'.
+    restore_nxm: Вернуть предыдущему приложению
+    restore_nxm_hint: 'Восстановить предыдущий обработчик nxm://: %{prev}'
+    nxm_restored: Ваш прежний менеджер модов снова обрабатывает загрузки Nexus.
+    saved_servers: Сохранённые серверы
+    saved_servers_empty: Здесь появятся серверы, с которыми вы синхронизировались.
+    sync_server_hint: Подключиться и синхронизировать моды сервера
+    last_synced: '%{addr} · синхр. %{ts}'
+    removed_server: Сервер '%{name}' удалён из сохранённых.
+settings:
+  title: Настройки
+  language:
+    section: Язык
+    label: Язык интерфейса
+    description: Выберите язык Auger. Изменения применяются мгновенно.
+web:
+  title: Auger — Синхронизация модов
+  online: ОНЛАЙН
+  offline: ОФФЛАЙН
+  eac_off_required: Требуется откл. EAC
+  eac_enabled: EAC включён
+  password_protected: Этот сервер защищён паролем. Введите пароль в <strong>Auger-Client</strong> для просмотра и загрузки модов.
+  no_mods: Активные пользовательские моды отсутствуют (Vanilla).
+  required_mods: Необходимые моды клиента
+  direct_download: Прямая загрузка (.zip)
+  sync_via_client: Синхронизация через Auger-Client
+  server_only_mods: Только на сервере (скачивание не требуется)
+  game_port: Порт игры
+  branch: Ветка
+  default_welcome: На этом сервере используются пользовательские моды 7 Days to Die. Установите их автоматически с помощью <strong>Auger-Client</strong>.
+  dl_title: Моды, необходимые для входа
+  dl_pill: СИНХРОНИЗАЦИЯ В 1 КЛИК
+  dl_desc: Для входа на этот сервер требуются моды. Скачайте <strong>Auger-Client</strong> для автоматической установки всех модов и запуска игры.
+  dl_github: Скачать с GitHub
+  dl_github_sub: Прямой ZIP &bull; Windows &amp; Linux
+  dl_nexus: Скачать на Nexus Mods
+  dl_nexus_sub: Официальная страница Nexus Mods
+  player_stats: Статистика игроков
+  join_discord: Наш Discord
+  server_admin: Админ-панель
+cli:
+  error_instance_not_found: '[ОШИБКА] Экземпляр сервера ''%{target}'' не найден.'
+  status_header: Auger v%{version} — Статус
+  status_folder: 'Папка сервера    '
+  status_installed: 'Установлен       '
+  status_running: 'Запущен          '
+  status_branch: 'Активная ветка   '
+  status_installed_build: 'Устан. сборка    '
+  status_remote_build: 'Удалённая сборка '
+  status_update_ready: 'Доступно обновл. '
+  status_auger_update: 'Обновление Auger '
+  val_yes: да
+  val_no: нет
+  unknown: неизвестно
+  unreachable: недоступно
+schema:
+  ServerName:
+    label: Название сервера
+    desc: Публичное имя в списке серверов 7 Days to Die.
+  ServerDescription:
+    label: Описание сервера
+    desc: Краткое описание сервера в браузере серверов.
+  ServerWebsiteURL:
+    label: Сайт / Discord URL
+    desc: Необязательная ссылка на сайт сообщества или Discord.
+  ServerPassword:
+    label: Пароль сервера
+    desc: Пароль для входа на сервер. Оставьте пустым для открытого сервера.
+  ServerLoginConfirmationText:
+    label: Текст подтверждения входа
+    desc: Если задано, игроки увидят окно с этим текстом перед входом.
+  Region:
+    label: Регион сервера
+    desc: Географический регион, отображаемый в фильтре браузера серверов.
+  Language:
+    label: Основной язык
+    desc: Название основного языка сервера на английском (напр. English, Russian).
+  ServerPort:
+    label: Порт сервера
+    desc: UDP-порт игры (рекомендуется 26900-26905 или 27015-27020 для LAN).
+  ServerIP:
+    label: IP-адрес привязки (необяз.)
+    desc: Конкретный локальный IP-адрес (пусто — слушать все интерфейсы).
+  ServerVisibility:
+    label: Видимость сервера
+    desc: Определяет, отображается ли сервер в публичном списке.
+  ServerDisabledNetworkProtocols:
+    label: Отключённые сетевые протоколы
+    desc: Отключаемые сетевые протоколы (при прямом пробросе портов отключите SteamNetworking).
+  ServerMaxWorldTransferSpeedKiBs:
+    label: Макс. скорость передачи мира (KiB/s)
+    desc: Макс. скорость передачи мира новым клиентам в КиБ/с (макс. ~1300).
+  ServerMaxPlayerCount:
+    label: Максимум игроков
+    desc: Максимальное число одновременно подключённых игроков.
+  ServerReservedSlots:
+    label: Резервные слоты
+    desc: Сколько слотов из MaxPlayers доступны только игрокам с нужным уровнем прав.
+  ServerReservedSlotsPermission:
+    label: Права на резервные слоты
+    desc: Требуемый уровень прав для использования резервных слотов.
+  ServerAdminSlots:
+    label: Доп. слоты для админов
+    desc: Сколько админов могут зайти, даже если сервер заполнен.
+  ServerAdminSlotsPermission:
+    label: Права на слоты админов
+    desc: Требуемый уровень прав для использования слотов админов.
+  ServerAllowCrossplay:
+    label: Разрешить кроссплей
+    desc: Включает кроссплей (требуется EACEnabled=true, IgnoreEOSSanctions=false и <=8 слотов).
+  ServerEACPeerToPeer:
+    label: EAC P2P проверка
+    desc: Включает P2P-проверку EasyAntiCheat между клиентами.
+  GameWorld:
+    label: Игровой мир / Своя карта
+    desc: Выберите Navezgane, генерацию (RWG), карту Pregen или свою карту из GeneratedWorlds / Data/Worlds.
+  WorldGenSeed:
+    label: Сид генерации (RWG)
+    desc: Сид для генерации нового мира при GameWorld = RWG.
+  WorldGenSize:
+    label: Размер карты RWG (px)
+    desc: 'Размер мира RWG (официально поддерживаются: 6144, 8192, 10240).'
+  GameName:
+    label: Название сохранения
+    desc: 'Имя папки сохранения и сид декораций (разрешено: [A-Za-z0-9_-. ]).'
+  GameMode:
+    label: Режим игры
+    desc: Основной игровой режим (GameModeSurvival).
+  UserDataFolder:
+    label: Папка UserData (миры, сейвы и админ XML)
+    desc: Каталог для сохранений, миров и serveradmin.xml (по умолчанию — папка сервера).
+  MaxChunkAge:
+    label: Сброс чанков (дней)
+    desc: Игровых дней до сброса непосещённых чанков (-1 отключает сброс).
+  SaveDataLimit:
+    label: Лимит размера сейва (МБ)
+    desc: Максимум места на диске для сохранения в МБ (-1 без лимита).
+  SandboxCode:
+    label: Код песочницы и правил
+    desc: Код параметров песочницы V3.4+ (скопируйте из Новая игра -> Настройки песочницы). По умолчанию AAAJABJACJADJARFBNC = Авантюрист.
+  GameDifficulty:
+    label: Сложность игры
+    desc: Общая боевая сложность (0=Падальщик, 1=Авантюрист, 2=Кочевник, 3=Воин, 4=Выживальщик, 5=Безумец).
+  XPMultiplier:
+    label: Множитель опыта (%)
+    desc: Множитель получаемого опыта в процентах (100 = норма).
+  DayNightLength:
+    label: Длительность суток (мин)
+    desc: Реальных минут в одних игровых сутках (по умолчанию 60).
+  DayLightLength:
+    label: Световой день (часов)
+    desc: 'Часов светлого времени в сутках (по умолчанию 18: с 04:00 до 22:00; 0 = всегда ночь, 24 = всегда день).'
+  DeathPenalty:
+    label: Штраф за смерть
+    desc: Штраф, применяемый при смерти игрока.
+  DropOnDeath:
+    label: Выпадение при смерти
+    desc: Какие предметы выпадают при смерти игрока.
+  DropOnQuit:
+    label: Выпадение при выходе
+    desc: Какие предметы выпадают при выходе игрока.
+  BiomeProgression:
+    label: Опасность биомов по прогрессу
+    desc: Требуются значки/снаряжение прогресса для выживания в суровых биомах.
+  StormFreq:
+    label: Частота штормов в биомах (%)
+    desc: Частота сильных штормов в процентах (0 = отключено, 100 = по умолчанию).
+  QuestProgressionDailyLimit:
+    label: Дневной лимит квестов торговца
+    desc: Максимум квестов в день, засчитываемых в прогресс уровня (-1 = без лимита).
+  JarRefund:
+    label: Шанс возврата пустой банки (%)
+    desc: Шанс вернуть пустую стеклянную банку после питья в % (по умолчанию 60%).
+  PlayerKillingMode:
+    label: Режим PvP / Убийства игроков
+    desc: Управляет правилами дружественного огня и PvP.
+  PartySharedKillRange:
+    label: Дистанция общего опыта отряда (м)
+    desc: Расстояние, в пределах которого группа делит опыт и прогресс квестов.
+  ShowFriendPlayerOnMap:
+    label: Показывать друзей на карте
+    desc: Отображать ли союзников на компасе и карте.
+  PlayerSafeZoneLevel:
+    label: Уровень безопасной зоны новичка
+    desc: Игроки этого уровня и ниже при появлении создают безопасную зону без врагов.
+  PlayerSafeZoneHours:
+    label: Длительность безопасной зоны (ч)
+    desc: Сколько игровых часов действует безопасная зона новичка.
+  BedrollDeadZoneSize:
+    label: Радиус защиты спальника
+    desc: Радиус вокруг активного спальника, где не появляются зомби.
+  BedrollExpiryTime:
+    label: Срок действия спальника (дни)
+    desc: Реальных дней, пока спальник активен после выхода владельца.
+  AllowSpawnNearFriend:
+    label: Спавн рядом с другом
+    desc: Могут ли новые игроки при первом входе появляться рядом с другом.
+  AllowSpawnNearBackpack:
+    label: Возрождение у рюкзака
+    desc: Могут ли игроки после смерти возрождаться рядом со своим рюкзаком.
+  CameraRestrictionMode:
+    label: Ограничение камеры
+    desc: Ограничивает вид от первого или третьего лица.
+  PersistentPlayerProfiles:
+    label: Постоянные профили игроков
+    desc: Если включено, игроки обязаны входить с последним использованным профилем.
+  BuildCreate:
+    label: Режим строительства / Чит
+    desc: Глобально включает режим чита Build/Create.
+  CreativeMenuEnabled:
+    label: Творческое меню
+    desc: Открывает всем игрокам доступ к творческому меню предметов.
+  TwitchServerPermission:
+    label: Права интеграции Twitch
+    desc: Требуемый уровень прав для использования интеграции Twitch.
+  TwitchBloodMoonAllowed:
+    label: Twitch во время Кровавой Луны
+    desc: Разрешены ли действия Twitch во время орды Кровавой Луны.
+  EnemySpawnMode:
+    label: Спавн врагов
+    desc: Включает или отключает появление зомби в мире.
+  EnemyDifficulty:
+    label: Режим диких врагов
+    desc: Определяет, спавнятся ли обычные зомби нормальными или дикими.
+  ZombieFeralSense:
+    label: Обострённое чутьё зомби
+    desc: Повышенная дальность обнаружения зомби днём, ночью или всегда.
+  AISmellMode:
+    label: Чувствительность к запаху мяса
+    desc: Насколько агрессивно зомби реагируют на игроков с сырым мясом.
+  ZombieMove:
+    label: Скорость зомби днём
+    desc: Скорость передвижения обычных зомби в дневное время.
+  ZombieMoveNight:
+    label: Скорость зомби ночью
+    desc: Скорость передвижения обычных зомби ночью.
+  ZombieFeralMove:
+    label: Скорость диких зомби
+    desc: Скорость передвижения диких зомби.
+  ZombieBMMove:
+    label: Скорость зомби в Кровавую Луну
+    desc: Скорость зомби во время орды Кровавой Луны.
+  BloodMoonFrequency:
+    label: Частота Кровавой Луны (дни)
+    desc: Игровых дней между ордами Кровавой Луны (0 = отключить).
+  BloodMoonRange:
+    label: Разброс Кровавой Луны (дни)
+    desc: Случайное отклонение в днях к BloodMoonFrequency (0 = точный интервал).
+  BloodMoonWarning:
+    label: Час предупреждения Кровавой Луны
+    desc: Час в день Кровавой Луны, когда номер дня краснеет (-1 = никогда).
+  BloodMoonEnemyCount:
+    label: Зомби на игрока в Кровавую Луну
+    desc: Максимум живых зомби одновременно на одного игрока в Кровавую Луну (4 - 64).
+  BlockDamagePlayer:
+    label: Урон игроков по блокам (%)
+    desc: Множитель урона игроков по блокам в процентах (100 = норма).
+  BlockDamageAI:
+    label: Урон зомби по блокам (%)
+    desc: Множитель урона зомби по блокам в процентах (100 = норма).
+  BlockDamageAIBM:
+    label: Урон по блокам в Кровавую Луну (%)
+    desc: Множитель урона зомби по блокам во время Кровавой Луны (100 = норма).
+  LootAbundance:
+    label: Количество добычи (%)
+    desc: Множитель количества лута в процентах (100 = норма).
+  LootRespawnDays:
+    label: Время обновления лута (дни)
+    desc: Дней до обновления лута в контейнерах (-1 или 0 = никогда).
+  AirDropFrequency:
+    label: Частота аирдропов (дни)
+    desc: Игровых дней между сбросами припасов (0 = выкл., по умолчанию 3).
+  AirDropMarker:
+    label: Метка аирдропа на карте
+    desc: Отмечать ящики с припасами на карте и компасе при сбросе.
+  MaxSpawnedZombies:
+    label: Макс. зомби на карте (всего)
+    desc: Глобальный лимит активных зомби в мире (значения > 80 сильно нагружают CPU).
+  MaxSpawnedAnimals:
+    label: Макс. животных на карте (всего)
+    desc: Глобальный лимит активных диких животных в мире.
+  ServerMaxAllowedViewDistance:
+    label: Макс. дальность прорисовки
+    desc: Максимальная дальность видимости, которую может запросить клиент (6 - 12).
+  MaxQueuedMeshLayers:
+    label: Макс. слоёв меша в очереди
+    desc: Максимум слоёв меша чанков в очереди при генерации.
+  MaxUncoveredMapChunksPerPlayer:
+    label: Макс. открытых чанков на игрока
+    desc: Лимит открытых чанков карты на игрока (по умолчанию 131072 = 32 км²).
+  DynamicMeshEnabled:
+    label: Динамическая сетка (Dynamic Mesh)
+    desc: Включить систему отрисовки удалённых объектов Dynamic Mesh.
+  DynamicMeshLandClaimOnly:
+    label: Dynamic Mesh только в приватах
+    desc: Ограничить обновления Dynamic Mesh зонами земельных блоков.
+  DynamicMeshLandClaimBuffer:
+    label: Буфер Dynamic Mesh вокруг привата
+    desc: Радиус буфера чанков вокруг земельного блока для Dynamic Mesh.
+  DynamicMeshMaxItemCache:
+    label: Макс. кэш объектов Dynamic Mesh
+    desc: Сколько элементов Dynamic Mesh может обрабатываться одновременно.
+  DynamicMeshMaxRegionCache:
+    label: Макс. кэш регионов Dynamic Mesh
+    desc: Сколько регионов Dynamic Mesh кэшируется одновременно в ОЗУ.
+  DynamicMeshDistance:
+    label: Дальность Dynamic Mesh (м)
+    desc: Максимальное расстояние отрисовки Dynamic Mesh в метрах (по умолчанию 1000).
+  DynamicMeshUseImposters:
+    label: Использовать импостеры Dynamic Mesh
+    desc: Использовать упрощённые модели дальних POI вместе с Dynamic Mesh.
+  LandClaimCount:
+    label: Макс. земельных блоков на игрока
+    desc: Максимальное количество активных земельных блоков на игрока.
+  LandClaimSize:
+    label: Размер привата (блоки)
+    desc: Размер области в блоках, защищаемой одним земельным блоком.
+  LandClaimDeadZone:
+    label: Мин. дистанция между приватами (блоки)
+    desc: Минимальное расстояние в блоках между чужими земельными блоками.
+  LandClaimExpiryTime:
+    label: Срок действия привата (дни)
+    desc: Реальных дней отсутствия игрока до истечения срока действия его приватов.
+  LandClaimDecayMode:
+    label: Режим распада привата
+    desc: Определяет, как ослабевает защита приватов оффлайн-игроков.
+  LandClaimOnlineDurabilityModifier:
+    label: Прочность привата онлайн
+    desc: Множитель прочности блоков привата, когда владелец онлайн (0 = неразрушимо).
+  LandClaimOfflineDurabilityModifier:
+    label: Прочность привата офлайн
+    desc: Множитель прочности блоков привата, когда владелец офлайн (0 = неразрушимо).
+  LandClaimOfflineDelay:
+    label: Задержка перехода в офлайн-режим (мин)
+    desc: Минут после выхода игрока до перехода прочности привата в офлайн-режим.
+  EACEnabled:
+    label: Easy Anti-Cheat (EAC)
+    desc: Включает или отключает защиту EasyAntiCheat.
+  IgnoreEOSSanctions:
+    label: Игнорировать санкции EOS
+    desc: Игнорировать санкции Epic Online Services при входе игроков.
+  TelnetEnabled:
+    label: Включить Telnet-управление
+    desc: 'Необходимо для Auger: безопасное сохранение при остановке и кик/бан игроков.'
+  TelnetPort:
+    label: Порт Telnet
+    desc: TCP-порт для управления по Telnet.
+  TelnetPassword:
+    label: Пароль Telnet
+    desc: Пароль для аутентификации на порту Telnet сервера.
+  TelnetFailedLoginLimit:
+    label: Лимит ошибок входа Telnet
+    desc: Количество неверных попыток пароля с одного клиента до блокировки.
+  TelnetFailedLoginsBlocktime:
+    label: Длительность блокировки Telnet (сек)
+    desc: Сколько секунд длится блокировка Telnet при подборе пароля.
+  TerminalWindowEnabled:
+    label: Окно терминала Unity
+    desc: Показывать отдельное окно терминала Unity в Windows (оставьте выкл. под управлением Auger).
+  WebDashboardEnabled:
+    label: Веб-панель управления
+    desc: Включает или отключает встроенную веб-панель.
+  WebDashboardPort:
+    label: Порт веб-панели
+    desc: Порт встроенной веб-панели управления.
+  WebDashboardUrl:
+    label: Внешний URL веб-панели
+    desc: Необязательный внешний URL обратного прокси (напр. https://panel.example.com:1234/).
+  EnableMapRendering:
+    label: Рендеринг тайлов карты
+    desc: Генерировать изображения карты при исследовании (для веб-панели).
+  HideCommandExecutionLog:
+    label: Скрывать лог выполнения команд
+    desc: 0 = показывать всё, 1 = скрыть от Telnet/Web, 2 = также от клиентов, 3 = скрыть всё.
+  AdminFileName:
+    label: Имя файла админов XML
+    desc: Имя XML-файла админов в UserDataFolder/Saves (только имя файла, напр. serveradmin.xml; пути с ../ отклоняются в v3.4+).

@@ -1,0 +1,874 @@
+app:
+  subtitle: 7D2D Server Manager
+  full_subtitle: 7 Days to Die Server Manager
+  client_subtitle: 7 Days to Die mod sync
+  settings_btn: Settings
+common:
+  browse_ellipsis: Browse...
+  cancel: Cancel
+  change_ellipsis: Change...
+  clear: Clear
+  connect: Connect
+  continue: Continue
+  disabled: Disabled
+  download: Download
+  enabled: Enabled
+  folder: Folder
+  free: Free
+  none: None
+  open: Open
+  premium: Premium
+  reload: Reload
+  remove: Remove
+  selecting: Selecting...
+  size: Size
+  sync: Sync
+  update: Update
+  verify: Verify
+  version: Version
+cols:
+  name: NAME
+  size: SIZE
+  source: SOURCE
+  status: STATUS
+  sync: SYNC
+  type: TYPE
+  version: VERSION
+status:
+  empty: EMPTY
+  not_installed: NOT INSTALLED
+  online: ONLINE
+  ready: READY
+  starting: STARTING
+  stopping: STOPPING
+  working: WORKING
+toast:
+  confirmed: CONFIRMED
+  dismiss: Dismiss (%{secs}s)
+  error: ERROR
+  info: INFO
+  notice: NOTICE
+banners:
+  release_notes: Release Notes
+  update_available: Auger v%{latest} is available (currently running v%{current}).
+  update_now: Update to v%{latest} Now
+nav:
+  header: NAVIGATION
+  operations: Operations
+  players_access: Players & Access
+  configuration: Configuration
+  mods: Mods
+  scheduler: Scheduler
+  companion: Companion
+sidebar:
+  badge_on: 'ON'
+  badge_unsaved: UNSAVED
+  server_header: SERVER
+  switch_instance: SWITCH SERVER INSTANCE
+  new_server_install: + New Server Install...
+  manage_servers_menu: Manage Servers (%{count})...
+  new_server_btn: + New Server
+  new_server_hint: Create & install a new isolated server instance with auto-incremented ports
+  manage_btn: Manage (%{count})
+  manage_hint: View, rename, import, auto-scan, or delete server instances
+  restart_auger: Restart Auger
+  restart_auger_hint: Restart Auger without stopping any running 7 Days to Die servers
+  edit_admin_xml: Edit Admin XML
+  edit_admin_xml_hint: Open serveradmin.xml in your default text editor
+  edit_config_xml: Edit Config XML
+  edit_config_xml_hint: Open serverconfig.auger.xml in your default text editor
+  open_server_folder: Open Server Folder
+  open_server_folder_hint: Open the active server directory in File Explorer
+  quick_tools: QUICK TOOLS
+ops:
+  checking: Checking...
+  not_installed_dash: '- Not Installed'
+  onboarding_desc: Choose a 7 Days to Die version below and click Install to download the server and required tools automatically.
+  server_version: 'Server Version:'
+  check_updates: Check Updates
+  install_1click: Install 7DTD Server & Required Tools (1-Click)
+  install_branch: Install 7DTD Server (%{branch}) & Tools
+  hide_install_details: Hide Custom Install Folder & Build Details [-]
+  show_install_details: Custom Install Folder & Build Details [+]
+  folder_line: 'Folder: %{path}'
+  install_folder: 'Install Folder:'
+  downloader_target_build: 'Downloader: %{tool}  •  Target Steam Build: %{build}'
+  update_available_badge: UPDATE AVAILABLE
+  stop_server: Stop Server
+  restart: Restart
+  start_server: Start Server
+  version_files_hide: Version & Files [-]
+  version_files_show: Version & Files [+]
+  update_server_show: Update Server [+]
+  setup_wizard: Setup Wizard
+  udp_port: 'UDP Port:'
+  players_label: 'Players:'
+  players_online: '%{count} Online'
+  world_label: 'World:'
+  world_missing: '%{name} (Missing)'
+  mods_label: 'Mods:'
+  mods_conflict: '%{active}/%{total} Active (EAC Conflict)'
+  mods_active: '%{active}/%{total} Active (%{eac})'
+  process_label: 'Process:'
+  drawer_title: SERVER VERSION, UPDATES & FILES
+  drawer_meta: 'Downloader: %{tool}  •  Installed: %{inst}  •  Latest Steam: %{rem}'
+  version_branch: 'Version / Branch:'
+  verify_files: Verify Files
+  verify_files_hint: Run SteamCMD / DepotDownloader validate to repair corrupted or missing files
+  overwrite_with: Overwrite with %{branch}
+  update_to_build: Update to Build %{build}
+  reinstall_update: Reinstall / Update
+  console_header: LIVE SERVER CONSOLE & ACTIVITY LOG
+  clear_log: Clear Log
+  hide_polling: Hide polling
+  hide_polling_hint: Hide periodic lp, mem, augerstats, gettime, and Telnet connection/disconnection lines
+  quick_telnet: 'Quick Telnet:'
+  telnet_console: 'Telnet Console:'
+  telnet_hint: Enter 7DTD console command (e.g. say "Server restarting in 5 minutes", saveworld, kick ...)
+  send_command: Send Command
+players:
+  live_header: LIVE CONNECTED PLAYERS (%{count})
+  offline_note: (Server offline — start server for live management)
+  refresh_now: Refresh Now
+  reason_label: 'Kick / Ban Reason:'
+  ban_duration: 'Ban Duration:'
+  col_id: ID
+  col_name: PLAYER NAME
+  col_platform: PLATFORM ID
+  col_ip_ping: IP / PING
+  col_lvl_hp: LVL / HP
+  col_perm: PERMISSION LEVEL
+  col_actions: ACTIONS
+  none_connected: No players currently connected.
+  kick: Kick
+  ban: Ban
+  xml_header: PERSISTENT ACCESS CONTROL (serveradmin.xml)
+  file_line: 'File: %{path}'
+  save_xml: Save serveradmin.xml
+  tab_admins: Admins & Moderators (%{count})
+  tab_whitelist: Whitelist (%{count})
+  tab_blacklist: Banned Players (%{count})
+  tab_commands: Command Permissions (%{count})
+  unit:
+    minutes: minutes
+    hours: hours
+    days: days
+    weeks: weeks
+    months: months
+    years: years
+  userid_hint: User ID (e.g. 76561198...)
+  display_name_hint: Display Name
+  level_n: Level %{lvl}
+  add_admin: Add Admin
+  col_platform_short: PLATFORM
+  col_userid: USER ID
+  col_action: ACTION
+config:
+  filter: 'Filter:'
+  search_hint: Search settings...
+  save: Save Configuration
+  open_xml: Open XML
+  import_export: Import / Export  v
+  export_backup: Export Server Backup (.zip)...
+  export_backup_hint: Back up serverconfig.auger.xml, serveradmin.xml, and the active modlist (with Nexus IDs)
+  restore_backup: Restore Server Backup (.zip)...
+  restore_backup_hint: Restore server configuration, admin rules, and modlist from an Auger backup .zip (with auto-download for missing Nexus mods)
+  import_raw_xml: Import Raw Config XML...
+  import_raw_xml_hint: Import a standalone serverconfig.xml (or custom <ServerSettings> XML) from disk
+  reset_defaults: Reset Defaults
+  categories: CATEGORIES
+  cat:
+    identity: Server Identity & Region
+    networking: Networking & Slots
+    world: World & Save Management
+    gameplay: Gameplay, Sandbox & Survival
+    zombies: Zombies, Blood Moon & Loot
+    sandbox: Sandbox Options (V3.4+)
+    performance: Performance & Dynamic Mesh
+    land_claim: Land Claim & Anti-Cheat
+    admin: Telnet, Web Dashboard & Admin
+  import_map: + Import Map...
+  import_zip: From .zip Archive...
+  import_zip_hint: Extract a downloaded custom map .zip directly into GeneratedWorlds
+  import_folder: From Map Folder...
+  import_folder_hint: Copy an extracted map folder (containing map_info.xml) into GeneratedWorlds
+  open_worlds_folder: Open GeneratedWorlds Folder
+  open_worlds_folder_hint: Open the server's GeneratedWorlds directory in File Explorer
+  rescan_worlds: Rescan Worlds on Disk
+  sandbox_custom: Custom
+  sandbox_summary: V3.4+ · %{preset} · %{count} override(s)
+  sandbox_inspect: Inspect
+  sandbox_hide: Hide
+  sandbox_preset: 'Preset:'
+  sandbox_reset: Reset Sandbox Defaults
+  sandbox_all: All (%{count})
+  sandbox_modified: Modified (%{count})
+  sandbox_cat:
+    general: General
+    entities: Entities
+    world: World
+    resources: Resources
+    crafting: Crafting
+    tasks: Tasks
+    traders: Traders
+    misc: Misc
+mods:
+  tab_installed: Installed (%{active}/%{total})
+  tab_nexus: Nexus Mods
+  tab_catalog: Curated & URL
+  folders_menu: Folders  v
+  open_global_library: Open global mod library
+  open_server_folder: Open server Mods folder
+  rescan_folders: Rescan folders
+  rescan_folders_hint: Rescan the global mod library and the server Mods folder
+  compat_warning_badge: COMPATIBILITY WARNING
+  disable_eac_fix: Disable EAC & Crossplay (1-Click Fix)
+  server_online_badge: SERVER ONLINE
+  staged_restart_msg: Mod changes have been staged. Restart the server to load the updated Mods folder.
+  startup_load_note: 7 Days to Die loads Mods at startup. Stop the server before unlinking active DLL mods, or restart after installing.
+  restart_to_apply: Restart Server to Apply Mods
+  filter_all: All
+  filter_updates: Updates
+  filter_needs_client: Players need it
+  add_mods_menu: + Add Mods  v
+  import_archive: Import archive (.zip / .7z / .rar)...
+  import_folder: Import extracted folder...
+  import_folder_hint: A folder containing ModInfo.xml (or several mod folders)
+  import_client: Import from my 7DTD game client
+  browse_nexus: Browse Nexus Mods
+  curated_catalog_url: Curated catalog / install from URL
+  install_zip: Install .zip
+  install_zip_hint: Select one or more .zip / .7z / .rar mod archives to install
+  compat:
+    builtin: Built-in
+    builtin_desc: Official Fun Pimps built-in mod. Safe with EAC & Crossplay.
+    xml: XML
+    xml_desc: XML / config modlet. Runs server-side only; players don't need it.
+    assets: Assets
+    assets_desc: Custom assets. Players must install it too.
+    dll: C# DLL
+    dll_desc: C# / Harmony code. Players must install it, and EAC & Crossplay must be off.
+  col_on_name: ON   NAME
+  by_author: by %{author}
+  showing_footer: Showing %{shown} of %{total} mods  ·  click a row for details & actions
+  check_updates_hint: Check Nexus Mods for newer versions of tracked mods
+  bundle_players: Bundle for Players
+  bundle_players_hint: Create a single .zip of enabled client-required mods to share with players
+  bundle_players_disabled: No enabled client-required mods to bundle
+  search_hint: Search name, folder, author...
+  sort_label: Sort
+  sort_name: Name
+  sort_enabled: Enabled first
+  sort_type: Type
+  sort_source: Source
+  bulk_menu: Bulk v
+  enable_all_shown: Enable all shown (%{count})
+  disable_all_shown: Disable all shown (%{count})
+  disable_all_hint: Stop the server before disabling DLL mods
+scheduler:
+  title: Command & Restart Scheduler
+  subtitle: Automate recurring chat announcements, RCON commands, and graceful server restarts with live countdown warnings.
+  new_btn: + New Schedule
+  preset_chat_btn: + 30m Chat Message
+  preset_restart_btn: + Daily 4 AM Restart
+  timezone: 'Scheduler Timezone:'
+  current_time: 'Current: %{time}'
+  empty_msg: No scheduled tasks yet. Click '+ Daily 4 AM Restart', '+ 30m Chat Message', or '+ New Schedule' above to add one.
+companion:
+  title: Player Companion Sync & Connection Settings
+  listening_port: LISTENING :%{port}
+  active_dl_unlim: 'Active Downloads: %{active}'
+  active_dl_capped: 'Active Downloads: %{active}/%{max}'
+  desc: Controls how players running Auger-Client connect to this host to fetch mod lists and download server-hosted mods.
+  enable_api: Allow Auger-Client Mod Sync API (works even when Web Pages are off)
+  enable_api_hint: Keeps /api/v1/servers, manifests, and mod downloads active for Auger-Client even if the HTML web pages below are disabled.
+  tcp_port: 'TCP Port:'
+  apply_port: Apply Port
+  public_mod_list: Allow public mod list & downloads even when ServerPassword is set
+  public_mod_list_hint: When unchecked (recommended for private servers), Auger-Client requires the instance's ServerPassword before listing or downloading mods.
+  allow_direct_dl: Let players download mods directly from this server (Auger-Client)
+  allow_direct_dl_hint: When off, Auger-Client asks players for their Nexus Mods API key and gets Nexus-linked mods from Nexus Mods instead.
+  bandwidth_limit: 'Total Upload Bandwidth Limit:'
+  unlimited: Unlimited
+  mbps_total_cap: (%{mbps} Mbps total cap)
+  max_concurrent: 'Max Concurrent Mod Downloads:'
+  max_concurrent_hint: Maximum mod archives served at once (0 = unlimited). Excess requests queue cleanly.
+  concurrent_unlimited_note: (Unlimited concurrent transfers)
+  concurrent_queued_note: (Extra download requests wait automatically in queue so game server packets are never starved)
+  web_landing_title: Web Browser Landing Page (http://<server_ip>:%{port}/)
+  open_web_admin: Open Web Admin
+  open_web_page: Open Web Page
+  web_landing_desc: Configure whether a web page is served when players visit your Companion port in a browser, and choose what it displays.
+  enable_web_landing: Enable Web Browser Landing Page (GET /)
+  enable_web_landing_hint: When unchecked, browsers visiting / get 404 while Auger-Client API endpoints continue working.
+  enable_web_admin: Enable Web Admin Console (/admin)
+  enable_web_admin_hint: Allows Server Admin login (requires TelnetPassword or Companion admin password). Runs even when landing page is off.
+  show_admin_link: Show 'Server Admin' link on public Landing Page (/)
+  welcome_msg: 'Welcome Message:'
+  welcome_msg_hint: Optional banner message shown to players on the web page...
+  discord_url: 'Discord Invite URL:'
+  discord_url_hint: Optional e.g. https://discord.gg/yourserver
+  what_serves: 'What the Web Page Serves:'
+  show_client_dl_btn: Show 'Download Auger-Client Companion App' button
+  show_mods_list: Show active server mod list & Nexus Mods links
+  allow_web_direct_links: Allow direct .zip download links on the web page for non-Nexus mods
+  stats_title: Public Player Stats Page (/stats)
+  open_stats_page: Open Stats Page
+  stats_desc: Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses.
+  enable_stats_page: Enable Public Player Stats Page (/stats)
+  enable_stats_page_hint: Serves /stats and /api/stats from the current save's Player/*.ttp files.
+  stats_helper_label: 'Stats Helper mod (AugerStats):'
+  installed_badge: Installed
+  not_installed_badge: Not installed
+  remove_stats_helper: Remove Stats Helper
+  remove_stats_helper_hint: Removes AugerStats from the server Mods folder (takes effect on next restart).
+  install_stats_helper: Install Stats Helper
+  install_stats_helper_hint: Installs a tiny server-only C# mod (AugerStats) that records extra live stats (Game Stage, Play Time, Days Survived, Distance Traveled) for /stats. Players do not need to download it.
+  shared_mods_title: Shared Mods Overview — %{name}
+  shared_mods_desc: 'Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author''s permission.'
+  badge_client_req: CLIENT REQUIRED
+  badge_server_only: SERVER-ONLY
+  badge_hidden_builtin: HIDDEN / BUILT-IN
+  server_download: Server download
+  nexus_id_btn: Nexus ID
+modals:
+  select_files: 'Select Files — %{mod_name} (Nexus #%{mod_id})'
+  new_server: Create & Install New Server Instance
+  manage_servers: Manage Server Installations & Instances
+  delete_instance: Remove or Delete Server Instance
+  concurrent_launch: Concurrent Server Launch Notice
+  restore_backup: Restore Server Backup
+wizard:
+  title: INITIAL SERVER CONFIGURATION WALKTHROUGH
+  step1: 1. SERVER IDENTITY & ACCESS
+  step2: 2. WORLD & MAP GENERATION
+  step3: 3. DIFFICULTY & BLOOD MOON
+  subtitle: Verify these essential settings before starting the 7 Days to Die Dedicated Server. All settings can be changed later.
+  next_step: Next Step ->
+  prev_step: <- Previous
+  save_and_start: Save & Start Server
+  save_config: Save Configuration
+client:
+  nav:
+    home: Home
+    server_mods: Server mods
+    my_mods: My mods
+    settings: Settings
+  sidebar:
+    server: Server
+    not_connected: Not connected
+    profile: Profile
+    not_set: Not set
+  mod_status:
+    ready: Ready
+    in_library: In library
+    update: Update
+    missing: Missing
+    unavailable: Unavailable
+  mod_details:
+    no_description: No description provided.
+    server_version: Server version
+    your_version: Your version
+  home:
+    join_title: Join a server
+    join_subtitle: Enter the server's address and Auger-Client gets your game ready.
+    server_address: Server address
+    server_password: Server password
+    server_password_hint: The password you use to join in-game
+    sync_mods: Sync mods
+    sync_mods_count: Sync mods (%{count} to download)
+    enter_address_first: Enter the server's IP or address first
+    recent: 'Recent:'
+    join_footer_tip: Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods.
+    join_discord: Join the server's Discord
+    no_mods_needed: This server doesn't need any mods on your PC
+    mods_ready: '%{ready} of %{required} mods ready'
+    view_all_mods: View all mods
+    extra_mods_off: '%{count} of your own mods will be turned off while you play here (kept safe in your library).'
+    connect_nexus_below: Connect Nexus Mods below to get the last %{count} mod(s).
+    download_nexus_below: Download the last %{count} mod(s) from Nexus Mods below.
+    mods_need_admin: '%{count} mod(s) need help from the server admin (see below).'
+    check_again: Check again
+    check_again_hint: Re-check which mods are on your PC
+    change_server: Change server
+    eac_off: EAC off
+    eac_on: EAC on
+    eac_off_hint: This server uses mods that need EasyAntiCheat turned off. Play starts the game that way for you.
+    eac_on_hint: This server runs with EasyAntiCheat on.
+    play_short: Play
+    game_not_found: We couldn't find 7 Days to Die on this PC.
+    choose_game_folder: Choose game folder
+    play_launch: 'Play: launch 7 Days to Die and join'
+    play_eac_off_note: Starts the game with EasyAntiCheat off and connects you automatically.
+    play_note: Starts the game and connects you automatically.
+    recheck_server_hint: Re-check the server for mod changes
+    connect_nexus_title: Connect your Nexus Mods account
+    connect_nexus_desc: This server doesn't share mod files directly, so %{count} mod(s) need to come from Nexus Mods. A free Nexus account works.
+    nexus_step1: Open the Nexus Mods API key page and sign in (or create a free account).
+    open_api_key_page: Open API key page
+    nexus_step2_title: Scroll all the way to the bottom of that page.
+    nexus_step2_desc: Your Personal API Key is the last box on the page. Click Copy (or Request an API key first if it's empty).
+    nexus_step3: Paste it here and click Connect.
+    tier_premium_title: 'Nexus Premium:'
+    tier_premium_desc: mods download and install automatically.
+    tier_free_title: 'Free account:'
+    tier_free_desc: the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'.
+    free_nexus_title: Download these from Nexus Mods (%{count})
+    free_nexus_desc: 'Free Nexus accounts need one click per mod: press Download, then click ''Mod Manager Download'' on the page that opens. Auger-Client installs it for you.'
+    open_again: Open again
+    waiting_click: Waiting for your click...
+    open_all: Open all %{count}
+    open_all_hint: Opens every mod page in your browser at once
+    have_premium_tip: Have Nexus Premium? Connect that account in Settings and these download automatically.
+    cant_download_title: Can't download %{count} mod(s)
+    cant_download_desc: 'These mods aren''t on Nexus Mods and this server doesn''t share downloads. Ask the server admin how to get them:'
+  server_mods:
+    title: Server mods
+    subtitle: Every mod the server uses, and whether it's on your PC.
+    empty_title: Not connected to a server yet
+    empty_subtitle: Enter the server address on the Home page and click Sync mods.
+    go_home: Go to Home
+    mods_ready: '%{ready} of %{total} required mods ready'
+    mods_ready_no_direct: '%{ready} of %{total} required mods ready · this server doesn''t share mod files directly'
+    play_now: Play now
+    choose_game_first: Choose your 7 Days to Die folder on the Home page first.
+    sync_now: Sync now
+    filter_all: All required
+    filter_needs_action: Needs action
+    filter_ready: Ready
+    filter_server_only: Server-only
+    filter_server_only_hint: Mods that run only on the server. You don't need to download these.
+    runs_server_only: Runs on the server only. Nothing to install.
+    open_nexus_page: Open Nexus page
+    join_regular: You can join with the regular game.
+    everything_ready: Everything is ready
+    nothing_for_filter: Nothing to show for this filter
+    toggle_off_hint: Turn this mod off for now (it stays in your library)
+    toggle_on_hint: Turn this mod on
+    download_first_hint: Download the mod first
+    turn_on: Turn on
+    turn_on_hint: This mod is already downloaded. Turn it on for this server.
+    download_server_hint: Download from the game server
+    download_nexus_manual_hint: Opens the mod on Nexus Mods. Click 'Mod Manager Download' there.
+    download_nexus_auto_hint: Downloads automatically with your Nexus Premium account
+    unavailable_hint: Not on Nexus Mods and this server doesn't share downloads. Ask the server admin.
+  my_mods:
+    title: My mods
+    subtitle: Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime.
+    profile_question: Which mods should the game load?
+    profile_now: 'Now: %{profile}'
+    profile_server_named: Server mods (%{name})
+    connect_first_hint: Connect to a server on the Home page first
+    only_my_mods: Only my mods
+    only_my_mods_hint: Turn off server mods and turn your own mods back on
+    vanilla: No mods (vanilla)
+    vanilla_hint: Play the regular game. Nothing is deleted.
+    your_mods_count: Your mods (%{count})
+    install_zip: + Install mod (.zip)
+    install_zip_hint: Install a .zip / .7z / .rar mod into your library and turn it on
+    open_library: Open library folder
+    open_library_hint: Every mod Auger-Client has downloaded is kept here
+    empty_title: Add your own mods
+    empty_subtitle: Click '+ Install mod (.zip)' to add a mod you downloaded yourself, like a UI or HUD mod.
+    kept_on_sync: Kept on sync
+    local_only: Local only
+    toggle_off_hint: Turn off (it stays in your library)
+    toggle_on_hint: Turn on (and keep it on when you sync with a server)
+    confirm_delete: Yes, delete it
+    delete_from_library: Delete from library
+  settings:
+    title: Settings
+    subtitle: Game installation, mod library, Nexus account, and language preferences.
+    folders_title: Game folders
+    folders_desc: Found automatically in most cases. Change them only if your game is installed somewhere unusual.
+    mods_folder: Mods folder
+    game_folder: Game install folder
+    game_not_found: Not found. Choose where 7 Days to Die is installed.
+    nexus_title: Nexus Mods account
+    nexus_desc: Optional. Only needed when a server doesn't share mod files directly, or if you want Nexus Premium's automatic downloads.
+    api_key_label: Personal API Key
+    api_key_hint: Paste your Personal API Key
+    get_api_key: Get your API key
+    scroll_bottom: (scroll all the way to the bottom of that page)
+    nxm_links: Nexus download links
+    nxm_handled_by_client: Handled by Auger-Client
+    nxm_handled_by_other: Handled by another app
+    use_auger_client: Use Auger-Client
+    use_auger_client_hint: Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)
+    nxm_claimed: Auger-Client now handles Nexus 'Mod Manager Download' clicks.
+    restore_nxm: Give back to previous app
+    restore_nxm_hint: 'Restore the previous nxm:// handler: %{prev}'
+    nxm_restored: Your previous mod manager handles Nexus downloads again.
+    saved_servers: Saved servers
+    saved_servers_empty: Servers you sync with show up here.
+    sync_server_hint: Connect and sync this server's mods
+    last_synced: '%{addr} · last synced %{ts}'
+    removed_server: Removed '%{name}' from saved servers.
+settings:
+  title: Settings
+  language:
+    section: Language
+    label: Interface Language
+    description: Choose the language for Auger. Changes apply immediately.
+web:
+  title: Auger Companion Mod Sync
+  online: ONLINE
+  offline: OFFLINE
+  eac_off_required: EAC OFF Required
+  eac_enabled: EAC Enabled
+  password_protected: This server is password-protected. Enter the server password inside <strong>Auger-Client</strong> to view and sync mods.
+  no_mods: No custom mods active (Vanilla).
+  required_mods: Required Client Mods
+  direct_download: Direct Download (.zip)
+  sync_via_client: Sync via Auger-Client
+  server_only_mods: Server-Side Only (No Download Needed)
+  game_port: Game Port
+  branch: Branch
+  default_welcome: This server runs custom 7 Days to Die mods. Install them automatically with <strong>Auger-Client</strong> or review the full list below.
+  dl_title: Mods Required to Join
+  dl_pill: 1-CLICK SYNC APP
+  dl_desc: This server requires custom mods before you can join. Download <strong>Auger-Client</strong> to automatically download and install every required mod into your 7 Days to Die folder, then launch the game with the right settings.
+  dl_github: Download on GitHub
+  dl_github_sub: Direct ZIP &bull; Windows &amp; Linux
+  dl_nexus: Download on Nexus Mods
+  dl_nexus_sub: Nexus Mods Official Page
+  player_stats: Player Stats
+  join_discord: Join Discord
+  server_admin: Server Admin
+cli:
+  error_instance_not_found: '[ERROR] Server instance ''%{target}'' not found.'
+  status_header: Auger v%{version} — Status
+  status_folder: 'Server Folder   '
+  status_installed: 'Installed       '
+  status_running: 'Running         '
+  status_branch: 'Active Branch   '
+  status_installed_build: 'Installed Build '
+  status_remote_build: 'Remote Build    '
+  status_update_ready: 'Update Ready    '
+  status_auger_update: 'Auger Update    '
+  val_yes: 'yes'
+  val_no: 'no'
+  unknown: unknown
+  unreachable: unreachable
+schema:
+  ServerName:
+    label: Server Name
+    desc: Public name shown in the 7 Days to Die server browser.
+  ServerDescription:
+    label: Server Description
+    desc: Short summary shown to players inspecting your server in the browser.
+  ServerWebsiteURL:
+    label: Website / Discord URL
+    desc: Optional URL for your community website or Discord invite.
+  ServerPassword:
+    label: Server Password
+    desc: Password required for players to join. Leave empty for an open server.
+  ServerLoginConfirmationText:
+    label: Login Confirmation Prompt
+    desc: If set, players see a rules dialog with this message before joining.
+  Region:
+    label: Server Region
+    desc: Geographic region announced in the server browser filter.
+  Language:
+    label: Primary Language
+    desc: English name of the primary language spoken on the server (e.g. English, German).
+  ServerPort:
+    label: Server Port
+    desc: UDP game port (keep in 26900-26905 or 27015-27020 for LAN discovery).
+  ServerIP:
+    label: Bind IP Address (Optional)
+    desc: Specific local network IP address to bind to (leave empty to listen on all interfaces).
+  ServerVisibility:
+    label: Server Visibility
+    desc: Controls whether the server is listed publicly in the browser.
+  ServerDisabledNetworkProtocols:
+    label: Disabled Network Protocols
+    desc: Networking protocols to disable (disable SteamNetworking when port-forwarding directly).
+  ServerMaxWorldTransferSpeedKiBs:
+    label: Max World Transfer Speed (KiB/s)
+    desc: Maximum speed in KiB/s at which the world is transferred to new clients (max ~1300).
+  ServerMaxPlayerCount:
+    label: Max Players
+    desc: Maximum concurrent connected players.
+  ServerReservedSlots:
+    label: Reserved Slots
+    desc: Out of MaxPlayers, how many slots can only be used by players with specific permission.
+  ServerReservedSlotsPermission:
+    label: Reserved Slots Permission
+    desc: Required permission level to use reserved slots above.
+  ServerAdminSlots:
+    label: Extra Admin Slots
+    desc: How many admins can still join even if the server has reached MaxPlayers.
+  ServerAdminSlotsPermission:
+    label: Admin Slots Permission
+    desc: Required permission level to use extra admin slots above.
+  ServerAllowCrossplay:
+    label: Allow Crossplay
+    desc: Enables crossplay (requires EACEnabled=true, IgnoreEOSSanctions=false, and <=8 slots).
+  ServerEACPeerToPeer:
+    label: EAC Peer-to-Peer Verification
+    desc: Enables EasyAntiCheat peer-to-peer verification between connected clients.
+  GameWorld:
+    label: Game World / Custom Map
+    desc: Choose crafted Navezgane, Random World Generation (RWG), a shipping Pregen map, or any custom world in GeneratedWorlds / Data/Worlds.
+  WorldGenSeed:
+    label: RWG World Seed
+    desc: If GameWorld = RWG, this is the seed for generating the new world.
+  WorldGenSize:
+    label: RWG Map Size (px)
+    desc: 'Map dimensions for RWG worlds (officially supported: 6144, 8192, 10240).'
+  GameName:
+    label: Save Game Name
+    desc: 'Save game folder name and decoration seed (allowed: [A-Za-z0-9_-. ]).'
+  GameMode:
+    label: Game Mode
+    desc: Primary game mode (GameModeSurvival).
+  UserDataFolder:
+    label: UserData Folder (Worlds, Saves & Admin XML)
+    desc: Directory where saves, generated worlds, and serveradmin.xml are stored (defaults to the server install folder).
+  MaxChunkAge:
+    label: Max Chunk Age (Days)
+    desc: In-game days before unvisited/unclaimed chunks reset (-1 disables chunk reset).
+  SaveDataLimit:
+    label: Save Data Limit (MB)
+    desc: Max disk space in MB per saved game (-1 disables limit).
+  SandboxCode:
+    label: Sandbox Difficulty & Rules Code
+    desc: V3.4+ Sandbox options code (copy from New Game -> Sandbox Options in client). Default AAAJABJACJADJARFBNC = Adventurer.
+  GameDifficulty:
+    label: Game Difficulty
+    desc: Overall combat difficulty (0 = Scavenger, 1 = Adventurer, 2 = Nomad, 3 = Warrior, 4 = Survivalist, 5 = Insane).
+  XPMultiplier:
+    label: XP Gain Multiplier (%)
+    desc: Experience gain multiplier in percent (100 = normal).
+  DayNightLength:
+    label: 24-Hour Day Cycle (Real Minutes)
+    desc: Real-world minutes per in-game 24-hour day cycle (default 60).
+  DayLightLength:
+    label: In-Game Daylight Hours
+    desc: 'In-game hours of daylight per 24-hour day (default 18 hours: 04:00 to 22:00; 0 = always night, 24 = always day).'
+  DeathPenalty:
+    label: Death Penalty
+    desc: Penalty applied to a player upon dying.
+  DropOnDeath:
+    label: Drop Items on Death
+    desc: What items a player drops when they die.
+  DropOnQuit:
+    label: Drop Items on Disconnect
+    desc: What items a player drops when logging out.
+  BiomeProgression:
+    label: Biome Progression Hazard
+    desc: Requires progression badges/gear to survive harsher biomes.
+  StormFreq:
+    label: Biome Storm Frequency (%)
+    desc: Frequency of severe biome storms in percent (0 = disabled, 100 = default).
+  QuestProgressionDailyLimit:
+    label: Daily Trader Quest Limit
+    desc: Max trader quests per day that count toward tier progression (-1 = unlimited).
+  JarRefund:
+    label: Empty Jar Refund Rate (%)
+    desc: Chance in percent to recover an empty glass jar after drinking (default 60%).
+  PlayerKillingMode:
+    label: PvP / Player Killing Mode
+    desc: Controls friendly fire and PvP damage rules.
+  PartySharedKillRange:
+    label: Party Shared XP Range (Meters)
+    desc: Distance within which party members share zombie kill XP and quest credit.
+  ShowFriendPlayerOnMap:
+    label: Show Friends on Map
+    desc: Whether allied players are visible on the compass and map.
+  PlayerSafeZoneLevel:
+    label: New Player Safe Zone Level
+    desc: Players at or below this level create a safe zone (no enemies) when spawned.
+  PlayerSafeZoneHours:
+    label: New Player Safe Zone Hours
+    desc: Hours in world time that the new-player safe zone exists.
+  BedrollDeadZoneSize:
+    label: Bedroll Dead Zone Radius
+    desc: Box radius around an active bedroll where zombies will not spawn.
+  BedrollExpiryTime:
+    label: Bedroll Expiry (Real Days)
+    desc: Real-world days a bedroll stays active after its owner was last online.
+  AllowSpawnNearFriend:
+    label: Allow Spawn Near Friend
+    desc: Whether new players joining for the first time can spawn near a friend.
+  AllowSpawnNearBackpack:
+    label: Allow Respawn Near Dropped Backpack
+    desc: Whether players can choose to respawn near their dropped backpack after death.
+  CameraRestrictionMode:
+    label: Camera Restriction Mode
+    desc: Restricts first-person vs third-person camera perspectives.
+  PersistentPlayerProfiles:
+    label: Persistent Player Profiles
+    desc: If enabled, players must always join with the last profile they used.
+  BuildCreate:
+    label: Build / Create Cheat Mode
+    desc: Enable Build/Create cheat mode globally.
+  CreativeMenuEnabled:
+    label: Creative Menu Enabled
+    desc: Grant all players access to the in-game Creative item menu.
+  TwitchServerPermission:
+    label: Twitch Integration Permission
+    desc: Required permission level to use Twitch integration on the server.
+  TwitchBloodMoonAllowed:
+    label: Allow Twitch During Blood Moon
+    desc: Whether Twitch integration actions are allowed during Blood Moon hordes.
+  EnemySpawnMode:
+    label: Enable Enemy Spawning
+    desc: Enable or disable zombie enemy spawning across the world.
+  EnemyDifficulty:
+    label: Feral Enemy Mode
+    desc: Controls whether standard zombies spawn as normal or feral.
+  ZombieFeralSense:
+    label: Zombie Feral Sense
+    desc: Heightened zombie detection range during day, night, or both.
+  AISmellMode:
+    label: Zombie Meat Smell Sensitivity
+    desc: Controls how aggressively zombies detect and move toward players carrying raw meat.
+  ZombieMove:
+    label: Zombie Day Movement Speed
+    desc: Movement speed of standard zombies during daylight hours.
+  ZombieMoveNight:
+    label: Zombie Night Movement Speed
+    desc: Movement speed of standard zombies at night.
+  ZombieFeralMove:
+    label: Feral Zombie Movement Speed
+    desc: Movement speed of feral zombies.
+  ZombieBMMove:
+    label: Blood Moon Zombie Movement Speed
+    desc: Movement speed of Blood Moon horde zombies.
+  BloodMoonFrequency:
+    label: Blood Moon Frequency (Days)
+    desc: In-game days between Blood Moon hordes (0 = disable Blood Moons).
+  BloodMoonRange:
+    label: Blood Moon Random Range (Days)
+    desc: Random deviation in days added to BloodMoonFrequency (0 = exact interval).
+  BloodMoonWarning:
+    label: Blood Moon Warning Hour
+    desc: In-game hour when the day counter turns red on Blood Moon day (-1 = never).
+  BloodMoonEnemyCount:
+    label: Blood Moon Zombies Per Player
+    desc: Max simultaneous Blood Moon zombies alive per player (4 - 64).
+  BlockDamagePlayer:
+    label: Player Block Damage (%)
+    desc: Multiplier in percent for damage dealt by players to blocks (100 = normal).
+  BlockDamageAI:
+    label: Zombie Block Damage (%)
+    desc: Multiplier in percent for damage dealt by zombies to blocks (100 = normal).
+  BlockDamageAIBM:
+    label: Blood Moon Zombie Block Damage (%)
+    desc: Multiplier in percent for damage dealt by zombies to blocks during Blood Moons.
+  LootAbundance:
+    label: Loot Abundance (%)
+    desc: Loot quantity multiplier in percent (100 = normal).
+  LootRespawnDays:
+    label: Loot Respawn Cycle (Days)
+    desc: In-game days before looted containers respawn (-1 or 0 = never respawn).
+  AirDropFrequency:
+    label: Air Drop Frequency (Days)
+    desc: In-game days between supply plane air drops (0 = disabled, default 3).
+  AirDropMarker:
+    label: Show Air Drop Marker on Map
+    desc: Mark supply crates on the map and compass when dropped.
+  MaxSpawnedZombies:
+    label: Max Spawned Zombies (Global)
+    desc: Global cap on active zombies across the world (values > 80 significantly impact CPU).
+  MaxSpawnedAnimals:
+    label: Max Spawned Animals (Global)
+    desc: Global cap on active wildlife across the world.
+  ServerMaxAllowedViewDistance:
+    label: Max Allowed View Distance
+    desc: Maximum view distance a client may request (6 - 12).
+  MaxQueuedMeshLayers:
+    label: Max Queued Mesh Layers
+    desc: Max chunk mesh layers enqueued during mesh generation.
+  MaxUncoveredMapChunksPerPlayer:
+    label: Max Uncovered Map Chunks / Player
+    desc: Max map chunks uncovered per player (default 131072 = 32 km²).
+  DynamicMeshEnabled:
+    label: Dynamic Mesh Enabled
+    desc: Enable distant Dynamic Mesh rendering system.
+  DynamicMeshLandClaimOnly:
+    label: Dynamic Mesh in Land Claims Only
+    desc: Restrict Dynamic Mesh updates to player Land Claim areas.
+  DynamicMeshLandClaimBuffer:
+    label: Dynamic Mesh Land Claim Buffer
+    desc: Dynamic Mesh Land Claim chunk radius.
+  DynamicMeshMaxItemCache:
+    label: Dynamic Mesh Max Item Cache
+    desc: How many Dynamic Mesh items can be processed concurrently.
+  DynamicMeshMaxRegionCache:
+    label: Dynamic Mesh Max Region Cache
+    desc: How many Dynamic Mesh regions are cached concurrently in RAM.
+  DynamicMeshDistance:
+    label: Dynamic Mesh View Distance (Meters)
+    desc: Maximum distance in meters at which Dynamic Meshes are rendered (default 1000).
+  DynamicMeshUseImposters:
+    label: Dynamic Mesh Use Imposters
+    desc: Use distant POI imposters alongside Dynamic Mesh.
+  LandClaimCount:
+    label: Max Land Claims Per Player
+    desc: Maximum allowed active Land Claim keystones per player.
+  LandClaimSize:
+    label: Land Claim Size (Blocks)
+    desc: Size in blocks protected by a single keystone.
+  LandClaimDeadZone:
+    label: Land Claim Dead Zone (Blocks)
+    desc: Minimum distance in blocks between non-allied keystones.
+  LandClaimExpiryTime:
+    label: Land Claim Expiry (Real Days)
+    desc: Real-world days a player can be offline before their claims expire.
+  LandClaimDecayMode:
+    label: Land Claim Decay Mode
+    desc: Controls how offline players' land claims decay.
+  LandClaimOnlineDurabilityModifier:
+    label: Online Claim Hardness Multiplier
+    desc: Protected claim block hardness multiplier when owner is online (0 = infinite).
+  LandClaimOfflineDurabilityModifier:
+    label: Offline Claim Hardness Multiplier
+    desc: Protected claim block hardness multiplier when owner is offline (0 = infinite).
+  LandClaimOfflineDelay:
+    label: Offline Claim Transition Delay (Min)
+    desc: Minutes after logout before claim hardness transitions from online to offline.
+  EACEnabled:
+    label: Easy Anti-Cheat (EAC)
+    desc: Enables/Disables EasyAntiCheat.
+  IgnoreEOSSanctions:
+    label: Ignore EOS Sanctions
+    desc: Ignore Epic Online Services sanctions when allowing players to join.
+  TelnetEnabled:
+    label: Enable Telnet Administration
+    desc: Required by Auger for safe world-saving stops and live player kick/ban management.
+  TelnetPort:
+    label: Telnet Port
+    desc: TCP port for Telnet administration.
+  TelnetPassword:
+    label: Telnet Password
+    desc: Password required to authenticate with the server Telnet port.
+  TelnetFailedLoginLimit:
+    label: Telnet Failed Login Limit
+    desc: Wrong password attempts from a single remote client before blocking.
+  TelnetFailedLoginsBlocktime:
+    label: Telnet Failed Login Block (Sec)
+    desc: How long in seconds a Telnet brute-force block persists.
+  TerminalWindowEnabled:
+    label: Terminal Window Enabled
+    desc: Show a separate pop-up Unity terminal window on Windows (keep false when managed by Auger so closing the pop-up does not shut down the server).
+  WebDashboardEnabled:
+    label: Enable Web Dashboard
+    desc: Enable/disable the built-in web dashboard.
+  WebDashboardPort:
+    label: Web Dashboard Port
+    desc: Port of the built-in web dashboard.
+  WebDashboardUrl:
+    label: Web Dashboard External URL
+    desc: Optional external reverse-proxy URL (e.g. https://panel.example.com:1234/).
+  EnableMapRendering:
+    label: Enable Map Tile Rendering
+    desc: Render map tile images while exploring (used by Web Dashboard map view).
+  HideCommandExecutionLog:
+    label: Hide Command Execution Log
+    desc: 0 = show all, 1 = hide from Telnet/Web, 2 = also hide from clients, 3 = hide all.
+  AdminFileName:
+    label: Admin XML Filename
+    desc: Server admin XML filename inside UserDataFolder/Saves (plain filename only, e.g. serveradmin.xml; relative paths like ../ are rejected by 7DTD v3.4+).
