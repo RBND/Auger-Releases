@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "Швидкість пересування звич
 schema.ZombieMoveNight.label: "Швидкість зомбі вночі"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (147 strings)
+# Section: Auger-Client (Mod Companion) (310 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -727,11 +727,20 @@ client.home.join_discord: "Відкрити Discord сервера"
 # English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
 client.home.join_footer_tip: "Не знаєте адресу? Запитайте в адміністратора або в Discord сервера. Ваші власні моди залишаться в безпеці."
 
-# English: "Enter the server's address and Auger-Client gets your game ready."
-client.home.join_subtitle: "Введіть адресу сервера, і Auger-Client підготує вашу гру."
+# English: "Enter the server's address and Auger downloads the right mods for you."
+client.home.join_subtitle: "Введіть адресу сервера, і Auger завантажить потрібні моди за вас."
 
 # English: "Join a server"
 client.home.join_title: "Приєднатися до сервера"
+
+# English: "Launch options"
+client.home.launch_options: "Параметри запуску"
+
+# English: "Install another game version (e.g. experimental) or add an existing folder"
+client.home.manage_versions_hint: "Встановити іншу версію гри (наприклад, експериментальну) або додати наявну теку"
+
+# English: "Manage versions"
+client.home.manage_versions_link: "Керування версіями"
 
 # English: "%{count} mod(s) need help from the server admin (see below)."
 client.home.mods_need_admin: "Для %{count} мод(ів) потрібна допомога адміністратора (див. нижче)."
@@ -766,6 +775,9 @@ client.home.open_all_hint: "Відкрити сторінки всіх моді�
 # English: "Open API key page"
 client.home.open_api_key_page: "Відкрити сторінку API-ключа"
 
+# English: "or"
+client.home.or_divider: "або"
+
 # English: "Starts the game with EasyAntiCheat off and connects you automatically."
 client.home.play_eac_off_note: "Запускає гру без EasyAntiCheat та автоматично підключає вас."
 
@@ -784,6 +796,9 @@ client.home.recent: "Нещодавні:"
 # English: "Re-check the server for mod changes"
 client.home.recheck_server_hint: "Перевірити зміни модів на сервері"
 
+# English: "Searching for 7 Days to Die..."
+client.home.searching_game: "Пошук 7 Days to Die..."
+
 # English: "Server address"
 client.home.server_address: "Адреса сервера"
 
@@ -792,6 +807,30 @@ client.home.server_password: "Пароль сервера"
 
 # English: "The password you use to join in-game"
 client.home.server_password_hint: "Пароль для входу в гру"
+
+# English: "Start 7 Days to Die for single-player, co-op, or a server that doesn't use Auger."
+client.home.standalone_desc: "Запустіть 7 Days to Die для одиночної гри, кооперативу або сервера без Auger."
+
+# English: "Direct Connect:"
+client.home.standalone_direct: "Пряме підключення:"
+
+# English: "Optional IP:Port (e.g. 192.168.1.10:26900)"
+client.home.standalone_direct_hint: "Необов'язково IP:Порт (наприклад, 192.168.1.10:26900)"
+
+# English: "Use Easy Anti-Cheat (EAC)"
+client.home.standalone_eac: "Використовувати Easy Anti-Cheat (EAC)"
+
+# English: "Turn off when playing with Harmony/DLL mods or EAC-disabled servers."
+client.home.standalone_eac_hint: "Вимкніть, якщо граєте з модами Harmony/DLL або на серверах без EAC."
+
+# English: "Launch 7 Days to Die"
+client.home.standalone_launch: "Запустити 7 Days to Die"
+
+# English: "Play without a server"
+client.home.standalone_title: "Грати без сервера"
+
+# English: "Game version"
+client.home.standalone_version: "Версія гри"
 
 # English: "Sync mods"
 client.home.sync_mods: "Синхронізувати моди"
@@ -810,6 +849,48 @@ client.home.tier_premium_desc: "моди завантажуються та вс�
 
 # English: "Nexus Premium:"
 client.home.tier_premium_title: "Nexus Преміум:"
+
+# English: "Game version:"
+client.home.version_check_label: "Версія гри:"
+
+# English: "Install %{branch}"
+client.home.version_install_btn: "Встановити %{branch}"
+
+# English: "Launch Anyway"
+client.home.version_launch_anyway: "Однаково запустити"
+
+# English: "Manage Game Versions..."
+client.home.version_manage_btn: "Керування версіями гри..."
+
+# English: "MATCHED"
+client.home.version_matched_badge: "ЗБІГАЄТЬСЯ"
+
+# English: "(branch: %{branch})"
+client.home.version_matched_branch: "(гілка: %{branch})"
+
+# English: "VERSION MISMATCH"
+client.home.version_mismatch_badge: "ВЕРСІЯ НЕ ЗБІГАЄТЬСЯ"
+
+# English: "This server runs branch '%{branch}', which isn't installed yet (active: %{active})."
+client.home.version_missing_msg: "Цей сервер використовує гілку '%{branch}', яку ще не встановлено (активна: %{active})."
+
+# English: "Switch Version"
+client.home.version_switch_btn: "Змінити версію"
+
+# English: "SWITCH VERSION"
+client.home.version_switch_recommended_badge: "ЗМІНІТЬ ВЕРСІЮ"
+
+# English: "Active version '%{active}' differs from server branch '%{branch}'."
+client.home.version_switch_recommended_msg: "Активна версія '%{active}' відрізняється від гілки сервера '%{branch}'."
+
+# English: "Switch to %{label}"
+client.home.version_switch_to: "Перейти на %{label}"
+
+# English: "UNKNOWN"
+client.home.version_unknown_badge: "НЕВІДОМО"
+
+# English: "Server branch could not be verified automatically."
+client.home.version_unknown_msg: "Не вдалося автоматично перевірити гілку сервера."
 
 # English: "View all mods"
 client.home.view_all_mods: "Усі моди"
@@ -841,6 +922,33 @@ client.mod_status.unavailable: "Недоступний"
 # English: "Update"
 client.mod_status.update: "Оновити"
 
+# English: "Add mods to your library"
+client.my_mods.add_mods_title: "Додати моди до бібліотеки"
+
+# English: "Add mods"
+client.my_mods.add_mods_toggle: "Додати моди"
+
+# English: "Close"
+client.my_mods.close: "Закрити"
+
+# English: "GAME VER"
+client.my_mods.col_game_ver: "ВЕР. ГРИ"
+
+# English: "Clear (Any)"
+client.my_mods.compat_versions_clear: "Очистити (Будь-яка)"
+
+# English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
+client.my_mods.compat_versions_hint: "Через кому (напр. alpha21, v1.4, v3.x) - порожньо для Будь-яка"
+
+# English: "Compatible versions"
+client.my_mods.compat_versions_label: "Сумісні версії"
+
+# English: "Save"
+client.my_mods.compat_versions_save: "Зберегти"
+
+# English: "Updated compatible game versions for '%{name}'."
+client.my_mods.compat_versions_saved_toast: "Оновлено сумісні версії гри для '%{name}'."
+
 # English: "Yes, delete it"
 client.my_mods.confirm_delete: "Так, видалити"
 
@@ -856,6 +964,21 @@ client.my_mods.empty_subtitle: "Натисніть «+ Встановити мо
 # English: "Add your own mods"
 client.my_mods.empty_title: "Додайте власні моди"
 
+# English: "Any"
+client.my_mods.game_ver_any: "Будь-яка"
+
+# English: "Install"
+client.my_mods.install_url_btn: "Встановити"
+
+# English: "Paste a URL, GitHub repo, or Nexus link first."
+client.my_mods.install_url_empty_toast: "Спочатку вставте URL, GitHub-репозиторій або посилання Nexus."
+
+# English: "https://...zip, owner/repo, nexusmods.com/.../mods/123, or nxm://..."
+client.my_mods.install_url_hint: "https://...zip, owner/repo, nexusmods.com/.../mods/123 або nxm://..."
+
+# English: "Install from URL, GitHub repo, or Nexus link"
+client.my_mods.install_url_label: "Встановити за URL, GitHub-репозиторієм або посиланням Nexus"
+
 # English: "+ Install mod (.zip)"
 client.my_mods.install_zip: "+ Встановити мод (.zip)"
 
@@ -867,6 +990,84 @@ client.my_mods.kept_on_sync: "Зберігати при синхр."
 
 # English: "Local only"
 client.my_mods.local_only: "Лише локально"
+
+# English: "Enable anyway"
+client.my_mods.mismatch_enable_anyway: "Увімкнути все одно"
+
+# English: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
+client.my_mods.mismatch_modal_body: "Позначено для: %{tagged}\nАктивна версія гри: %{branch}\n\nУвімкнення мода для іншої версії 7 Days to Die може спричинити помилки або збої."
+
+# English: "'%{name}' is tagged for a different game version."
+client.my_mods.mismatch_modal_heading: "Мод '%{name}' позначено для іншої версії гри."
+
+# English: "Game Version Mismatch"
+client.my_mods.mismatch_modal_title: "Невідповідність версії гри"
+
+# English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
+client.my_mods.nexus_api_key_hint: "Вкажіть ваш Nexus Personal API Key у Налаштуваннях, щоб переглядати файли та встановлювати в 1 клік."
+
+# English: "Latest Added"
+client.my_mods.nexus_browse_added: "Нові моди"
+
+# English: "Browse"
+client.my_mods.nexus_browse_btn: "Огляд"
+
+# English: "Trending"
+client.my_mods.nexus_browse_trending: "Популярні"
+
+# English: "Latest Updated"
+client.my_mods.nexus_browse_updated: "Нещодавно оновлені"
+
+# English: "Download on Nexus"
+client.my_mods.nexus_file_download_web_btn: "Завантажити на Nexus"
+
+# English: "Install"
+client.my_mods.nexus_file_install_btn: "Встановити"
+
+# English: "INSTALLED"
+client.my_mods.nexus_file_installed_badge: "ВСТАНОВЛЕНО"
+
+# English: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
+client.my_mods.nexus_file_installed_library_toast: "Мод '%{slot}' встановлено в бібліотеку (для %{tags}; не увімкнено на %{branch})."
+
+# English: "Installed '%{slot}' from Nexus Mods."
+client.my_mods.nexus_file_installed_toast: "Встановлено '%{slot}' з Nexus Mods."
+
+# English: "Files..."
+client.my_mods.nexus_files_btn: "Файли..."
+
+# English: "No files found for this mod."
+client.my_mods.nexus_files_empty: "Файли для цього мода не знайдено."
+
+# English: "Loading files from Nexus Mods..."
+client.my_mods.nexus_files_loading: "Завантаження списку файлів з Nexus Mods..."
+
+# English: "Nexus Files - %{name} (#%{id})"
+client.my_mods.nexus_files_modal_title: "Файли Nexus - %{name} (#%{id})"
+
+# English: "Open Settings"
+client.my_mods.nexus_go_settings: "Відкрити Налаштування"
+
+# English: "Include old files (OLD_VERSION / ARCHIVED)"
+client.my_mods.nexus_include_old: "Показувати старі файли (OLD_VERSION / ARCHIVED)"
+
+# English: "No matching mods found on Nexus Mods."
+client.my_mods.nexus_no_results: "Відповідних модів на Nexus Mods не знайдено."
+
+# English: "Open page"
+client.my_mods.nexus_open_page: "Відкрити сторінку"
+
+# English: "Search"
+client.my_mods.nexus_search_btn: "Пошук"
+
+# English: "Search 7 Days to Die mods on Nexus..."
+client.my_mods.nexus_search_hint: "Пошук модів 7 Days to Die на Nexus..."
+
+# English: "Search Nexus Mods"
+client.my_mods.nexus_search_label: "Пошук на Nexus Mods"
+
+# English: "Searching Nexus Mods..."
+client.my_mods.nexus_searching: "Пошук на Nexus Mods..."
 
 # English: "Only my mods"
 client.my_mods.only_my_mods: "Лише мої моди"
@@ -880,14 +1081,59 @@ client.my_mods.open_library: "Відкрити теку бібліотеки"
 # English: "Every mod Auger-Client has downloaded is kept here"
 client.my_mods.open_library_hint: "Тут зберігаються всі моди, завантажені Auger-Client"
 
+# English: "Activated profile '%{name}' (%{count} mod(s))."
+client.my_mods.profile_activated_toast: "Активовано профіль '%{name}' (модів: %{count})."
+
+# English: "Target branch (optional, e.g. public, alpha21.2)"
+client.my_mods.profile_branch_hint: "Цільова гілка (необов'язково, напр. public, alpha21.2)"
+
+# English: "Create"
+client.my_mods.profile_create: "Створити"
+
+# English: "Created profile '%{name}' with %{count} mod(s)."
+client.my_mods.profile_created_toast: "Створено профіль '%{name}' (модів: %{count})."
+
+# English: "Delete"
+client.my_mods.profile_delete: "Видалити"
+
+# English: "Deleted profile '%{name}'."
+client.my_mods.profile_deleted_toast: "Профіль '%{name}' видалено."
+
+# English: "Duplicate"
+client.my_mods.profile_duplicate: "Дублювати"
+
+# English: "Prefer EAC Off"
+client.my_mods.profile_eac_off: "Віддавати перевагу без EAC"
+
+# English: "Enter a profile name first."
+client.my_mods.profile_name_empty_toast: "Спочатку введіть назву профілю."
+
+# English: "Profile name (e.g. Solo A21)"
+client.my_mods.profile_name_hint: "Назва профілю (напр. Solo A21)"
+
+# English: "New"
+client.my_mods.profile_new: "Новий"
+
 # English: "Now: %{profile}"
 client.my_mods.profile_now: "Зараз: %{profile}"
 
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "Які моди повинна завантажувати гра?"
 
+# English: "Save current"
+client.my_mods.profile_save: "Зберегти поточний"
+
+# English: "Save currently enabled mods and active game branch to this profile"
+client.my_mods.profile_save_hint: "Зберегти поточні увімкнені моди та активну гілку гри в цей профіль"
+
+# English: "Saved %{count} mod(s) to profile '%{name}'."
+client.my_mods.profile_saved_toast: "Збережено модів (%{count}) у профіль '%{name}'."
+
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "Моди сервера (%{name})"
+
+# English: "Slot"
+client.my_mods.slot_label: "Слот"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "Моди, встановлені вами власноруч (наприклад, HUD). Вони зберігаються у вашій бібліотеці."
@@ -901,6 +1147,9 @@ client.my_mods.toggle_off_hint: "Вимкнути (залишиться в бі�
 # English: "Turn on (and keep it on when you sync with a server)"
 client.my_mods.toggle_on_hint: "Увімкнути (і залишати увімкненим при синхронізації)"
 
+# English: "Installed %{count} mod(s) into your library: %{slots}."
+client.my_mods.url_installed_toast: "Встановлено модів (%{count}) у бібліотеку: %{slots}."
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "Без модів (ваніль)"
 
@@ -909,6 +1158,9 @@ client.my_mods.vanilla_hint: "Грати у звичайну гру. Нічог�
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "Ваші моди (%{count})"
+
+# English: "Game versions"
+client.nav.game_versions: "Версії гри"
 
 # English: "Home"
 client.nav.home: "Головна"
@@ -1090,6 +1342,9 @@ client.settings.use_auger_client: "Використовувати Auger-Client"
 # English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
 client.settings.use_auger_client_hint: "Дозволяє Auger-Client перехоплювати 'Mod Manager Download' (nxm://)"
 
+# English: "Game version"
+client.sidebar.game_version: "Версія гри"
+
 # English: "Not connected"
 client.sidebar.not_connected: "Не підключено"
 
@@ -1101,6 +1356,240 @@ client.sidebar.profile: "Профіль"
 
 # English: "Server"
 client.sidebar.server: "Сервер"
+
+# English: "IN USE"
+client.versions.active_badge: "ВИКОРИСТОВУЄТЬСЯ"
+
+# English: "Add a folder I already have..."
+client.versions.add_existing: "Додати наявну теку..."
+
+# English: "Register an existing 7 Days to Die installation folder"
+client.versions.add_existing_hint: "Зареєструвати наявну теку встановлення 7 Days to Die"
+
+# English: "Added game version at %{path}."
+client.versions.added_toast: "Версію гри додано: %{path}."
+
+# English: "Advanced options"
+client.versions.advanced: "Додаткові параметри"
+
+# English: "Branch: %{branch}"
+client.versions.branch_label: "Гілка: %{branch}"
+
+# English: " · Build %{build}"
+client.versions.build_label: " · Збірка %{build}"
+
+# English: "Cancel"
+client.versions.cancel_btn: "Скасувати"
+
+# English: "Cancel"
+client.versions.cancel_install: "Скасувати"
+
+# English: "Close"
+client.versions.close_panel: "Закрити"
+
+# English: "Confirm Remove"
+client.versions.confirm_remove_btn: "Підтвердити видалення"
+
+# English: "Remove '%{label}' from Auger's list? External folder '%{path}' will NOT be deleted from disk."
+client.versions.confirm_remove_external: "Прибрати '%{label}' зі списку Auger? Зовнішню теку '%{path}' НЕ буде видалено з диска."
+
+# English: "Delete '%{label}' and its files from disk? (%{path})"
+client.versions.confirm_remove_managed: "Видалити '%{label}' та її файли з диска? (%{path})"
+
+# English: "Remove Game Version"
+client.versions.confirm_remove_title: "Видалення версії гри"
+
+# English: "Copied %{count} file(s) from Steam UserData."
+client.versions.copied_userdata_toast: "Скопійовано файлів з UserData Steam: %{count}."
+
+# English: "Bring my saves and profiles over from my Steam copy"
+client.versions.copy_saves_on_install: "Перенести мої збереження та профілі з копії Steam"
+
+# English: "Copy my saves from Steam"
+client.versions.copy_userdata: "Скопіювати збереження зі Steam"
+
+# English: "Copy your Saves and Profiles from the default Steam 7DaysToDie folder into this version (never overwrites existing files)."
+client.versions.copy_userdata_hint: "Копіює ваші збереження та профілі зі стандартної теки 7DaysToDie Steam у цю версію (наявні файли ніколи не перезаписуються)."
+
+# English: "Download & Install"
+client.versions.download_install: "Завантажити й встановити"
+
+# English: "Enter your Steam Guard code first."
+client.versions.guard_code_empty: "Спочатку введіть код Steam Guard."
+
+# English: "Enter 2FA / Email Steam Guard code"
+client.versions.guard_code_hint: "Код Steam Guard (2FA / e-mail)"
+
+# English: "Steam Guard Verification Required"
+client.versions.guard_prompt_title: "Потрібне підтвердження Steam Guard"
+
+# English: "+ Install another version"
+client.versions.install_another: "+ Встановити іншу версію"
+
+# English: "Download a different game version (experimental, older builds) alongside your current one"
+client.versions.install_another_hint: "Завантажити іншу версію гри (експериментальну, старі збірки) поруч із поточною"
+
+# English: "Downloads a second copy of the game next to your current one. Your Steam copy isn't touched."
+client.versions.install_desc: "Завантажує другу копію гри поруч із поточною. Вашу копію Steam не буде змінено."
+
+# English: "Install output"
+client.versions.install_log: "Вивід встановлення"
+
+# English: "Downloads the client (Steam AppID 251570) with DepotDownloader into its own folder, with its own UserData folder."
+client.versions.install_tech_note: "Завантажує клієнт (Steam AppID 251570) через DepotDownloader в окрему теку з власною текою UserData."
+
+# English: "Install another version"
+client.versions.install_title: "Встановити іншу версію"
+
+# English: "Auger hasn't found 7 Days to Die yet. Add the folder you already have, or download a copy below."
+client.versions.installed_empty: "Auger ще не знайшов 7 Days to Die. Додайте наявну теку або завантажте копію нижче."
+
+# English: "Installed versions"
+client.versions.installed_title: "Встановлені версії"
+
+# English: "Installed '%{label}' and set it as active."
+client.versions.installed_toast: "'%{label}' встановлено та вибрано активною."
+
+# English: "Installing..."
+client.versions.installing: "Встановлення..."
+
+# English: "Auger uses your normal Steam copy of the game. If a server you join runs a different version (for example experimental, or an older build), Auger will tell you on Home and help you install it. You can also install one yourself below."
+client.versions.intro_desc: "Auger використовує вашу звичайну копію гри в Steam. Якщо сервер, до якого ви приєднуєтеся, працює на іншій версії (наприклад, експериментальній або старій збірці), Auger повідомить про це на Головній і допоможе її встановити. Також можна встановити версію самостійно нижче."
+
+# English: "Most players don't need anything here"
+client.versions.intro_title: "Більшості гравців тут нічого не потрібно"
+
+# English: "No 7 Days to Die executable found in %{path}."
+client.versions.invalid_folder_toast: "У %{path} не знайдено виконуваний файл 7 Days to Die."
+
+# English: "ISOLATED"
+client.versions.isolated_badge: "ІЗОЛЬОВАНА"
+
+# English: "Folder you added. Uses your usual saves and mods."
+client.versions.kind_external: "Додана вами тека. Використовує ваші звичайні збереження та моди."
+
+# English: "Separate copy managed by Auger. Keeps its own saves and mods."
+client.versions.kind_isolated: "Окрема копія під керуванням Auger. Має власні збереження та моди."
+
+# English: "Your normal Steam copy. Uses your usual saves and mods."
+client.versions.kind_steam: "Ваша звичайна копія Steam. Використовує ваші звичайні збереження та моди."
+
+# English: "Username & password"
+client.versions.login_credentials: "Логін і пароль"
+
+# English: "Login Method"
+client.versions.login_method: "Спосіб входу"
+
+# English: "Steam Mobile App QR code (recommended)"
+client.versions.login_qr: "QR-код у застосунку Steam Mobile (рекомендовано)"
+
+# English: "No password needed. Click Download & Install, then scan the code that appears with the Steam Mobile App."
+client.versions.login_qr_desc: "Пароль не потрібен. Натисніть «Завантажити й встановити», потім відскануйте код у застосунку Steam Mobile."
+
+# English: "Saved session"
+client.versions.login_saved: "Збережена сесія"
+
+# English: "More..."
+client.versions.more_menu: "Ще..."
+
+# English: "Open folder"
+client.versions.open_folder: "Відкрити теку"
+
+# English: "Your password goes straight to Steam's downloader. Auger never saves or logs it."
+client.versions.password_privacy: "Пароль передається безпосередньо завантажувачу Steam. Auger ніколи його не зберігає і не записує в журнал."
+
+# English: "Connecting to Steam to generate QR code..."
+client.versions.qr_connecting: "Підключення до Steam для створення QR-коду..."
+
+# English: "Open Steam Mobile App -> Steam Guard -> Scan QR Code."
+client.versions.qr_instructions: "Відкрийте Steam Mobile -> Steam Guard -> Сканувати QR-код."
+
+# English: "Open Steam QR Link"
+client.versions.qr_open_link: "Відкрити QR-посилання Steam"
+
+# English: "Scan QR Code with Steam Mobile App"
+client.versions.qr_title: "Відскануйте QR-код у застосунку Steam Mobile"
+
+# English: "Refresh"
+client.versions.refresh_versions: "Оновити"
+
+# English: "Reload the list of versions from Steam"
+client.versions.refresh_versions_hint: "Заново завантажити список версій зі Steam"
+
+# English: "Remove"
+client.versions.remove: "Видалити"
+
+# English: "Removed '%{label}'."
+client.versions.removed_toast: "'%{label}' видалено."
+
+# English: "Use this version"
+client.versions.set_active: "Використовувати цю версію"
+
+# English: "Play and sync mods with this version from now on"
+client.versions.set_active_hint: "Відтепер грати й синхронізувати моди з цією версією"
+
+# English: "Steam needs to confirm you own 7 Days to Die before it allows the download."
+client.versions.steam_account_desc: "Steam має підтвердити, що у вас є 7 Days to Die, перш ніж дозволити завантаження."
+
+# English: "Steam Account"
+client.versions.steam_account_title: "Обліковий запис Steam"
+
+# English: "STEAM"
+client.versions.steam_badge: "STEAM"
+
+# English: "Steam Password"
+client.versions.steam_password: "Пароль Steam"
+
+# English: "Leave empty only when using a saved Steam session"
+client.versions.steam_password_hint: "Залиште порожнім лише за збереженої сесії Steam"
+
+# English: "Enter your Steam password, or enable saved Steam session."
+client.versions.steam_password_missing: "Введіть пароль Steam або скористайтеся збереженою сесією Steam."
+
+# English: "Steam Username"
+client.versions.steam_username: "Логін Steam"
+
+# English: "Your Steam login name"
+client.versions.steam_username_hint: "Ваше ім'я для входу в Steam"
+
+# English: "Enter your Steam username first."
+client.versions.steam_username_missing: "Спочатку введіть логін Steam."
+
+# English: "Choose a version"
+client.versions.step_choose: "Виберіть версію"
+
+# English: "Sign in to Steam"
+client.versions.step_signin: "Увійдіть у Steam"
+
+# English: "Submit Code"
+client.versions.submit_code: "Надіслати код"
+
+# English: "Keep more than one copy of 7 Days to Die installed and pick which one to play."
+client.versions.subtitle: "Тримайте встановленими кілька копій 7 Days to Die і вибирайте, в яку грати."
+
+# English: "Switched active game version to '%{label}'."
+client.versions.switched_toast: "Активну версію гри змінено на '%{label}'."
+
+# English: "Install folder"
+client.versions.target_folder: "Тека встановлення"
+
+# English: "Game Versions"
+client.versions.title: "Версії гри"
+
+# English: "Use saved Steam session (no password)"
+client.versions.use_saved_session: "Використати збережену сесію Steam (без пароля)"
+
+# English: "Uses the cached login token saved by DepotDownloader from a previous sign-in."
+client.versions.use_saved_session_hint: "Використовує токен входу, збережений DepotDownloader під час попереднього входу."
+
+# English: "Verify downloaded files (-validate)"
+client.versions.validate_files: "Перевірити завантажені файли (-validate)"
+
+# English: "Check every downloaded file after install. Slower, but catches corrupted downloads."
+client.versions.validate_files_hint: "Перевіряє кожен завантажений файл після встановлення. Повільніше, але виявляє пошкоджені завантаження."
+
+# English: "Version / Branch"
+client.versions.version_label: "Версія / Гілка"
 
 # ==============================================================================
 # Section: Command Line Interface (14 strings)

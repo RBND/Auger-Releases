@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "普通丧尸在夜晚的移动速度。"
 schema.ZombieMoveNight.label: "丧尸夜晚移动速度"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (147 strings)
+# Section: Auger-Client (Mod Companion) (310 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -727,11 +727,20 @@ client.home.join_discord: "加入服务器 Discord"
 # English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
 client.home.join_footer_tip: "不知道地址？询问服主或查看服务器 Discord。您的个人模组会安全保留，可随时在“我的模组”中重新启用。"
 
-# English: "Enter the server's address and Auger-Client gets your game ready."
-client.home.join_subtitle: "输入服务器地址，Auger-Client 将自动为您配置游戏模组。"
+# English: "Enter the server's address and Auger downloads the right mods for you."
+client.home.join_subtitle: "输入服务器地址，Auger 会为您下载所需的模组。"
 
 # English: "Join a server"
 client.home.join_title: "加入服务器"
+
+# English: "Launch options"
+client.home.launch_options: "启动选项"
+
+# English: "Install another game version (e.g. experimental) or add an existing folder"
+client.home.manage_versions_hint: "安装其他游戏版本（例如实验版）或添加已有文件夹"
+
+# English: "Manage versions"
+client.home.manage_versions_link: "管理版本"
 
 # English: "%{count} mod(s) need help from the server admin (see below)."
 client.home.mods_need_admin: "有 %{count} 个模组需要服主协助提供（见下方）。"
@@ -766,6 +775,9 @@ client.home.open_all_hint: "在浏览器中一次性打开所有模组页面"
 # English: "Open API key page"
 client.home.open_api_key_page: "打开 API 密钥页面"
 
+# English: "or"
+client.home.or_divider: "或"
+
 # English: "Starts the game with EasyAntiCheat off and connects you automatically."
 client.home.play_eac_off_note: "将以关闭 EasyAntiCheat 模式启动游戏并自动连接。"
 
@@ -784,6 +796,9 @@ client.home.recent: "最近连接："
 # English: "Re-check the server for mod changes"
 client.home.recheck_server_hint: "重新检查服务器模组更新"
 
+# English: "Searching for 7 Days to Die..."
+client.home.searching_game: "正在查找 7 Days to Die..."
+
 # English: "Server address"
 client.home.server_address: "服务器地址"
 
@@ -792,6 +807,30 @@ client.home.server_password: "服务器密码"
 
 # English: "The password you use to join in-game"
 client.home.server_password_hint: "加入游戏时使用的密码"
+
+# English: "Start 7 Days to Die for single-player, co-op, or a server that doesn't use Auger."
+client.home.standalone_desc: "以单人、合作或不使用 Auger 的服务器模式启动 7 Days to Die。"
+
+# English: "Direct Connect:"
+client.home.standalone_direct: "直连："
+
+# English: "Optional IP:Port (e.g. 192.168.1.10:26900)"
+client.home.standalone_direct_hint: "可选 IP:端口（例如 192.168.1.10:26900）"
+
+# English: "Use Easy Anti-Cheat (EAC)"
+client.home.standalone_eac: "使用 Easy Anti-Cheat (EAC)"
+
+# English: "Turn off when playing with Harmony/DLL mods or EAC-disabled servers."
+client.home.standalone_eac_hint: "使用 Harmony/DLL 模组或在未启用 EAC 的服务器上游玩时请关闭。"
+
+# English: "Launch 7 Days to Die"
+client.home.standalone_launch: "启动 7 Days to Die"
+
+# English: "Play without a server"
+client.home.standalone_title: "不连接服务器游玩"
+
+# English: "Game version"
+client.home.standalone_version: "游戏版本"
 
 # English: "Sync mods"
 client.home.sync_mods: "同步模组"
@@ -810,6 +849,48 @@ client.home.tier_premium_desc: "模组将全自动下载并安装。"
 
 # English: "Nexus Premium:"
 client.home.tier_premium_title: "Nexus 高级会员："
+
+# English: "Game version:"
+client.home.version_check_label: "游戏版本："
+
+# English: "Install %{branch}"
+client.home.version_install_btn: "安装 %{branch}"
+
+# English: "Launch Anyway"
+client.home.version_launch_anyway: "仍然启动"
+
+# English: "Manage Game Versions..."
+client.home.version_manage_btn: "管理游戏版本..."
+
+# English: "MATCHED"
+client.home.version_matched_badge: "已匹配"
+
+# English: "(branch: %{branch})"
+client.home.version_matched_branch: "（分支：%{branch}）"
+
+# English: "VERSION MISMATCH"
+client.home.version_mismatch_badge: "版本不匹配"
+
+# English: "This server runs branch '%{branch}', which isn't installed yet (active: %{active})."
+client.home.version_missing_msg: "此服务器使用分支“%{branch}”，该分支尚未安装（当前：%{active}）。"
+
+# English: "Switch Version"
+client.home.version_switch_btn: "切换版本"
+
+# English: "SWITCH VERSION"
+client.home.version_switch_recommended_badge: "建议切换版本"
+
+# English: "Active version '%{active}' differs from server branch '%{branch}'."
+client.home.version_switch_recommended_msg: "当前版本“%{active}”与服务器分支“%{branch}”不同。"
+
+# English: "Switch to %{label}"
+client.home.version_switch_to: "切换到 %{label}"
+
+# English: "UNKNOWN"
+client.home.version_unknown_badge: "未知"
+
+# English: "Server branch could not be verified automatically."
+client.home.version_unknown_msg: "无法自动验证服务器分支。"
 
 # English: "View all mods"
 client.home.view_all_mods: "查看全部模组"
@@ -841,6 +922,33 @@ client.mod_status.unavailable: "不可用"
 # English: "Update"
 client.mod_status.update: "可更新"
 
+# English: "Add mods to your library"
+client.my_mods.add_mods_title: "将模组添加到您的模组库"
+
+# English: "Add mods"
+client.my_mods.add_mods_toggle: "添加模组"
+
+# English: "Close"
+client.my_mods.close: "关闭"
+
+# English: "GAME VER"
+client.my_mods.col_game_ver: "游戏版本"
+
+# English: "Clear (Any)"
+client.my_mods.compat_versions_clear: "清除 (任意)"
+
+# English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
+client.my_mods.compat_versions_hint: "逗号分隔 (如 alpha21, v1.4, v3.x) - 留空表示任意版本"
+
+# English: "Compatible versions"
+client.my_mods.compat_versions_label: "兼容游戏版本"
+
+# English: "Save"
+client.my_mods.compat_versions_save: "保存"
+
+# English: "Updated compatible game versions for '%{name}'."
+client.my_mods.compat_versions_saved_toast: "已更新 '%{name}' 的兼容游戏版本。"
+
 # English: "Yes, delete it"
 client.my_mods.confirm_delete: "确认删除"
 
@@ -856,6 +964,21 @@ client.my_mods.empty_subtitle: "点击“+ 安装模组 (.zip)”添加您自行
 # English: "Add your own mods"
 client.my_mods.empty_title: "添加您自己的模组"
 
+# English: "Any"
+client.my_mods.game_ver_any: "任意"
+
+# English: "Install"
+client.my_mods.install_url_btn: "安装"
+
+# English: "Paste a URL, GitHub repo, or Nexus link first."
+client.my_mods.install_url_empty_toast: "请先粘贴 URL、GitHub 仓库或 Nexus 链接。"
+
+# English: "https://...zip, owner/repo, nexusmods.com/.../mods/123, or nxm://..."
+client.my_mods.install_url_hint: "https://...zip、owner/repo、nexusmods.com/.../mods/123 或 nxm://..."
+
+# English: "Install from URL, GitHub repo, or Nexus link"
+client.my_mods.install_url_label: "从 URL、GitHub 仓库或 Nexus 链接安装"
+
 # English: "+ Install mod (.zip)"
 client.my_mods.install_zip: "+ 安装模组 (.zip)"
 
@@ -867,6 +990,84 @@ client.my_mods.kept_on_sync: "同步时保留"
 
 # English: "Local only"
 client.my_mods.local_only: "仅本地"
+
+# English: "Enable anyway"
+client.my_mods.mismatch_enable_anyway: "仍然启用"
+
+# English: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
+client.my_mods.mismatch_modal_body: "标记版本：%{tagged}\n当前游戏版本：%{branch}\n\n启用为其他版本《七日杀》制作的模组可能会导致错误或崩溃。"
+
+# English: "'%{name}' is tagged for a different game version."
+client.my_mods.mismatch_modal_heading: "'%{name}' 标记适用于其他游戏版本。"
+
+# English: "Game Version Mismatch"
+client.my_mods.mismatch_modal_title: "游戏版本不匹配"
+
+# English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
+client.my_mods.nexus_api_key_hint: "请在设置中填入您的 Nexus 个人 API 密钥，即可查看文件列表并一键安装。"
+
+# English: "Latest Added"
+client.my_mods.nexus_browse_added: "最新发布"
+
+# English: "Browse"
+client.my_mods.nexus_browse_btn: "浏览"
+
+# English: "Trending"
+client.my_mods.nexus_browse_trending: "热门趋势"
+
+# English: "Latest Updated"
+client.my_mods.nexus_browse_updated: "最近更新"
+
+# English: "Download on Nexus"
+client.my_mods.nexus_file_download_web_btn: "在 Nexus 下载"
+
+# English: "Install"
+client.my_mods.nexus_file_install_btn: "安装"
+
+# English: "INSTALLED"
+client.my_mods.nexus_file_installed_badge: "已安装"
+
+# English: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
+client.my_mods.nexus_file_installed_library_toast: "已将 '%{slot}' 安装到模组库（标记适用于 %{tags}；未在 %{branch} 上启用）。"
+
+# English: "Installed '%{slot}' from Nexus Mods."
+client.my_mods.nexus_file_installed_toast: "已从 Nexus Mods 安装 '%{slot}'。"
+
+# English: "Files..."
+client.my_mods.nexus_files_btn: "文件..."
+
+# English: "No files found for this mod."
+client.my_mods.nexus_files_empty: "未找到此模组的文件。"
+
+# English: "Loading files from Nexus Mods..."
+client.my_mods.nexus_files_loading: "正在从 Nexus Mods 加载文件列表..."
+
+# English: "Nexus Files - %{name} (#%{id})"
+client.my_mods.nexus_files_modal_title: "Nexus 文件 - %{name} (#%{id})"
+
+# English: "Open Settings"
+client.my_mods.nexus_go_settings: "打开设置"
+
+# English: "Include old files (OLD_VERSION / ARCHIVED)"
+client.my_mods.nexus_include_old: "包含旧版本文件 (OLD_VERSION / ARCHIVED)"
+
+# English: "No matching mods found on Nexus Mods."
+client.my_mods.nexus_no_results: "在 Nexus Mods 上未找到匹配的模组。"
+
+# English: "Open page"
+client.my_mods.nexus_open_page: "打开页面"
+
+# English: "Search"
+client.my_mods.nexus_search_btn: "搜索"
+
+# English: "Search 7 Days to Die mods on Nexus..."
+client.my_mods.nexus_search_hint: "在 Nexus 上搜索 7 Days to Die 模组..."
+
+# English: "Search Nexus Mods"
+client.my_mods.nexus_search_label: "搜索 Nexus Mods"
+
+# English: "Searching Nexus Mods..."
+client.my_mods.nexus_searching: "正在搜索 Nexus Mods..."
 
 # English: "Only my mods"
 client.my_mods.only_my_mods: "仅我的模组"
@@ -880,14 +1081,59 @@ client.my_mods.open_library: "打开模组库目录"
 # English: "Every mod Auger-Client has downloaded is kept here"
 client.my_mods.open_library_hint: "Auger-Client 下载的所有模组都保存在这里"
 
+# English: "Activated profile '%{name}' (%{count} mod(s))."
+client.my_mods.profile_activated_toast: "已激活配置文件 '%{name}'（%{count} 个模组）。"
+
+# English: "Target branch (optional, e.g. public, alpha21.2)"
+client.my_mods.profile_branch_hint: "目标分支 (可选，如 public、alpha21.2)"
+
+# English: "Create"
+client.my_mods.profile_create: "创建"
+
+# English: "Created profile '%{name}' with %{count} mod(s)."
+client.my_mods.profile_created_toast: "已创建配置文件 '%{name}'（包含 %{count} 个模组）。"
+
+# English: "Delete"
+client.my_mods.profile_delete: "删除"
+
+# English: "Deleted profile '%{name}'."
+client.my_mods.profile_deleted_toast: "已删除配置文件 '%{name}'。"
+
+# English: "Duplicate"
+client.my_mods.profile_duplicate: "复制"
+
+# English: "Prefer EAC Off"
+client.my_mods.profile_eac_off: "优先关闭 EAC"
+
+# English: "Enter a profile name first."
+client.my_mods.profile_name_empty_toast: "请先输入配置文件名称。"
+
+# English: "Profile name (e.g. Solo A21)"
+client.my_mods.profile_name_hint: "配置文件名称 (如 Solo A21)"
+
+# English: "New"
+client.my_mods.profile_new: "新建"
+
 # English: "Now: %{profile}"
 client.my_mods.profile_now: "当前：%{profile}"
 
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "希望游戏加载哪些模组？"
 
+# English: "Save current"
+client.my_mods.profile_save: "保存当前"
+
+# English: "Save currently enabled mods and active game branch to this profile"
+client.my_mods.profile_save_hint: "将当前启用的模组和活动游戏分支保存到此配置文件"
+
+# English: "Saved %{count} mod(s) to profile '%{name}'."
+client.my_mods.profile_saved_toast: "已将 %{count} 个模组保存到配置文件 '%{name}'。"
+
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "服务器模组 (%{name})"
+
+# English: "Slot"
+client.my_mods.slot_label: "槽位"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "您自行安装的模组（如界面或 HUD 模组），可随时启用或禁用。"
@@ -901,6 +1147,9 @@ client.my_mods.toggle_off_hint: "关闭（保留在模组库中）"
 # English: "Turn on (and keep it on when you sync with a server)"
 client.my_mods.toggle_on_hint: "开启（并在同步服务器时保持启用）"
 
+# English: "Installed %{count} mod(s) into your library: %{slots}."
+client.my_mods.url_installed_toast: "已将 %{count} 个模组安装到模组库：%{slots}。"
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "无模组（原版）"
 
@@ -909,6 +1158,9 @@ client.my_mods.vanilla_hint: "以原版游戏启动，不会删除任何文件�
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "您的模组 (%{count})"
+
+# English: "Game versions"
+client.nav.game_versions: "游戏版本"
 
 # English: "Home"
 client.nav.home: "主页"
@@ -1090,6 +1342,9 @@ client.settings.use_auger_client: "使用 Auger-Client"
 # English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
 client.settings.use_auger_client_hint: "让 Auger-Client 接管 Nexus Mods 的 'Mod Manager Download' (nxm://) 链接"
 
+# English: "Game version"
+client.sidebar.game_version: "游戏版本"
+
 # English: "Not connected"
 client.sidebar.not_connected: "未连接"
 
@@ -1101,6 +1356,240 @@ client.sidebar.profile: "配置文件"
 
 # English: "Server"
 client.sidebar.server: "服务器"
+
+# English: "IN USE"
+client.versions.active_badge: "使用中"
+
+# English: "Add a folder I already have..."
+client.versions.add_existing: "添加已有的文件夹..."
+
+# English: "Register an existing 7 Days to Die installation folder"
+client.versions.add_existing_hint: "登记一个已有的 7 Days to Die 安装文件夹"
+
+# English: "Added game version at %{path}."
+client.versions.added_toast: "已添加位于 %{path} 的游戏版本。"
+
+# English: "Advanced options"
+client.versions.advanced: "高级选项"
+
+# English: "Branch: %{branch}"
+client.versions.branch_label: "分支：%{branch}"
+
+# English: " · Build %{build}"
+client.versions.build_label: " · 构建 %{build}"
+
+# English: "Cancel"
+client.versions.cancel_btn: "取消"
+
+# English: "Cancel"
+client.versions.cancel_install: "取消"
+
+# English: "Close"
+client.versions.close_panel: "关闭"
+
+# English: "Confirm Remove"
+client.versions.confirm_remove_btn: "确认移除"
+
+# English: "Remove '%{label}' from Auger's list? External folder '%{path}' will NOT be deleted from disk."
+client.versions.confirm_remove_external: "要从 Auger 列表中移除“%{label}”吗？外部文件夹“%{path}”不会从磁盘删除。"
+
+# English: "Delete '%{label}' and its files from disk? (%{path})"
+client.versions.confirm_remove_managed: "要从磁盘删除“%{label}”及其文件吗？（%{path}）"
+
+# English: "Remove Game Version"
+client.versions.confirm_remove_title: "移除游戏版本"
+
+# English: "Copied %{count} file(s) from Steam UserData."
+client.versions.copied_userdata_toast: "已从 Steam UserData 复制 %{count} 个文件。"
+
+# English: "Bring my saves and profiles over from my Steam copy"
+client.versions.copy_saves_on_install: "从我的 Steam 版本带入存档和配置"
+
+# English: "Copy my saves from Steam"
+client.versions.copy_userdata: "从 Steam 复制我的存档"
+
+# English: "Copy your Saves and Profiles from the default Steam 7DaysToDie folder into this version (never overwrites existing files)."
+client.versions.copy_userdata_hint: "将 Steam 默认 7DaysToDie 文件夹中的存档和配置复制到此版本（绝不覆盖已有文件）。"
+
+# English: "Download & Install"
+client.versions.download_install: "下载并安装"
+
+# English: "Enter your Steam Guard code first."
+client.versions.guard_code_empty: "请先输入 Steam Guard 验证码。"
+
+# English: "Enter 2FA / Email Steam Guard code"
+client.versions.guard_code_hint: "输入 Steam Guard 验证码（两步验证 / 邮件）"
+
+# English: "Steam Guard Verification Required"
+client.versions.guard_prompt_title: "需要 Steam Guard 验证"
+
+# English: "+ Install another version"
+client.versions.install_another: "+ 安装其他版本"
+
+# English: "Download a different game version (experimental, older builds) alongside your current one"
+client.versions.install_another_hint: "在当前版本之外下载其他游戏版本（实验版、旧构建）"
+
+# English: "Downloads a second copy of the game next to your current one. Your Steam copy isn't touched."
+client.versions.install_desc: "在当前游戏旁下载第二份游戏副本。您的 Steam 版本不会被改动。"
+
+# English: "Install output"
+client.versions.install_log: "安装输出"
+
+# English: "Downloads the client (Steam AppID 251570) with DepotDownloader into its own folder, with its own UserData folder."
+client.versions.install_tech_note: "使用 DepotDownloader 将客户端（Steam AppID 251570）下载到独立文件夹，并使用独立的 UserData 文件夹。"
+
+# English: "Install another version"
+client.versions.install_title: "安装其他版本"
+
+# English: "Auger hasn't found 7 Days to Die yet. Add the folder you already have, or download a copy below."
+client.versions.installed_empty: "Auger 尚未找到 7 Days to Die。请添加您已有的文件夹，或在下方下载一份副本。"
+
+# English: "Installed versions"
+client.versions.installed_title: "已安装的版本"
+
+# English: "Installed '%{label}' and set it as active."
+client.versions.installed_toast: "已安装“%{label}”并设为当前版本。"
+
+# English: "Installing..."
+client.versions.installing: "正在安装..."
+
+# English: "Auger uses your normal Steam copy of the game. If a server you join runs a different version (for example experimental, or an older build), Auger will tell you on Home and help you install it. You can also install one yourself below."
+client.versions.intro_desc: "Auger 使用您平常的 Steam 版游戏。如果您加入的服务器使用其他版本（例如实验版或旧构建），Auger 会在主页提示您并帮助安装。您也可以在下方自行安装。"
+
+# English: "Most players don't need anything here"
+client.versions.intro_title: "大多数玩家无需在此进行任何操作"
+
+# English: "No 7 Days to Die executable found in %{path}."
+client.versions.invalid_folder_toast: "在 %{path} 中未找到 7 Days to Die 可执行文件。"
+
+# English: "ISOLATED"
+client.versions.isolated_badge: "独立"
+
+# English: "Folder you added. Uses your usual saves and mods."
+client.versions.kind_external: "您添加的文件夹。使用您平常的存档和模组。"
+
+# English: "Separate copy managed by Auger. Keeps its own saves and mods."
+client.versions.kind_isolated: "由 Auger 管理的独立副本。拥有自己的存档和模组。"
+
+# English: "Your normal Steam copy. Uses your usual saves and mods."
+client.versions.kind_steam: "您平常的 Steam 版本。使用您平常的存档和模组。"
+
+# English: "Username & password"
+client.versions.login_credentials: "用户名和密码"
+
+# English: "Login Method"
+client.versions.login_method: "登录方式"
+
+# English: "Steam Mobile App QR code (recommended)"
+client.versions.login_qr: "Steam 手机应用二维码（推荐）"
+
+# English: "No password needed. Click Download & Install, then scan the code that appears with the Steam Mobile App."
+client.versions.login_qr_desc: "无需密码。点击“下载并安装”，然后用 Steam 手机应用扫描出现的二维码。"
+
+# English: "Saved session"
+client.versions.login_saved: "已保存的会话"
+
+# English: "More..."
+client.versions.more_menu: "更多..."
+
+# English: "Open folder"
+client.versions.open_folder: "打开文件夹"
+
+# English: "Your password goes straight to Steam's downloader. Auger never saves or logs it."
+client.versions.password_privacy: "您的密码会直接发送给 Steam 下载器。Auger 绝不保存或记录密码。"
+
+# English: "Connecting to Steam to generate QR code..."
+client.versions.qr_connecting: "正在连接 Steam 以生成二维码..."
+
+# English: "Open Steam Mobile App -> Steam Guard -> Scan QR Code."
+client.versions.qr_instructions: "打开 Steam 手机应用 -> Steam 令牌 -> 扫描二维码。"
+
+# English: "Open Steam QR Link"
+client.versions.qr_open_link: "打开 Steam 二维码链接"
+
+# English: "Scan QR Code with Steam Mobile App"
+client.versions.qr_title: "用 Steam 手机应用扫描二维码"
+
+# English: "Refresh"
+client.versions.refresh_versions: "刷新"
+
+# English: "Reload the list of versions from Steam"
+client.versions.refresh_versions_hint: "从 Steam 重新加载版本列表"
+
+# English: "Remove"
+client.versions.remove: "移除"
+
+# English: "Removed '%{label}'."
+client.versions.removed_toast: "已移除“%{label}”。"
+
+# English: "Use this version"
+client.versions.set_active: "使用此版本"
+
+# English: "Play and sync mods with this version from now on"
+client.versions.set_active_hint: "今后使用此版本游玩并同步模组"
+
+# English: "Steam needs to confirm you own 7 Days to Die before it allows the download."
+client.versions.steam_account_desc: "Steam 需要确认您拥有 7 Days to Die 才允许下载。"
+
+# English: "Steam Account"
+client.versions.steam_account_title: "Steam 账户"
+
+# English: "STEAM"
+client.versions.steam_badge: "STEAM"
+
+# English: "Steam Password"
+client.versions.steam_password: "Steam 密码"
+
+# English: "Leave empty only when using a saved Steam session"
+client.versions.steam_password_hint: "仅在使用已保存的 Steam 会话时留空"
+
+# English: "Enter your Steam password, or enable saved Steam session."
+client.versions.steam_password_missing: "请输入 Steam 密码，或使用已保存的 Steam 会话。"
+
+# English: "Steam Username"
+client.versions.steam_username: "Steam 用户名"
+
+# English: "Your Steam login name"
+client.versions.steam_username_hint: "您的 Steam 登录名"
+
+# English: "Enter your Steam username first."
+client.versions.steam_username_missing: "请先输入 Steam 用户名。"
+
+# English: "Choose a version"
+client.versions.step_choose: "选择版本"
+
+# English: "Sign in to Steam"
+client.versions.step_signin: "登录 Steam"
+
+# English: "Submit Code"
+client.versions.submit_code: "提交验证码"
+
+# English: "Keep more than one copy of 7 Days to Die installed and pick which one to play."
+client.versions.subtitle: "同时安装多份 7 Days to Die，并选择用哪一份游玩。"
+
+# English: "Switched active game version to '%{label}'."
+client.versions.switched_toast: "已将当前游戏版本切换为“%{label}”。"
+
+# English: "Install folder"
+client.versions.target_folder: "安装文件夹"
+
+# English: "Game Versions"
+client.versions.title: "游戏版本"
+
+# English: "Use saved Steam session (no password)"
+client.versions.use_saved_session: "使用已保存的 Steam 会话（无需密码）"
+
+# English: "Uses the cached login token saved by DepotDownloader from a previous sign-in."
+client.versions.use_saved_session_hint: "使用 DepotDownloader 在上次登录时保存的登录令牌。"
+
+# English: "Verify downloaded files (-validate)"
+client.versions.validate_files: "校验已下载的文件 (-validate)"
+
+# English: "Check every downloaded file after install. Slower, but catches corrupted downloads."
+client.versions.validate_files_hint: "安装后检查每个下载的文件。速度较慢，但能发现损坏的下载。"
+
+# English: "Version / Branch"
+client.versions.version_label: "版本 / 分支"
 
 # ==============================================================================
 # Section: Command Line Interface (14 strings)

@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "Velocidade de movimento de zumbis padrão à noite
 schema.ZombieMoveNight.label: "Velocidade dos zumbis à noite"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (147 strings)
+# Section: Auger-Client (Mod Companion) (310 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -727,11 +727,20 @@ client.home.join_discord: "Entrar no Discord do servidor"
 # English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
 client.home.join_footer_tip: "Não sabe o endereço? Pergunte ao admin ou no Discord do servidor. Seus mods próprios ficam protegidos."
 
-# English: "Enter the server's address and Auger-Client gets your game ready."
-client.home.join_subtitle: "Digite o endereço do servidor e o Auger-Client prepara o seu jogo."
+# English: "Enter the server's address and Auger downloads the right mods for you."
+client.home.join_subtitle: "Digite o endereço do servidor e o Auger baixa os mods certos para você."
 
 # English: "Join a server"
 client.home.join_title: "Entrar em um servidor"
+
+# English: "Launch options"
+client.home.launch_options: "Opções de inicialização"
+
+# English: "Install another game version (e.g. experimental) or add an existing folder"
+client.home.manage_versions_hint: "Instale outra versão do jogo (ex.: experimental) ou adicione uma pasta existente"
+
+# English: "Manage versions"
+client.home.manage_versions_link: "Gerenciar versões"
 
 # English: "%{count} mod(s) need help from the server admin (see below)."
 client.home.mods_need_admin: "%{count} mod(s) precisam de ajuda do admin (veja abaixo)."
@@ -766,6 +775,9 @@ client.home.open_all_hint: "Abre todas as páginas de mods no navegador"
 # English: "Open API key page"
 client.home.open_api_key_page: "Abrir página de chave API"
 
+# English: "or"
+client.home.or_divider: "ou"
+
 # English: "Starts the game with EasyAntiCheat off and connects you automatically."
 client.home.play_eac_off_note: "Inicia o jogo sem EasyAntiCheat e conecta automaticamente."
 
@@ -784,6 +796,9 @@ client.home.recent: "Recentes:"
 # English: "Re-check the server for mod changes"
 client.home.recheck_server_hint: "Verificar alterações de mods no servidor"
 
+# English: "Searching for 7 Days to Die..."
+client.home.searching_game: "Procurando o 7 Days to Die..."
+
 # English: "Server address"
 client.home.server_address: "Endereço do servidor"
 
@@ -792,6 +807,30 @@ client.home.server_password: "Senha do servidor"
 
 # English: "The password you use to join in-game"
 client.home.server_password_hint: "A senha usada para entrar no jogo"
+
+# English: "Start 7 Days to Die for single-player, co-op, or a server that doesn't use Auger."
+client.home.standalone_desc: "Inicie o 7 Days to Die para um jogador, co-op ou um servidor que não usa o Auger."
+
+# English: "Direct Connect:"
+client.home.standalone_direct: "Conexão direta:"
+
+# English: "Optional IP:Port (e.g. 192.168.1.10:26900)"
+client.home.standalone_direct_hint: "IP:Porta opcional (ex.: 192.168.1.10:26900)"
+
+# English: "Use Easy Anti-Cheat (EAC)"
+client.home.standalone_eac: "Usar Easy Anti-Cheat (EAC)"
+
+# English: "Turn off when playing with Harmony/DLL mods or EAC-disabled servers."
+client.home.standalone_eac_hint: "Desligue ao jogar com mods Harmony/DLL ou em servidores sem EAC."
+
+# English: "Launch 7 Days to Die"
+client.home.standalone_launch: "Iniciar 7 Days to Die"
+
+# English: "Play without a server"
+client.home.standalone_title: "Jogar sem servidor"
+
+# English: "Game version"
+client.home.standalone_version: "Versão do jogo"
 
 # English: "Sync mods"
 client.home.sync_mods: "Sincronizar mods"
@@ -810,6 +849,48 @@ client.home.tier_premium_desc: "mods são baixados e instalados automaticamente.
 
 # English: "Nexus Premium:"
 client.home.tier_premium_title: "Nexus Premium:"
+
+# English: "Game version:"
+client.home.version_check_label: "Versão do jogo:"
+
+# English: "Install %{branch}"
+client.home.version_install_btn: "Instalar %{branch}"
+
+# English: "Launch Anyway"
+client.home.version_launch_anyway: "Iniciar mesmo assim"
+
+# English: "Manage Game Versions..."
+client.home.version_manage_btn: "Gerenciar versões do jogo..."
+
+# English: "MATCHED"
+client.home.version_matched_badge: "COMPATÍVEL"
+
+# English: "(branch: %{branch})"
+client.home.version_matched_branch: "(branch: %{branch})"
+
+# English: "VERSION MISMATCH"
+client.home.version_mismatch_badge: "VERSÃO DIFERENTE"
+
+# English: "This server runs branch '%{branch}', which isn't installed yet (active: %{active})."
+client.home.version_missing_msg: "Este servidor usa a branch '%{branch}', que ainda não está instalada (ativa: %{active})."
+
+# English: "Switch Version"
+client.home.version_switch_btn: "Trocar versão"
+
+# English: "SWITCH VERSION"
+client.home.version_switch_recommended_badge: "TROCAR VERSÃO"
+
+# English: "Active version '%{active}' differs from server branch '%{branch}'."
+client.home.version_switch_recommended_msg: "A versão ativa '%{active}' é diferente da branch do servidor '%{branch}'."
+
+# English: "Switch to %{label}"
+client.home.version_switch_to: "Trocar para %{label}"
+
+# English: "UNKNOWN"
+client.home.version_unknown_badge: "DESCONHECIDA"
+
+# English: "Server branch could not be verified automatically."
+client.home.version_unknown_msg: "Não foi possível verificar automaticamente a branch do servidor."
 
 # English: "View all mods"
 client.home.view_all_mods: "Ver todos os mods"
@@ -841,6 +922,33 @@ client.mod_status.unavailable: "Indisponível"
 # English: "Update"
 client.mod_status.update: "Atualizar"
 
+# English: "Add mods to your library"
+client.my_mods.add_mods_title: "Adicionar mods à sua biblioteca"
+
+# English: "Add mods"
+client.my_mods.add_mods_toggle: "Adicionar mods"
+
+# English: "Close"
+client.my_mods.close: "Fechar"
+
+# English: "GAME VER"
+client.my_mods.col_game_ver: "VER. JOGO"
+
+# English: "Clear (Any)"
+client.my_mods.compat_versions_clear: "Limpar (Qualquer)"
+
+# English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
+client.my_mods.compat_versions_hint: "Separadas por vírgula (ex.: alpha21, v1.4, v3.x) - vazio para Qualquer"
+
+# English: "Compatible versions"
+client.my_mods.compat_versions_label: "Versões compatíveis"
+
+# English: "Save"
+client.my_mods.compat_versions_save: "Salvar"
+
+# English: "Updated compatible game versions for '%{name}'."
+client.my_mods.compat_versions_saved_toast: "Versões compatíveis atualizadas para '%{name}'."
+
 # English: "Yes, delete it"
 client.my_mods.confirm_delete: "Sim, excluir"
 
@@ -856,6 +964,21 @@ client.my_mods.empty_subtitle: "Clique em '+ Instalar mod (.zip)' para adicionar
 # English: "Add your own mods"
 client.my_mods.empty_title: "Adicione seus próprios mods"
 
+# English: "Any"
+client.my_mods.game_ver_any: "Qualquer"
+
+# English: "Install"
+client.my_mods.install_url_btn: "Instalar"
+
+# English: "Paste a URL, GitHub repo, or Nexus link first."
+client.my_mods.install_url_empty_toast: "Cole uma URL, repo GitHub ou link Nexus primeiro."
+
+# English: "https://...zip, owner/repo, nexusmods.com/.../mods/123, or nxm://..."
+client.my_mods.install_url_hint: "https://...zip, owner/repo, nexusmods.com/.../mods/123 ou nxm://..."
+
+# English: "Install from URL, GitHub repo, or Nexus link"
+client.my_mods.install_url_label: "Instalar via URL, repo GitHub ou link Nexus"
+
 # English: "+ Install mod (.zip)"
 client.my_mods.install_zip: "+ Instalar mod (.zip)"
 
@@ -867,6 +990,84 @@ client.my_mods.kept_on_sync: "Manter ao sincr."
 
 # English: "Local only"
 client.my_mods.local_only: "Só local"
+
+# English: "Enable anyway"
+client.my_mods.mismatch_enable_anyway: "Ativar mesmo assim"
+
+# English: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
+client.my_mods.mismatch_modal_body: "Marcado para: %{tagged}\nVersão ativa do jogo: %{branch}\n\nAtivar um mod feito para outra versão de 7 Days to Die pode causar erros ou travamentos."
+
+# English: "'%{name}' is tagged for a different game version."
+client.my_mods.mismatch_modal_heading: "'%{name}' está marcado para outra versão do jogo."
+
+# English: "Game Version Mismatch"
+client.my_mods.mismatch_modal_title: "Incompatibilidade de versão do jogo"
+
+# English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
+client.my_mods.nexus_api_key_hint: "Defina sua chave de API pessoal do Nexus em Configurações para ver arquivos e instalar em 1 clique."
+
+# English: "Latest Added"
+client.my_mods.nexus_browse_added: "Últimos adicionados"
+
+# English: "Browse"
+client.my_mods.nexus_browse_btn: "Explorar"
+
+# English: "Trending"
+client.my_mods.nexus_browse_trending: "Em alta"
+
+# English: "Latest Updated"
+client.my_mods.nexus_browse_updated: "Últimas atualizações"
+
+# English: "Download on Nexus"
+client.my_mods.nexus_file_download_web_btn: "Baixar no Nexus"
+
+# English: "Install"
+client.my_mods.nexus_file_install_btn: "Instalar"
+
+# English: "INSTALLED"
+client.my_mods.nexus_file_installed_badge: "INSTALADO"
+
+# English: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
+client.my_mods.nexus_file_installed_library_toast: "'%{slot}' instalado na biblioteca (marcado para %{tags}; não ativado em %{branch})."
+
+# English: "Installed '%{slot}' from Nexus Mods."
+client.my_mods.nexus_file_installed_toast: "'%{slot}' instalado do Nexus Mods."
+
+# English: "Files..."
+client.my_mods.nexus_files_btn: "Arquivos..."
+
+# English: "No files found for this mod."
+client.my_mods.nexus_files_empty: "Nenhum arquivo encontrado para este mod."
+
+# English: "Loading files from Nexus Mods..."
+client.my_mods.nexus_files_loading: "Carregando arquivos do Nexus Mods..."
+
+# English: "Nexus Files - %{name} (#%{id})"
+client.my_mods.nexus_files_modal_title: "Arquivos do Nexus - %{name} (#%{id})"
+
+# English: "Open Settings"
+client.my_mods.nexus_go_settings: "Abrir Configurações"
+
+# English: "Include old files (OLD_VERSION / ARCHIVED)"
+client.my_mods.nexus_include_old: "Incluir arquivos antigos (OLD_VERSION / ARCHIVED)"
+
+# English: "No matching mods found on Nexus Mods."
+client.my_mods.nexus_no_results: "Nenhum mod correspondente encontrado no Nexus Mods."
+
+# English: "Open page"
+client.my_mods.nexus_open_page: "Abrir página"
+
+# English: "Search"
+client.my_mods.nexus_search_btn: "Pesquisar"
+
+# English: "Search 7 Days to Die mods on Nexus..."
+client.my_mods.nexus_search_hint: "Pesquisar mods de 7 Days to Die no Nexus..."
+
+# English: "Search Nexus Mods"
+client.my_mods.nexus_search_label: "Pesquisar no Nexus Mods"
+
+# English: "Searching Nexus Mods..."
+client.my_mods.nexus_searching: "Pesquisando no Nexus Mods..."
 
 # English: "Only my mods"
 client.my_mods.only_my_mods: "Só meus mods"
@@ -880,14 +1081,59 @@ client.my_mods.open_library: "Abrir biblioteca"
 # English: "Every mod Auger-Client has downloaded is kept here"
 client.my_mods.open_library_hint: "Todos os mods baixados pelo Auger-Client ficam aqui"
 
+# English: "Activated profile '%{name}' (%{count} mod(s))."
+client.my_mods.profile_activated_toast: "Perfil '%{name}' ativado (%{count} mod(s))."
+
+# English: "Target branch (optional, e.g. public, alpha21.2)"
+client.my_mods.profile_branch_hint: "Versão alvo (opcional, ex.: public, alpha21.2)"
+
+# English: "Create"
+client.my_mods.profile_create: "Criar"
+
+# English: "Created profile '%{name}' with %{count} mod(s)."
+client.my_mods.profile_created_toast: "Perfil '%{name}' criado com %{count} mod(s)."
+
+# English: "Delete"
+client.my_mods.profile_delete: "Excluir"
+
+# English: "Deleted profile '%{name}'."
+client.my_mods.profile_deleted_toast: "Perfil '%{name}' excluído."
+
+# English: "Duplicate"
+client.my_mods.profile_duplicate: "Duplicar"
+
+# English: "Prefer EAC Off"
+client.my_mods.profile_eac_off: "Preferir EAC desativado"
+
+# English: "Enter a profile name first."
+client.my_mods.profile_name_empty_toast: "Digite um nome de perfil primeiro."
+
+# English: "Profile name (e.g. Solo A21)"
+client.my_mods.profile_name_hint: "Nome do perfil (ex.: Solo A21)"
+
+# English: "New"
+client.my_mods.profile_new: "Novo"
+
 # English: "Now: %{profile}"
 client.my_mods.profile_now: "Atual: %{profile}"
 
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "Quais mods o jogo deve carregar?"
 
+# English: "Save current"
+client.my_mods.profile_save: "Salvar atual"
+
+# English: "Save currently enabled mods and active game branch to this profile"
+client.my_mods.profile_save_hint: "Salvar os mods ativos e a versão atual do jogo neste perfil"
+
+# English: "Saved %{count} mod(s) to profile '%{name}'."
+client.my_mods.profile_saved_toast: "Salvos %{count} mod(s) no perfil '%{name}'."
+
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "Mods do servidor (%{name})"
+
+# English: "Slot"
+client.my_mods.slot_label: "Slot"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "Mods instalados por você, como mods de interface ou HUD."
@@ -901,6 +1147,9 @@ client.my_mods.toggle_off_hint: "Desativar (permanece na biblioteca)"
 # English: "Turn on (and keep it on when you sync with a server)"
 client.my_mods.toggle_on_hint: "Ativar (e manter ativo ao sincronizar)"
 
+# English: "Installed %{count} mod(s) into your library: %{slots}."
+client.my_mods.url_installed_toast: "Instalados %{count} mod(s) na sua biblioteca: %{slots}."
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "Sem mods (vanilla)"
 
@@ -909,6 +1158,9 @@ client.my_mods.vanilla_hint: "Jogar jogo normal. Nada é excluído."
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "Seus mods (%{count})"
+
+# English: "Game versions"
+client.nav.game_versions: "Versões do jogo"
 
 # English: "Home"
 client.nav.home: "Início"
@@ -1090,6 +1342,9 @@ client.settings.use_auger_client: "Usar Auger-Client"
 # English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
 client.settings.use_auger_client_hint: "Permite que Auger-Client capture links 'Mod Manager Download' (nxm://)"
 
+# English: "Game version"
+client.sidebar.game_version: "Versão do jogo"
+
 # English: "Not connected"
 client.sidebar.not_connected: "Desconectado"
 
@@ -1101,6 +1356,240 @@ client.sidebar.profile: "Perfil"
 
 # English: "Server"
 client.sidebar.server: "Servidor"
+
+# English: "IN USE"
+client.versions.active_badge: "EM USO"
+
+# English: "Add a folder I already have..."
+client.versions.add_existing: "Adicionar uma pasta que já tenho..."
+
+# English: "Register an existing 7 Days to Die installation folder"
+client.versions.add_existing_hint: "Registrar uma pasta de instalação existente do 7 Days to Die"
+
+# English: "Added game version at %{path}."
+client.versions.added_toast: "Versão do jogo adicionada em %{path}."
+
+# English: "Advanced options"
+client.versions.advanced: "Opções avançadas"
+
+# English: "Branch: %{branch}"
+client.versions.branch_label: "Branch: %{branch}"
+
+# English: " · Build %{build}"
+client.versions.build_label: " · Build %{build}"
+
+# English: "Cancel"
+client.versions.cancel_btn: "Cancelar"
+
+# English: "Cancel"
+client.versions.cancel_install: "Cancelar"
+
+# English: "Close"
+client.versions.close_panel: "Fechar"
+
+# English: "Confirm Remove"
+client.versions.confirm_remove_btn: "Confirmar remoção"
+
+# English: "Remove '%{label}' from Auger's list? External folder '%{path}' will NOT be deleted from disk."
+client.versions.confirm_remove_external: "Remover '%{label}' da lista do Auger? A pasta externa '%{path}' NÃO será apagada do disco."
+
+# English: "Delete '%{label}' and its files from disk? (%{path})"
+client.versions.confirm_remove_managed: "Apagar '%{label}' e seus arquivos do disco? (%{path})"
+
+# English: "Remove Game Version"
+client.versions.confirm_remove_title: "Remover versão do jogo"
+
+# English: "Copied %{count} file(s) from Steam UserData."
+client.versions.copied_userdata_toast: "%{count} arquivo(s) copiado(s) do UserData da Steam."
+
+# English: "Bring my saves and profiles over from my Steam copy"
+client.versions.copy_saves_on_install: "Trazer meus saves e perfis da minha cópia da Steam"
+
+# English: "Copy my saves from Steam"
+client.versions.copy_userdata: "Copiar meus saves da Steam"
+
+# English: "Copy your Saves and Profiles from the default Steam 7DaysToDie folder into this version (never overwrites existing files)."
+client.versions.copy_userdata_hint: "Copia seus saves e perfis da pasta 7DaysToDie da Steam para esta versão (nunca sobrescreve arquivos existentes)."
+
+# English: "Download & Install"
+client.versions.download_install: "Baixar e instalar"
+
+# English: "Enter your Steam Guard code first."
+client.versions.guard_code_empty: "Digite primeiro seu código do Steam Guard."
+
+# English: "Enter 2FA / Email Steam Guard code"
+client.versions.guard_code_hint: "Código do Steam Guard (2FA / e-mail)"
+
+# English: "Steam Guard Verification Required"
+client.versions.guard_prompt_title: "Verificação do Steam Guard necessária"
+
+# English: "+ Install another version"
+client.versions.install_another: "+ Instalar outra versão"
+
+# English: "Download a different game version (experimental, older builds) alongside your current one"
+client.versions.install_another_hint: "Baixe outra versão do jogo (experimental, builds antigas) ao lado da atual"
+
+# English: "Downloads a second copy of the game next to your current one. Your Steam copy isn't touched."
+client.versions.install_desc: "Baixa uma segunda cópia do jogo ao lado da atual. Sua cópia da Steam não é alterada."
+
+# English: "Install output"
+client.versions.install_log: "Saída da instalação"
+
+# English: "Downloads the client (Steam AppID 251570) with DepotDownloader into its own folder, with its own UserData folder."
+client.versions.install_tech_note: "Baixa o cliente (AppID Steam 251570) com o DepotDownloader em uma pasta própria, com sua própria pasta UserData."
+
+# English: "Install another version"
+client.versions.install_title: "Instalar outra versão"
+
+# English: "Auger hasn't found 7 Days to Die yet. Add the folder you already have, or download a copy below."
+client.versions.installed_empty: "O Auger ainda não encontrou o 7 Days to Die. Adicione a pasta que você já tem ou baixe uma cópia abaixo."
+
+# English: "Installed versions"
+client.versions.installed_title: "Versões instaladas"
+
+# English: "Installed '%{label}' and set it as active."
+client.versions.installed_toast: "'%{label}' instalada e definida como ativa."
+
+# English: "Installing..."
+client.versions.installing: "Instalando..."
+
+# English: "Auger uses your normal Steam copy of the game. If a server you join runs a different version (for example experimental, or an older build), Auger will tell you on Home and help you install it. You can also install one yourself below."
+client.versions.intro_desc: "O Auger usa sua cópia normal do jogo na Steam. Se um servidor em que você entrar usar outra versão (por exemplo experimental ou uma build antiga), o Auger avisa no Início e ajuda a instalá-la. Você também pode instalar uma por conta própria abaixo."
+
+# English: "Most players don't need anything here"
+client.versions.intro_title: "A maioria dos jogadores não precisa de nada aqui"
+
+# English: "No 7 Days to Die executable found in %{path}."
+client.versions.invalid_folder_toast: "Nenhum executável do 7 Days to Die encontrado em %{path}."
+
+# English: "ISOLATED"
+client.versions.isolated_badge: "ISOLADA"
+
+# English: "Folder you added. Uses your usual saves and mods."
+client.versions.kind_external: "Pasta que você adicionou. Usa seus saves e mods de sempre."
+
+# English: "Separate copy managed by Auger. Keeps its own saves and mods."
+client.versions.kind_isolated: "Cópia separada gerenciada pelo Auger. Tem seus próprios saves e mods."
+
+# English: "Your normal Steam copy. Uses your usual saves and mods."
+client.versions.kind_steam: "Sua cópia normal da Steam. Usa seus saves e mods de sempre."
+
+# English: "Username & password"
+client.versions.login_credentials: "Usuário e senha"
+
+# English: "Login Method"
+client.versions.login_method: "Método de login"
+
+# English: "Steam Mobile App QR code (recommended)"
+client.versions.login_qr: "QR code do app Steam Mobile (recomendado)"
+
+# English: "No password needed. Click Download & Install, then scan the code that appears with the Steam Mobile App."
+client.versions.login_qr_desc: "Sem senha. Clique em Baixar e instalar e escaneie o código que aparecer com o app Steam Mobile."
+
+# English: "Saved session"
+client.versions.login_saved: "Sessão salva"
+
+# English: "More..."
+client.versions.more_menu: "Mais..."
+
+# English: "Open folder"
+client.versions.open_folder: "Abrir pasta"
+
+# English: "Your password goes straight to Steam's downloader. Auger never saves or logs it."
+client.versions.password_privacy: "Sua senha vai direto para o downloader da Steam. O Auger nunca a salva nem registra."
+
+# English: "Connecting to Steam to generate QR code..."
+client.versions.qr_connecting: "Conectando à Steam para gerar o QR code..."
+
+# English: "Open Steam Mobile App -> Steam Guard -> Scan QR Code."
+client.versions.qr_instructions: "Abra o app Steam Mobile -> Steam Guard -> Escanear QR code."
+
+# English: "Open Steam QR Link"
+client.versions.qr_open_link: "Abrir link QR da Steam"
+
+# English: "Scan QR Code with Steam Mobile App"
+client.versions.qr_title: "Escaneie o QR code com o app Steam Mobile"
+
+# English: "Refresh"
+client.versions.refresh_versions: "Atualizar"
+
+# English: "Reload the list of versions from Steam"
+client.versions.refresh_versions_hint: "Recarregar a lista de versões da Steam"
+
+# English: "Remove"
+client.versions.remove: "Remover"
+
+# English: "Removed '%{label}'."
+client.versions.removed_toast: "'%{label}' removida."
+
+# English: "Use this version"
+client.versions.set_active: "Usar esta versão"
+
+# English: "Play and sync mods with this version from now on"
+client.versions.set_active_hint: "Jogar e sincronizar mods com esta versão a partir de agora"
+
+# English: "Steam needs to confirm you own 7 Days to Die before it allows the download."
+client.versions.steam_account_desc: "A Steam precisa confirmar que você tem o 7 Days to Die antes de permitir o download."
+
+# English: "Steam Account"
+client.versions.steam_account_title: "Conta Steam"
+
+# English: "STEAM"
+client.versions.steam_badge: "STEAM"
+
+# English: "Steam Password"
+client.versions.steam_password: "Senha da Steam"
+
+# English: "Leave empty only when using a saved Steam session"
+client.versions.steam_password_hint: "Deixe vazio só ao usar uma sessão Steam salva"
+
+# English: "Enter your Steam password, or enable saved Steam session."
+client.versions.steam_password_missing: "Digite sua senha da Steam ou use uma sessão Steam salva."
+
+# English: "Steam Username"
+client.versions.steam_username: "Usuário da Steam"
+
+# English: "Your Steam login name"
+client.versions.steam_username_hint: "Seu nome de login da Steam"
+
+# English: "Enter your Steam username first."
+client.versions.steam_username_missing: "Digite primeiro seu usuário da Steam."
+
+# English: "Choose a version"
+client.versions.step_choose: "Escolha uma versão"
+
+# English: "Sign in to Steam"
+client.versions.step_signin: "Entre na Steam"
+
+# English: "Submit Code"
+client.versions.submit_code: "Enviar código"
+
+# English: "Keep more than one copy of 7 Days to Die installed and pick which one to play."
+client.versions.subtitle: "Mantenha mais de uma cópia do 7 Days to Die instalada e escolha com qual jogar."
+
+# English: "Switched active game version to '%{label}'."
+client.versions.switched_toast: "Versão ativa trocada para '%{label}'."
+
+# English: "Install folder"
+client.versions.target_folder: "Pasta de instalação"
+
+# English: "Game Versions"
+client.versions.title: "Versões do jogo"
+
+# English: "Use saved Steam session (no password)"
+client.versions.use_saved_session: "Usar sessão Steam salva (sem senha)"
+
+# English: "Uses the cached login token saved by DepotDownloader from a previous sign-in."
+client.versions.use_saved_session_hint: "Usa o token de login salvo pelo DepotDownloader em um login anterior."
+
+# English: "Verify downloaded files (-validate)"
+client.versions.validate_files: "Verificar arquivos baixados (-validate)"
+
+# English: "Check every downloaded file after install. Slower, but catches corrupted downloads."
+client.versions.validate_files_hint: "Confere cada arquivo baixado após instalar. Mais lento, mas detecta downloads corrompidos."
+
+# English: "Version / Branch"
+client.versions.version_label: "Versão / Branch"
 
 # ==============================================================================
 # Section: Command Line Interface (14 strings)

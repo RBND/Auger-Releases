@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "밤 시간 동안 일반 좀비의 이동 속도�
 schema.ZombieMoveNight.label: "좀비 밤 이동 속도"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (147 strings)
+# Section: Auger-Client (Mod Companion) (310 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -727,11 +727,20 @@ client.home.join_discord: "서버 Discord 참가"
 # English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
 client.home.join_footer_tip: "주소를 모르나요? 관리자나 서버 Discord에 문의하세요. 개인 모드는 안전하게 보관됩니다."
 
-# English: "Enter the server's address and Auger-Client gets your game ready."
-client.home.join_subtitle: "서버 주소를 입력하면 Auger-Client가 게임을 준비해 줍니다."
+# English: "Enter the server's address and Auger downloads the right mods for you."
+client.home.join_subtitle: "서버 주소를 입력하면 Auger가 필요한 모드를 받아 줍니다."
 
 # English: "Join a server"
 client.home.join_title: "서버 참가"
+
+# English: "Launch options"
+client.home.launch_options: "실행 옵션"
+
+# English: "Install another game version (e.g. experimental) or add an existing folder"
+client.home.manage_versions_hint: "다른 게임 버전(예: 실험 버전)을 설치하거나 기존 폴더를 추가합니다"
+
+# English: "Manage versions"
+client.home.manage_versions_link: "버전 관리"
 
 # English: "%{count} mod(s) need help from the server admin (see below)."
 client.home.mods_need_admin: "%{count}개 모드는 서버 관리자의 도움이 필요합니다 (아래 참조)."
@@ -766,6 +775,9 @@ client.home.open_all_hint: "모든 모드 페이지를 브라우저에서 한 �
 # English: "Open API key page"
 client.home.open_api_key_page: "API 키 페이지 열기"
 
+# English: "or"
+client.home.or_divider: "또는"
+
 # English: "Starts the game with EasyAntiCheat off and connects you automatically."
 client.home.play_eac_off_note: "EasyAntiCheat 없이 게임을 시작하고 자동으로 연결합니다."
 
@@ -784,6 +796,9 @@ client.home.recent: "최근:"
 # English: "Re-check the server for mod changes"
 client.home.recheck_server_hint: "서버의 모드 변경 사항 다시 확인"
 
+# English: "Searching for 7 Days to Die..."
+client.home.searching_game: "7 Days to Die를 찾는 중..."
+
 # English: "Server address"
 client.home.server_address: "서버 주소"
 
@@ -792,6 +807,30 @@ client.home.server_password: "서버 비밀번호"
 
 # English: "The password you use to join in-game"
 client.home.server_password_hint: "게임 접속 시 사용하는 비밀번호"
+
+# English: "Start 7 Days to Die for single-player, co-op, or a server that doesn't use Auger."
+client.home.standalone_desc: "싱글플레이, 협동 또는 Auger를 쓰지 않는 서버용으로 7 Days to Die를 실행합니다."
+
+# English: "Direct Connect:"
+client.home.standalone_direct: "직접 연결:"
+
+# English: "Optional IP:Port (e.g. 192.168.1.10:26900)"
+client.home.standalone_direct_hint: "선택 사항 IP:포트 (예: 192.168.1.10:26900)"
+
+# English: "Use Easy Anti-Cheat (EAC)"
+client.home.standalone_eac: "Easy Anti-Cheat(EAC) 사용"
+
+# English: "Turn off when playing with Harmony/DLL mods or EAC-disabled servers."
+client.home.standalone_eac_hint: "Harmony/DLL 모드를 쓰거나 EAC가 꺼진 서버에서는 끄세요."
+
+# English: "Launch 7 Days to Die"
+client.home.standalone_launch: "7 Days to Die 실행"
+
+# English: "Play without a server"
+client.home.standalone_title: "서버 없이 플레이"
+
+# English: "Game version"
+client.home.standalone_version: "게임 버전"
 
 # English: "Sync mods"
 client.home.sync_mods: "모드 동기화"
@@ -810,6 +849,48 @@ client.home.tier_premium_desc: "모드가 자동으로 다운로드 및 설치�
 
 # English: "Nexus Premium:"
 client.home.tier_premium_title: "Nexus 프리미엄:"
+
+# English: "Game version:"
+client.home.version_check_label: "게임 버전:"
+
+# English: "Install %{branch}"
+client.home.version_install_btn: "%{branch} 설치"
+
+# English: "Launch Anyway"
+client.home.version_launch_anyway: "그래도 실행"
+
+# English: "Manage Game Versions..."
+client.home.version_manage_btn: "게임 버전 관리..."
+
+# English: "MATCHED"
+client.home.version_matched_badge: "일치"
+
+# English: "(branch: %{branch})"
+client.home.version_matched_branch: "(브랜치: %{branch})"
+
+# English: "VERSION MISMATCH"
+client.home.version_mismatch_badge: "버전 불일치"
+
+# English: "This server runs branch '%{branch}', which isn't installed yet (active: %{active})."
+client.home.version_missing_msg: "이 서버는 '%{branch}' 브랜치를 사용하지만 아직 설치되지 않았습니다 (사용 중: %{active})."
+
+# English: "Switch Version"
+client.home.version_switch_btn: "버전 전환"
+
+# English: "SWITCH VERSION"
+client.home.version_switch_recommended_badge: "버전 전환 권장"
+
+# English: "Active version '%{active}' differs from server branch '%{branch}'."
+client.home.version_switch_recommended_msg: "사용 중인 버전 '%{active}'이(가) 서버 브랜치 '%{branch}'와(과) 다릅니다."
+
+# English: "Switch to %{label}"
+client.home.version_switch_to: "%{label}(으)로 전환"
+
+# English: "UNKNOWN"
+client.home.version_unknown_badge: "알 수 없음"
+
+# English: "Server branch could not be verified automatically."
+client.home.version_unknown_msg: "서버 브랜치를 자동으로 확인하지 못했습니다."
 
 # English: "View all mods"
 client.home.view_all_mods: "모든 모드 보기"
@@ -841,6 +922,33 @@ client.mod_status.unavailable: "사용 불가"
 # English: "Update"
 client.mod_status.update: "업데이트"
 
+# English: "Add mods to your library"
+client.my_mods.add_mods_title: "라이브러리에 모드 추가"
+
+# English: "Add mods"
+client.my_mods.add_mods_toggle: "모드 추가"
+
+# English: "Close"
+client.my_mods.close: "닫기"
+
+# English: "GAME VER"
+client.my_mods.col_game_ver: "게임 버전"
+
+# English: "Clear (Any)"
+client.my_mods.compat_versions_clear: "지우기 (모두)"
+
+# English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
+client.my_mods.compat_versions_hint: "쉼표로 구분 (예: alpha21, v1.4, v3.x) - 비워두면 모두"
+
+# English: "Compatible versions"
+client.my_mods.compat_versions_label: "호환 게임 버전"
+
+# English: "Save"
+client.my_mods.compat_versions_save: "저장"
+
+# English: "Updated compatible game versions for '%{name}'."
+client.my_mods.compat_versions_saved_toast: "'%{name}'의 호환 게임 버전을 업데이트했습니다."
+
 # English: "Yes, delete it"
 client.my_mods.confirm_delete: "예, 삭제합니다"
 
@@ -856,6 +964,21 @@ client.my_mods.empty_subtitle: "'+ 모드 설치 (.zip)'를 클릭해 직접 받
 # English: "Add your own mods"
 client.my_mods.empty_title: "내 모드 추가"
 
+# English: "Any"
+client.my_mods.game_ver_any: "모두"
+
+# English: "Install"
+client.my_mods.install_url_btn: "설치"
+
+# English: "Paste a URL, GitHub repo, or Nexus link first."
+client.my_mods.install_url_empty_toast: "먼저 URL, GitHub 저장소 또는 Nexus 링크를 붙여넣으세요."
+
+# English: "https://...zip, owner/repo, nexusmods.com/.../mods/123, or nxm://..."
+client.my_mods.install_url_hint: "https://...zip, owner/repo, nexusmods.com/.../mods/123 또는 nxm://..."
+
+# English: "Install from URL, GitHub repo, or Nexus link"
+client.my_mods.install_url_label: "URL, GitHub 저장소 또는 Nexus 링크에서 설치"
+
 # English: "+ Install mod (.zip)"
 client.my_mods.install_zip: "+ 모드 설치 (.zip)"
 
@@ -867,6 +990,84 @@ client.my_mods.kept_on_sync: "동기화 시 유지"
 
 # English: "Local only"
 client.my_mods.local_only: "로컬 전용"
+
+# English: "Enable anyway"
+client.my_mods.mismatch_enable_anyway: "그래도 활성화"
+
+# English: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
+client.my_mods.mismatch_modal_body: "태그된 버전: %{tagged}\n활성 게임 버전: %{branch}\n\n다른 버전의 7 Days to Die용으로 제작된 모드를 활성화하면 오류나 충돌이 발생할 수 있습니다."
+
+# English: "'%{name}' is tagged for a different game version."
+client.my_mods.mismatch_modal_heading: "'%{name}'은(는) 다른 게임 버전용으로 태그되어 있습니다."
+
+# English: "Game Version Mismatch"
+client.my_mods.mismatch_modal_title: "게임 버전 불일치"
+
+# English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
+client.my_mods.nexus_api_key_hint: "파일 목록 보기 및 원클릭 설치를 위해 설정에서 Nexus Personal API Key를 설정하세요."
+
+# English: "Latest Added"
+client.my_mods.nexus_browse_added: "최신 등록"
+
+# English: "Browse"
+client.my_mods.nexus_browse_btn: "둘러보기"
+
+# English: "Trending"
+client.my_mods.nexus_browse_trending: "인기"
+
+# English: "Latest Updated"
+client.my_mods.nexus_browse_updated: "최근 업데이트"
+
+# English: "Download on Nexus"
+client.my_mods.nexus_file_download_web_btn: "Nexus에서 다운로드"
+
+# English: "Install"
+client.my_mods.nexus_file_install_btn: "설치"
+
+# English: "INSTALLED"
+client.my_mods.nexus_file_installed_badge: "설치됨"
+
+# English: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
+client.my_mods.nexus_file_installed_library_toast: "'%{slot}'이(가) 라이브러리에 설치되었습니다 (대상: %{tags}, %{branch}에서는 비활성화)."
+
+# English: "Installed '%{slot}' from Nexus Mods."
+client.my_mods.nexus_file_installed_toast: "Nexus Mods에서 '%{slot}'을(를) 설치했습니다."
+
+# English: "Files..."
+client.my_mods.nexus_files_btn: "파일..."
+
+# English: "No files found for this mod."
+client.my_mods.nexus_files_empty: "이 모드의 파일을 찾을 수 없습니다."
+
+# English: "Loading files from Nexus Mods..."
+client.my_mods.nexus_files_loading: "Nexus Mods에서 파일 불러오는 중..."
+
+# English: "Nexus Files - %{name} (#%{id})"
+client.my_mods.nexus_files_modal_title: "Nexus 파일 - %{name} (#%{id})"
+
+# English: "Open Settings"
+client.my_mods.nexus_go_settings: "설정 열기"
+
+# English: "Include old files (OLD_VERSION / ARCHIVED)"
+client.my_mods.nexus_include_old: "이전 파일 포함 (OLD_VERSION / ARCHIVED)"
+
+# English: "No matching mods found on Nexus Mods."
+client.my_mods.nexus_no_results: "Nexus Mods에서 일치하는 모드를 찾을 수 없습니다."
+
+# English: "Open page"
+client.my_mods.nexus_open_page: "페이지 열기"
+
+# English: "Search"
+client.my_mods.nexus_search_btn: "검색"
+
+# English: "Search 7 Days to Die mods on Nexus..."
+client.my_mods.nexus_search_hint: "Nexus에서 7 Days to Die 모드 검색..."
+
+# English: "Search Nexus Mods"
+client.my_mods.nexus_search_label: "Nexus Mods 검색"
+
+# English: "Searching Nexus Mods..."
+client.my_mods.nexus_searching: "Nexus Mods 검색 중..."
 
 # English: "Only my mods"
 client.my_mods.only_my_mods: "내 모드만"
@@ -880,14 +1081,59 @@ client.my_mods.open_library: "라이브러리 폴더 열기"
 # English: "Every mod Auger-Client has downloaded is kept here"
 client.my_mods.open_library_hint: "Auger-Client가 받은 모든 모드가 여기 보관됩니다"
 
+# English: "Activated profile '%{name}' (%{count} mod(s))."
+client.my_mods.profile_activated_toast: "프로필 '%{name}'이(가) 활성화되었습니다 (%{count}개 모드)."
+
+# English: "Target branch (optional, e.g. public, alpha21.2)"
+client.my_mods.profile_branch_hint: "대상 브랜치 (선택 사항, 예: public, alpha21.2)"
+
+# English: "Create"
+client.my_mods.profile_create: "생성"
+
+# English: "Created profile '%{name}' with %{count} mod(s)."
+client.my_mods.profile_created_toast: "%{count}개 모드로 프로필 '%{name}'을(를) 생성했습니다."
+
+# English: "Delete"
+client.my_mods.profile_delete: "삭제"
+
+# English: "Deleted profile '%{name}'."
+client.my_mods.profile_deleted_toast: "프로필 '%{name}'을(를) 삭제했습니다."
+
+# English: "Duplicate"
+client.my_mods.profile_duplicate: "복제"
+
+# English: "Prefer EAC Off"
+client.my_mods.profile_eac_off: "EAC 끄기 선호"
+
+# English: "Enter a profile name first."
+client.my_mods.profile_name_empty_toast: "먼저 프로필 이름을 입력하세요."
+
+# English: "Profile name (e.g. Solo A21)"
+client.my_mods.profile_name_hint: "프로필 이름 (예: Solo A21)"
+
+# English: "New"
+client.my_mods.profile_new: "새로 만들기"
+
 # English: "Now: %{profile}"
 client.my_mods.profile_now: "현재: %{profile}"
 
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "게임이 어떤 모드를 불러올까요?"
 
+# English: "Save current"
+client.my_mods.profile_save: "현재 저장"
+
+# English: "Save currently enabled mods and active game branch to this profile"
+client.my_mods.profile_save_hint: "현재 활성화된 모드와 게임 브랜치를 이 프로필에 저장합니다"
+
+# English: "Saved %{count} mod(s) to profile '%{name}'."
+client.my_mods.profile_saved_toast: "%{count}개 모드를 프로필 '%{name}'에 저장했습니다."
+
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "서버 모드 (%{name})"
+
+# English: "Slot"
+client.my_mods.slot_label: "슬롯"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "UI 또는 HUD 모드처럼 직접 설치한 모드입니다. 언제든 켜고 끌 수 있습니다."
@@ -901,6 +1147,9 @@ client.my_mods.toggle_off_hint: "끄기 (라이브러리에 유지됨)"
 # English: "Turn on (and keep it on when you sync with a server)"
 client.my_mods.toggle_on_hint: "켜기 (서버 동기화 시에도 유지)"
 
+# English: "Installed %{count} mod(s) into your library: %{slots}."
+client.my_mods.url_installed_toast: "%{count}개 모드를 라이브러리에 설치했습니다: %{slots}."
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "모드 없음 (바닐라)"
 
@@ -909,6 +1158,9 @@ client.my_mods.vanilla_hint: "일반 게임을 플레이합니다. 아무것도 
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "내 모드 (%{count})"
+
+# English: "Game versions"
+client.nav.game_versions: "게임 버전"
 
 # English: "Home"
 client.nav.home: "홈"
@@ -1090,6 +1342,9 @@ client.settings.use_auger_client: "Auger-Client 사용"
 # English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
 client.settings.use_auger_client_hint: "Nexus Mods의 'Mod Manager Download' (nxm://) 링크를 Auger-Client가 받습니다"
 
+# English: "Game version"
+client.sidebar.game_version: "게임 버전"
+
 # English: "Not connected"
 client.sidebar.not_connected: "연결되지 않음"
 
@@ -1101,6 +1356,240 @@ client.sidebar.profile: "프로필"
 
 # English: "Server"
 client.sidebar.server: "서버"
+
+# English: "IN USE"
+client.versions.active_badge: "사용 중"
+
+# English: "Add a folder I already have..."
+client.versions.add_existing: "이미 있는 폴더 추가..."
+
+# English: "Register an existing 7 Days to Die installation folder"
+client.versions.add_existing_hint: "기존 7 Days to Die 설치 폴더를 등록합니다"
+
+# English: "Added game version at %{path}."
+client.versions.added_toast: "%{path}의 게임 버전을 추가했습니다."
+
+# English: "Advanced options"
+client.versions.advanced: "고급 옵션"
+
+# English: "Branch: %{branch}"
+client.versions.branch_label: "브랜치: %{branch}"
+
+# English: " · Build %{build}"
+client.versions.build_label: " · 빌드 %{build}"
+
+# English: "Cancel"
+client.versions.cancel_btn: "취소"
+
+# English: "Cancel"
+client.versions.cancel_install: "취소"
+
+# English: "Close"
+client.versions.close_panel: "닫기"
+
+# English: "Confirm Remove"
+client.versions.confirm_remove_btn: "제거 확인"
+
+# English: "Remove '%{label}' from Auger's list? External folder '%{path}' will NOT be deleted from disk."
+client.versions.confirm_remove_external: "'%{label}'을(를) Auger 목록에서 제거할까요? 외부 폴더 '%{path}'은(는) 디스크에서 삭제되지 않습니다."
+
+# English: "Delete '%{label}' and its files from disk? (%{path})"
+client.versions.confirm_remove_managed: "'%{label}'과(와) 해당 파일을 디스크에서 삭제할까요? (%{path})"
+
+# English: "Remove Game Version"
+client.versions.confirm_remove_title: "게임 버전 제거"
+
+# English: "Copied %{count} file(s) from Steam UserData."
+client.versions.copied_userdata_toast: "Steam UserData에서 파일 %{count}개를 복사했습니다."
+
+# English: "Bring my saves and profiles over from my Steam copy"
+client.versions.copy_saves_on_install: "Steam 버전의 세이브와 프로필 가져오기"
+
+# English: "Copy my saves from Steam"
+client.versions.copy_userdata: "Steam에서 세이브 복사"
+
+# English: "Copy your Saves and Profiles from the default Steam 7DaysToDie folder into this version (never overwrites existing files)."
+client.versions.copy_userdata_hint: "Steam 기본 7DaysToDie 폴더의 세이브와 프로필을 이 버전으로 복사합니다 (기존 파일은 절대 덮어쓰지 않음)."
+
+# English: "Download & Install"
+client.versions.download_install: "다운로드 및 설치"
+
+# English: "Enter your Steam Guard code first."
+client.versions.guard_code_empty: "먼저 Steam Guard 코드를 입력하세요."
+
+# English: "Enter 2FA / Email Steam Guard code"
+client.versions.guard_code_hint: "Steam Guard 코드 입력 (2FA / 이메일)"
+
+# English: "Steam Guard Verification Required"
+client.versions.guard_prompt_title: "Steam Guard 인증 필요"
+
+# English: "+ Install another version"
+client.versions.install_another: "+ 다른 버전 설치"
+
+# English: "Download a different game version (experimental, older builds) alongside your current one"
+client.versions.install_another_hint: "현재 버전과 별도로 다른 게임 버전(실험 버전, 이전 빌드)을 다운로드합니다"
+
+# English: "Downloads a second copy of the game next to your current one. Your Steam copy isn't touched."
+client.versions.install_desc: "현재 게임 옆에 두 번째 사본을 다운로드합니다. Steam 버전은 건드리지 않습니다."
+
+# English: "Install output"
+client.versions.install_log: "설치 출력"
+
+# English: "Downloads the client (Steam AppID 251570) with DepotDownloader into its own folder, with its own UserData folder."
+client.versions.install_tech_note: "DepotDownloader로 클라이언트(Steam AppID 251570)를 전용 폴더에 다운로드하며, UserData 폴더도 따로 사용합니다."
+
+# English: "Install another version"
+client.versions.install_title: "다른 버전 설치"
+
+# English: "Auger hasn't found 7 Days to Die yet. Add the folder you already have, or download a copy below."
+client.versions.installed_empty: "Auger가 아직 7 Days to Die를 찾지 못했습니다. 이미 있는 폴더를 추가하거나 아래에서 사본을 다운로드하세요."
+
+# English: "Installed versions"
+client.versions.installed_title: "설치된 버전"
+
+# English: "Installed '%{label}' and set it as active."
+client.versions.installed_toast: "'%{label}'을(를) 설치하고 사용 중으로 설정했습니다."
+
+# English: "Installing..."
+client.versions.installing: "설치 중..."
+
+# English: "Auger uses your normal Steam copy of the game. If a server you join runs a different version (for example experimental, or an older build), Auger will tell you on Home and help you install it. You can also install one yourself below."
+client.versions.intro_desc: "Auger는 평소의 Steam 게임을 사용합니다. 참여하는 서버가 다른 버전(예: 실험 버전이나 이전 빌드)을 쓰면 Auger가 홈에서 알려 주고 설치를 도와줍니다. 아래에서 직접 설치할 수도 있습니다."
+
+# English: "Most players don't need anything here"
+client.versions.intro_title: "대부분의 플레이어는 여기서 할 일이 없습니다"
+
+# English: "No 7 Days to Die executable found in %{path}."
+client.versions.invalid_folder_toast: "%{path}에서 7 Days to Die 실행 파일을 찾을 수 없습니다."
+
+# English: "ISOLATED"
+client.versions.isolated_badge: "분리됨"
+
+# English: "Folder you added. Uses your usual saves and mods."
+client.versions.kind_external: "직접 추가한 폴더입니다. 평소의 세이브와 모드를 사용합니다."
+
+# English: "Separate copy managed by Auger. Keeps its own saves and mods."
+client.versions.kind_isolated: "Auger가 관리하는 별도 사본입니다. 자체 세이브와 모드를 사용합니다."
+
+# English: "Your normal Steam copy. Uses your usual saves and mods."
+client.versions.kind_steam: "평소의 Steam 버전입니다. 평소의 세이브와 모드를 사용합니다."
+
+# English: "Username & password"
+client.versions.login_credentials: "사용자 이름 및 비밀번호"
+
+# English: "Login Method"
+client.versions.login_method: "로그인 방법"
+
+# English: "Steam Mobile App QR code (recommended)"
+client.versions.login_qr: "Steam 모바일 앱 QR 코드 (권장)"
+
+# English: "No password needed. Click Download & Install, then scan the code that appears with the Steam Mobile App."
+client.versions.login_qr_desc: "비밀번호가 필요 없습니다. 다운로드 및 설치를 클릭한 뒤 표시되는 코드를 Steam 모바일 앱으로 스캔하세요."
+
+# English: "Saved session"
+client.versions.login_saved: "저장된 세션"
+
+# English: "More..."
+client.versions.more_menu: "더 보기..."
+
+# English: "Open folder"
+client.versions.open_folder: "폴더 열기"
+
+# English: "Your password goes straight to Steam's downloader. Auger never saves or logs it."
+client.versions.password_privacy: "비밀번호는 Steam 다운로더로 바로 전달됩니다. Auger는 비밀번호를 저장하거나 기록하지 않습니다."
+
+# English: "Connecting to Steam to generate QR code..."
+client.versions.qr_connecting: "QR 코드를 만들기 위해 Steam에 연결 중..."
+
+# English: "Open Steam Mobile App -> Steam Guard -> Scan QR Code."
+client.versions.qr_instructions: "Steam 모바일 앱 -> Steam Guard -> QR 코드 스캔을 여세요."
+
+# English: "Open Steam QR Link"
+client.versions.qr_open_link: "Steam QR 링크 열기"
+
+# English: "Scan QR Code with Steam Mobile App"
+client.versions.qr_title: "Steam 모바일 앱으로 QR 코드 스캔"
+
+# English: "Refresh"
+client.versions.refresh_versions: "새로고침"
+
+# English: "Reload the list of versions from Steam"
+client.versions.refresh_versions_hint: "Steam에서 버전 목록을 다시 불러옵니다"
+
+# English: "Remove"
+client.versions.remove: "제거"
+
+# English: "Removed '%{label}'."
+client.versions.removed_toast: "'%{label}'을(를) 제거했습니다."
+
+# English: "Use this version"
+client.versions.set_active: "이 버전 사용"
+
+# English: "Play and sync mods with this version from now on"
+client.versions.set_active_hint: "앞으로 이 버전으로 플레이하고 모드를 동기화합니다"
+
+# English: "Steam needs to confirm you own 7 Days to Die before it allows the download."
+client.versions.steam_account_desc: "다운로드 전에 Steam에서 7 Days to Die 보유 여부를 확인해야 합니다."
+
+# English: "Steam Account"
+client.versions.steam_account_title: "Steam 계정"
+
+# English: "STEAM"
+client.versions.steam_badge: "STEAM"
+
+# English: "Steam Password"
+client.versions.steam_password: "Steam 비밀번호"
+
+# English: "Leave empty only when using a saved Steam session"
+client.versions.steam_password_hint: "저장된 Steam 세션을 사용할 때만 비워 두세요"
+
+# English: "Enter your Steam password, or enable saved Steam session."
+client.versions.steam_password_missing: "Steam 비밀번호를 입력하거나 저장된 Steam 세션을 사용하세요."
+
+# English: "Steam Username"
+client.versions.steam_username: "Steam 사용자 이름"
+
+# English: "Your Steam login name"
+client.versions.steam_username_hint: "Steam 로그인 이름"
+
+# English: "Enter your Steam username first."
+client.versions.steam_username_missing: "먼저 Steam 사용자 이름을 입력하세요."
+
+# English: "Choose a version"
+client.versions.step_choose: "버전 선택"
+
+# English: "Sign in to Steam"
+client.versions.step_signin: "Steam 로그인"
+
+# English: "Submit Code"
+client.versions.submit_code: "코드 제출"
+
+# English: "Keep more than one copy of 7 Days to Die installed and pick which one to play."
+client.versions.subtitle: "7 Days to Die를 여러 개 설치해 두고 어떤 것으로 플레이할지 고르세요."
+
+# English: "Switched active game version to '%{label}'."
+client.versions.switched_toast: "사용 중인 게임 버전을 '%{label}'(으)로 전환했습니다."
+
+# English: "Install folder"
+client.versions.target_folder: "설치 폴더"
+
+# English: "Game Versions"
+client.versions.title: "게임 버전"
+
+# English: "Use saved Steam session (no password)"
+client.versions.use_saved_session: "저장된 Steam 세션 사용 (비밀번호 없음)"
+
+# English: "Uses the cached login token saved by DepotDownloader from a previous sign-in."
+client.versions.use_saved_session_hint: "이전 로그인 때 DepotDownloader가 저장한 로그인 토큰을 사용합니다."
+
+# English: "Verify downloaded files (-validate)"
+client.versions.validate_files: "다운로드한 파일 검증 (-validate)"
+
+# English: "Check every downloaded file after install. Slower, but catches corrupted downloads."
+client.versions.validate_files_hint: "설치 후 모든 다운로드 파일을 확인합니다. 느리지만 손상된 다운로드를 잡아냅니다."
+
+# English: "Version / Branch"
+client.versions.version_label: "버전 / 브랜치"
 
 # ==============================================================================
 # Section: Command Line Interface (14 strings)

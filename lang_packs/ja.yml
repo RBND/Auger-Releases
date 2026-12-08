@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "夜間の通常ゾンビの移動速度。"
 schema.ZombieMoveNight.label: "ゾンビの夜間移動速度"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (147 strings)
+# Section: Auger-Client (Mod Companion) (310 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -727,11 +727,20 @@ client.home.join_discord: "サーバーの Discord に参加"
 # English: "Don't know the address? Ask your server admin or check the server's Discord. Your own mods are kept safe and can be turned back on anytime from My mods."
 client.home.join_footer_tip: "アドレスが不明な場合は管理者やサーバーの Discord を確認してください。個人 MOD は安全に保持されます。"
 
-# English: "Enter the server's address and Auger-Client gets your game ready."
-client.home.join_subtitle: "サーバーアドレスを入力すると、Auger-Client がゲームを準備します。"
+# English: "Enter the server's address and Auger downloads the right mods for you."
+client.home.join_subtitle: "サーバーのアドレスを入力すると、Auger が必要な MOD をダウンロードします。"
 
 # English: "Join a server"
 client.home.join_title: "サーバーに参加"
+
+# English: "Launch options"
+client.home.launch_options: "起動オプション"
+
+# English: "Install another game version (e.g. experimental) or add an existing folder"
+client.home.manage_versions_hint: "別のゲームバージョン（実験版など）をインストール、または既存のフォルダーを追加"
+
+# English: "Manage versions"
+client.home.manage_versions_link: "バージョン管理"
 
 # English: "%{count} mod(s) need help from the server admin (see below)."
 client.home.mods_need_admin: "%{count} 個の MOD は管理者の対応が必要です（下記参照）。"
@@ -766,6 +775,9 @@ client.home.open_all_hint: "すべての MOD ページをブラウザで同時�
 # English: "Open API key page"
 client.home.open_api_key_page: "API キーページを開く"
 
+# English: "or"
+client.home.or_divider: "または"
+
 # English: "Starts the game with EasyAntiCheat off and connects you automatically."
 client.home.play_eac_off_note: "EasyAntiCheat をオフにしてゲームを起動し、自動接続します。"
 
@@ -784,6 +796,9 @@ client.home.recent: "最近:"
 # English: "Re-check the server for mod changes"
 client.home.recheck_server_hint: "サーバーの MOD 変更を再確認"
 
+# English: "Searching for 7 Days to Die..."
+client.home.searching_game: "7 Days to Die を検索中..."
+
 # English: "Server address"
 client.home.server_address: "サーバーアドレス"
 
@@ -792,6 +807,30 @@ client.home.server_password: "サーバーパスワード"
 
 # English: "The password you use to join in-game"
 client.home.server_password_hint: "ゲーム参加時のパスワード"
+
+# English: "Start 7 Days to Die for single-player, co-op, or a server that doesn't use Auger."
+client.home.standalone_desc: "シングルプレイ、協力プレイ、Auger を使わないサーバー向けに 7 Days to Die を起動します。"
+
+# English: "Direct Connect:"
+client.home.standalone_direct: "直接接続:"
+
+# English: "Optional IP:Port (e.g. 192.168.1.10:26900)"
+client.home.standalone_direct_hint: "任意の IP:ポート（例: 192.168.1.10:26900）"
+
+# English: "Use Easy Anti-Cheat (EAC)"
+client.home.standalone_eac: "Easy Anti-Cheat (EAC) を使用"
+
+# English: "Turn off when playing with Harmony/DLL mods or EAC-disabled servers."
+client.home.standalone_eac_hint: "Harmony/DLL MOD を使う場合や EAC なしのサーバーではオフにしてください。"
+
+# English: "Launch 7 Days to Die"
+client.home.standalone_launch: "7 Days to Die を起動"
+
+# English: "Play without a server"
+client.home.standalone_title: "サーバーなしでプレイ"
+
+# English: "Game version"
+client.home.standalone_version: "ゲームバージョン"
 
 # English: "Sync mods"
 client.home.sync_mods: "MOD 同期"
@@ -810,6 +849,48 @@ client.home.tier_premium_desc: "MOD が自動でダウンロード・導入さ�
 
 # English: "Nexus Premium:"
 client.home.tier_premium_title: "Nexus プレミアム:"
+
+# English: "Game version:"
+client.home.version_check_label: "ゲームバージョン:"
+
+# English: "Install %{branch}"
+client.home.version_install_btn: "%{branch} をインストール"
+
+# English: "Launch Anyway"
+client.home.version_launch_anyway: "このまま起動"
+
+# English: "Manage Game Versions..."
+client.home.version_manage_btn: "ゲームバージョンを管理..."
+
+# English: "MATCHED"
+client.home.version_matched_badge: "一致"
+
+# English: "(branch: %{branch})"
+client.home.version_matched_branch: "（ブランチ: %{branch}）"
+
+# English: "VERSION MISMATCH"
+client.home.version_mismatch_badge: "バージョン不一致"
+
+# English: "This server runs branch '%{branch}', which isn't installed yet (active: %{active})."
+client.home.version_missing_msg: "このサーバーはブランチ '%{branch}' を使用していますが、まだインストールされていません（使用中: %{active}）。"
+
+# English: "Switch Version"
+client.home.version_switch_btn: "バージョン切替"
+
+# English: "SWITCH VERSION"
+client.home.version_switch_recommended_badge: "バージョン切替推奨"
+
+# English: "Active version '%{active}' differs from server branch '%{branch}'."
+client.home.version_switch_recommended_msg: "使用中のバージョン '%{active}' がサーバーのブランチ '%{branch}' と異なります。"
+
+# English: "Switch to %{label}"
+client.home.version_switch_to: "%{label} に切り替え"
+
+# English: "UNKNOWN"
+client.home.version_unknown_badge: "不明"
+
+# English: "Server branch could not be verified automatically."
+client.home.version_unknown_msg: "サーバーのブランチを自動で確認できませんでした。"
 
 # English: "View all mods"
 client.home.view_all_mods: "すべての MOD を表示"
@@ -841,6 +922,33 @@ client.mod_status.unavailable: "利用不可"
 # English: "Update"
 client.mod_status.update: "更新あり"
 
+# English: "Add mods to your library"
+client.my_mods.add_mods_title: "ライブラリに Mod を追加"
+
+# English: "Add mods"
+client.my_mods.add_mods_toggle: "Mod を追加"
+
+# English: "Close"
+client.my_mods.close: "閉じる"
+
+# English: "GAME VER"
+client.my_mods.col_game_ver: "対応版"
+
+# English: "Clear (Any)"
+client.my_mods.compat_versions_clear: "クリア (すべて)"
+
+# English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
+client.my_mods.compat_versions_hint: "カンマ区切り (例: alpha21, v1.4, v3.x) - 空欄ですべて"
+
+# English: "Compatible versions"
+client.my_mods.compat_versions_label: "対応ゲームバージョン"
+
+# English: "Save"
+client.my_mods.compat_versions_save: "保存"
+
+# English: "Updated compatible game versions for '%{name}'."
+client.my_mods.compat_versions_saved_toast: "'%{name}' の対応ゲームバージョンを更新しました。"
+
 # English: "Yes, delete it"
 client.my_mods.confirm_delete: "はい、削除します"
 
@@ -856,6 +964,21 @@ client.my_mods.empty_subtitle: "「+ MOD を導入 (.zip)」から UI/HUD など
 # English: "Add your own mods"
 client.my_mods.empty_title: "自分の MOD を追加"
 
+# English: "Any"
+client.my_mods.game_ver_any: "すべて"
+
+# English: "Install"
+client.my_mods.install_url_btn: "インストール"
+
+# English: "Paste a URL, GitHub repo, or Nexus link first."
+client.my_mods.install_url_empty_toast: "先に URL、GitHub リポジトリ、または Nexus リンクを貼り付けてください。"
+
+# English: "https://...zip, owner/repo, nexusmods.com/.../mods/123, or nxm://..."
+client.my_mods.install_url_hint: "https://...zip, owner/repo, nexusmods.com/.../mods/123, nxm://..."
+
+# English: "Install from URL, GitHub repo, or Nexus link"
+client.my_mods.install_url_label: "URL、GitHub リポジトリ、または Nexus リンクからインストール"
+
 # English: "+ Install mod (.zip)"
 client.my_mods.install_zip: "+ MOD を導入 (.zip)"
 
@@ -867,6 +990,84 @@ client.my_mods.kept_on_sync: "同期時も維持"
 
 # English: "Local only"
 client.my_mods.local_only: "ローカルのみ"
+
+# English: "Enable anyway"
+client.my_mods.mismatch_enable_anyway: "それでも有効にする"
+
+# English: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
+client.my_mods.mismatch_modal_body: "タグ対象: %{tagged}\n現在のゲームバージョン: %{branch}\n\n別バージョン向けの Mod を有効にするとエラーやクラッシュの原因になる場合があります。"
+
+# English: "'%{name}' is tagged for a different game version."
+client.my_mods.mismatch_modal_heading: "'%{name}' は別のゲームバージョン用としてマークされています。"
+
+# English: "Game Version Mismatch"
+client.my_mods.mismatch_modal_title: "ゲームバージョンの不一致"
+
+# English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
+client.my_mods.nexus_api_key_hint: "ファイル一覧の表示とワンクリック導入には、設定で Nexus Personal API Key を登録してください。"
+
+# English: "Latest Added"
+client.my_mods.nexus_browse_added: "新着"
+
+# English: "Browse"
+client.my_mods.nexus_browse_btn: "一覧を見る"
+
+# English: "Trending"
+client.my_mods.nexus_browse_trending: "トレンド"
+
+# English: "Latest Updated"
+client.my_mods.nexus_browse_updated: "最近の更新"
+
+# English: "Download on Nexus"
+client.my_mods.nexus_file_download_web_btn: "Nexus でダウンロード"
+
+# English: "Install"
+client.my_mods.nexus_file_install_btn: "インストール"
+
+# English: "INSTALLED"
+client.my_mods.nexus_file_installed_badge: "導入済み"
+
+# English: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
+client.my_mods.nexus_file_installed_library_toast: "'%{slot}' をライブラリにインストールしました (対象: %{tags}、%{branch} では無効のまま)。"
+
+# English: "Installed '%{slot}' from Nexus Mods."
+client.my_mods.nexus_file_installed_toast: "Nexus Mods から '%{slot}' をインストールしました。"
+
+# English: "Files..."
+client.my_mods.nexus_files_btn: "ファイル..."
+
+# English: "No files found for this mod."
+client.my_mods.nexus_files_empty: "この Mod のファイルが見つかりません。"
+
+# English: "Loading files from Nexus Mods..."
+client.my_mods.nexus_files_loading: "Nexus Mods からファイルを読み込み中..."
+
+# English: "Nexus Files - %{name} (#%{id})"
+client.my_mods.nexus_files_modal_title: "Nexus ファイル - %{name} (#%{id})"
+
+# English: "Open Settings"
+client.my_mods.nexus_go_settings: "設定を開く"
+
+# English: "Include old files (OLD_VERSION / ARCHIVED)"
+client.my_mods.nexus_include_old: "古いファイルを含める (OLD_VERSION / ARCHIVED)"
+
+# English: "No matching mods found on Nexus Mods."
+client.my_mods.nexus_no_results: "Nexus Mods で一致する Mod が見つかりませんでした。"
+
+# English: "Open page"
+client.my_mods.nexus_open_page: "ページを開く"
+
+# English: "Search"
+client.my_mods.nexus_search_btn: "検索"
+
+# English: "Search 7 Days to Die mods on Nexus..."
+client.my_mods.nexus_search_hint: "Nexus で 7 Days to Die の Mod を検索..."
+
+# English: "Search Nexus Mods"
+client.my_mods.nexus_search_label: "Nexus Mods を検索"
+
+# English: "Searching Nexus Mods..."
+client.my_mods.nexus_searching: "Nexus Mods を検索中..."
 
 # English: "Only my mods"
 client.my_mods.only_my_mods: "マイ MOD のみ"
@@ -880,14 +1081,59 @@ client.my_mods.open_library: "ライブラリを開く"
 # English: "Every mod Auger-Client has downloaded is kept here"
 client.my_mods.open_library_hint: "Auger-Client がダウンロードした全 MOD がここに保存されます"
 
+# English: "Activated profile '%{name}' (%{count} mod(s))."
+client.my_mods.profile_activated_toast: "プロファイル '%{name}' を有効化しました (%{count} 個の Mod)。"
+
+# English: "Target branch (optional, e.g. public, alpha21.2)"
+client.my_mods.profile_branch_hint: "対象ブランチ (任意、例: public, alpha21.2)"
+
+# English: "Create"
+client.my_mods.profile_create: "作成"
+
+# English: "Created profile '%{name}' with %{count} mod(s)."
+client.my_mods.profile_created_toast: "プロファイル '%{name}' を %{count} 個の Mod で作成しました。"
+
+# English: "Delete"
+client.my_mods.profile_delete: "削除"
+
+# English: "Deleted profile '%{name}'."
+client.my_mods.profile_deleted_toast: "プロファイル '%{name}' を削除しました。"
+
+# English: "Duplicate"
+client.my_mods.profile_duplicate: "複製"
+
+# English: "Prefer EAC Off"
+client.my_mods.profile_eac_off: "EAC 無効を優先"
+
+# English: "Enter a profile name first."
+client.my_mods.profile_name_empty_toast: "先にプロファイル名を入力してください。"
+
+# English: "Profile name (e.g. Solo A21)"
+client.my_mods.profile_name_hint: "プロファイル名 (例: Solo A21)"
+
+# English: "New"
+client.my_mods.profile_new: "新規"
+
 # English: "Now: %{profile}"
 client.my_mods.profile_now: "現在: %{profile}"
 
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "ゲームにどの MOD を読み込ませますか？"
 
+# English: "Save current"
+client.my_mods.profile_save: "現在を保存"
+
+# English: "Save currently enabled mods and active game branch to this profile"
+client.my_mods.profile_save_hint: "現在有効な Mod とゲームブランチをこのプロファイルに保存します"
+
+# English: "Saved %{count} mod(s) to profile '%{name}'."
+client.my_mods.profile_saved_toast: "%{count} 個の Mod をプロファイル '%{name}' に保存しました。"
+
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "サーバー MOD (%{name})"
+
+# English: "Slot"
+client.my_mods.slot_label: "スロット"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "UIやHUDなど自分で導入したMOD。いつでも有効/無効を切り替えられます。"
@@ -901,6 +1147,9 @@ client.my_mods.toggle_off_hint: "オフにする（ライブラリに残りま�
 # English: "Turn on (and keep it on when you sync with a server)"
 client.my_mods.toggle_on_hint: "オンにする（サーバー同期時も有効を維持）"
 
+# English: "Installed %{count} mod(s) into your library: %{slots}."
+client.my_mods.url_installed_toast: "%{count} 個の Mod をライブラリにインストールしました: %{slots}。"
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "MOD なし (バニラ)"
 
@@ -909,6 +1158,9 @@ client.my_mods.vanilla_hint: "通常のゲームをプレイします。何も�
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "あなたの MOD (%{count})"
+
+# English: "Game versions"
+client.nav.game_versions: "ゲームバージョン"
 
 # English: "Home"
 client.nav.home: "ホーム"
@@ -1013,7 +1265,7 @@ client.server_mods.unavailable_hint: "Nexus Mods に無く、サーバーも配�
 client.settings.api_key_hint: "Personal API Key を貼り付け"
 
 # English: "Personal API Key"
-client.settings.api_key_label: "Personal API Key"
+client.settings.api_key_label: "個人用 API キー"
 
 # English: "Found automatically in most cases. Change them only if your game is installed somewhere unusual."
 client.settings.folders_desc: "通常は自動検出されます。特殊な場所にある場合のみ変更してください。"
@@ -1090,6 +1342,9 @@ client.settings.use_auger_client: "Auger-Client を使用"
 # English: "Lets Auger-Client catch 'Mod Manager Download' clicks on Nexus Mods (nxm:// links)"
 client.settings.use_auger_client_hint: "Nexus Mods の 'Mod Manager Download' (nxm://) を Auger-Client で受け取ります"
 
+# English: "Game version"
+client.sidebar.game_version: "ゲームバージョン"
+
 # English: "Not connected"
 client.sidebar.not_connected: "未接続"
 
@@ -1101,6 +1356,240 @@ client.sidebar.profile: "プロファイル"
 
 # English: "Server"
 client.sidebar.server: "サーバー"
+
+# English: "IN USE"
+client.versions.active_badge: "使用中"
+
+# English: "Add a folder I already have..."
+client.versions.add_existing: "既存のフォルダーを追加..."
+
+# English: "Register an existing 7 Days to Die installation folder"
+client.versions.add_existing_hint: "既存の 7 Days to Die インストールフォルダーを登録します"
+
+# English: "Added game version at %{path}."
+client.versions.added_toast: "%{path} のゲームバージョンを追加しました。"
+
+# English: "Advanced options"
+client.versions.advanced: "詳細オプション"
+
+# English: "Branch: %{branch}"
+client.versions.branch_label: "ブランチ: %{branch}"
+
+# English: " · Build %{build}"
+client.versions.build_label: " · ビルド %{build}"
+
+# English: "Cancel"
+client.versions.cancel_btn: "キャンセル"
+
+# English: "Cancel"
+client.versions.cancel_install: "キャンセル"
+
+# English: "Close"
+client.versions.close_panel: "閉じる"
+
+# English: "Confirm Remove"
+client.versions.confirm_remove_btn: "削除する"
+
+# English: "Remove '%{label}' from Auger's list? External folder '%{path}' will NOT be deleted from disk."
+client.versions.confirm_remove_external: "'%{label}' を Auger の一覧から外しますか？外部フォルダー '%{path}' はディスクから削除されません。"
+
+# English: "Delete '%{label}' and its files from disk? (%{path})"
+client.versions.confirm_remove_managed: "'%{label}' とそのファイルをディスクから削除しますか？（%{path}）"
+
+# English: "Remove Game Version"
+client.versions.confirm_remove_title: "ゲームバージョンの削除"
+
+# English: "Copied %{count} file(s) from Steam UserData."
+client.versions.copied_userdata_toast: "Steam の UserData から %{count} 個のファイルをコピーしました。"
+
+# English: "Bring my saves and profiles over from my Steam copy"
+client.versions.copy_saves_on_install: "Steam 版のセーブとプロファイルを引き継ぐ"
+
+# English: "Copy my saves from Steam"
+client.versions.copy_userdata: "Steam からセーブをコピー"
+
+# English: "Copy your Saves and Profiles from the default Steam 7DaysToDie folder into this version (never overwrites existing files)."
+client.versions.copy_userdata_hint: "Steam の標準 7DaysToDie フォルダーからセーブとプロファイルをこのバージョンにコピーします（既存のファイルは上書きしません）。"
+
+# English: "Download & Install"
+client.versions.download_install: "ダウンロードしてインストール"
+
+# English: "Enter your Steam Guard code first."
+client.versions.guard_code_empty: "先に Steam Guard コードを入力してください。"
+
+# English: "Enter 2FA / Email Steam Guard code"
+client.versions.guard_code_hint: "Steam Guard コード（2FA / メール）を入力"
+
+# English: "Steam Guard Verification Required"
+client.versions.guard_prompt_title: "Steam Guard の認証が必要です"
+
+# English: "+ Install another version"
+client.versions.install_another: "+ 別のバージョンをインストール"
+
+# English: "Download a different game version (experimental, older builds) alongside your current one"
+client.versions.install_another_hint: "現在のバージョンとは別のゲームバージョン（実験版、旧ビルド）をダウンロード"
+
+# English: "Downloads a second copy of the game next to your current one. Your Steam copy isn't touched."
+client.versions.install_desc: "現在のゲームとは別に、2 つ目のコピーをダウンロードします。Steam 版には手を加えません。"
+
+# English: "Install output"
+client.versions.install_log: "インストール出力"
+
+# English: "Downloads the client (Steam AppID 251570) with DepotDownloader into its own folder, with its own UserData folder."
+client.versions.install_tech_note: "DepotDownloader でクライアント（Steam AppID 251570）を専用フォルダーにダウンロードします。UserData も専用です。"
+
+# English: "Install another version"
+client.versions.install_title: "別のバージョンをインストール"
+
+# English: "Auger hasn't found 7 Days to Die yet. Add the folder you already have, or download a copy below."
+client.versions.installed_empty: "Auger はまだ 7 Days to Die を見つけていません。既存のフォルダーを追加するか、下でコピーをダウンロードしてください。"
+
+# English: "Installed versions"
+client.versions.installed_title: "インストール済みバージョン"
+
+# English: "Installed '%{label}' and set it as active."
+client.versions.installed_toast: "'%{label}' をインストールし、使用中に設定しました。"
+
+# English: "Installing..."
+client.versions.installing: "インストール中..."
+
+# English: "Auger uses your normal Steam copy of the game. If a server you join runs a different version (for example experimental, or an older build), Auger will tell you on Home and help you install it. You can also install one yourself below."
+client.versions.intro_desc: "Auger は通常の Steam 版ゲームを使います。参加するサーバーが別のバージョン（実験版や旧ビルドなど）の場合は、ホームでお知らせし、インストールをお手伝いします。下から自分でインストールすることもできます。"
+
+# English: "Most players don't need anything here"
+client.versions.intro_title: "ほとんどのプレイヤーはここで何もする必要はありません"
+
+# English: "No 7 Days to Die executable found in %{path}."
+client.versions.invalid_folder_toast: "%{path} に 7 Days to Die の実行ファイルが見つかりません。"
+
+# English: "ISOLATED"
+client.versions.isolated_badge: "分離"
+
+# English: "Folder you added. Uses your usual saves and mods."
+client.versions.kind_external: "追加したフォルダー。いつものセーブと MOD を使います。"
+
+# English: "Separate copy managed by Auger. Keeps its own saves and mods."
+client.versions.kind_isolated: "Auger が管理する別コピー。専用のセーブと MOD を持ちます。"
+
+# English: "Your normal Steam copy. Uses your usual saves and mods."
+client.versions.kind_steam: "通常の Steam 版。いつものセーブと MOD を使います。"
+
+# English: "Username & password"
+client.versions.login_credentials: "ユーザー名とパスワード"
+
+# English: "Login Method"
+client.versions.login_method: "ログイン方法"
+
+# English: "Steam Mobile App QR code (recommended)"
+client.versions.login_qr: "Steam モバイルアプリの QR コード（推奨）"
+
+# English: "No password needed. Click Download & Install, then scan the code that appears with the Steam Mobile App."
+client.versions.login_qr_desc: "パスワードは不要です。「ダウンロードしてインストール」をクリックし、表示されたコードを Steam モバイルアプリで読み取ってください。"
+
+# English: "Saved session"
+client.versions.login_saved: "保存済みセッション"
+
+# English: "More..."
+client.versions.more_menu: "その他..."
+
+# English: "Open folder"
+client.versions.open_folder: "フォルダーを開く"
+
+# English: "Your password goes straight to Steam's downloader. Auger never saves or logs it."
+client.versions.password_privacy: "パスワードは Steam のダウンローダーに直接渡されます。Auger が保存・記録することはありません。"
+
+# English: "Connecting to Steam to generate QR code..."
+client.versions.qr_connecting: "QR コードを生成するため Steam に接続中..."
+
+# English: "Open Steam Mobile App -> Steam Guard -> Scan QR Code."
+client.versions.qr_instructions: "Steam モバイルアプリ -> Steam Guard -> QR コードをスキャン を開いてください。"
+
+# English: "Open Steam QR Link"
+client.versions.qr_open_link: "Steam QR リンクを開く"
+
+# English: "Scan QR Code with Steam Mobile App"
+client.versions.qr_title: "Steam モバイルアプリで QR コードを読み取る"
+
+# English: "Refresh"
+client.versions.refresh_versions: "更新"
+
+# English: "Reload the list of versions from Steam"
+client.versions.refresh_versions_hint: "Steam からバージョン一覧を再読み込み"
+
+# English: "Remove"
+client.versions.remove: "削除"
+
+# English: "Removed '%{label}'."
+client.versions.removed_toast: "'%{label}' を削除しました。"
+
+# English: "Use this version"
+client.versions.set_active: "このバージョンを使う"
+
+# English: "Play and sync mods with this version from now on"
+client.versions.set_active_hint: "今後はこのバージョンでプレイし、MOD を同期します"
+
+# English: "Steam needs to confirm you own 7 Days to Die before it allows the download."
+client.versions.steam_account_desc: "ダウンロードの前に、Steam で 7 Days to Die の所有確認が必要です。"
+
+# English: "Steam Account"
+client.versions.steam_account_title: "Steam アカウント"
+
+# English: "STEAM"
+client.versions.steam_badge: "STEAM"
+
+# English: "Steam Password"
+client.versions.steam_password: "Steam パスワード"
+
+# English: "Leave empty only when using a saved Steam session"
+client.versions.steam_password_hint: "保存済み Steam セッションを使う場合のみ空欄にしてください"
+
+# English: "Enter your Steam password, or enable saved Steam session."
+client.versions.steam_password_missing: "Steam パスワードを入力するか、保存済み Steam セッションを使ってください。"
+
+# English: "Steam Username"
+client.versions.steam_username: "Steam ユーザー名"
+
+# English: "Your Steam login name"
+client.versions.steam_username_hint: "Steam のログイン名"
+
+# English: "Enter your Steam username first."
+client.versions.steam_username_missing: "先に Steam ユーザー名を入力してください。"
+
+# English: "Choose a version"
+client.versions.step_choose: "バージョンを選ぶ"
+
+# English: "Sign in to Steam"
+client.versions.step_signin: "Steam にサインイン"
+
+# English: "Submit Code"
+client.versions.submit_code: "コードを送信"
+
+# English: "Keep more than one copy of 7 Days to Die installed and pick which one to play."
+client.versions.subtitle: "7 Days to Die を複数インストールしておき、どれでプレイするか選べます。"
+
+# English: "Switched active game version to '%{label}'."
+client.versions.switched_toast: "使用中のゲームバージョンを '%{label}' に切り替えました。"
+
+# English: "Install folder"
+client.versions.target_folder: "インストール先フォルダー"
+
+# English: "Game Versions"
+client.versions.title: "ゲームバージョン"
+
+# English: "Use saved Steam session (no password)"
+client.versions.use_saved_session: "保存済み Steam セッションを使用（パスワード不要）"
+
+# English: "Uses the cached login token saved by DepotDownloader from a previous sign-in."
+client.versions.use_saved_session_hint: "以前のサインイン時に DepotDownloader が保存したログイントークンを使います。"
+
+# English: "Verify downloaded files (-validate)"
+client.versions.validate_files: "ダウンロードしたファイルを検証 (-validate)"
+
+# English: "Check every downloaded file after install. Slower, but catches corrupted downloads."
+client.versions.validate_files_hint: "インストール後にすべてのファイルを確認します。時間はかかりますが、破損したダウンロードを検出できます。"
+
+# English: "Version / Branch"
+client.versions.version_label: "バージョン / ブランチ"
 
 # ==============================================================================
 # Section: Command Line Interface (14 strings)

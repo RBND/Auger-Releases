@@ -351,12 +351,14 @@ wizard:
 client:
   nav:
     home: Home
+    game_versions: Game versions
     server_mods: Server mods
     my_mods: My mods
     settings: Settings
   sidebar:
     server: Server
     not_connected: Not connected
+    game_version: Game version
     profile: Profile
     not_set: Not set
   mod_status:
@@ -371,7 +373,7 @@ client:
     your_version: Your version
   home:
     join_title: Join a server
-    join_subtitle: Enter the server's address and Auger-Client gets your game ready.
+    join_subtitle: Enter the server's address and Auger downloads the right mods for you.
     server_address: Server address
     server_password: Server password
     server_password_hint: The password you use to join in-game
@@ -422,6 +424,33 @@ client:
     have_premium_tip: Have Nexus Premium? Connect that account in Settings and these download automatically.
     cant_download_title: Can't download %{count} mod(s)
     cant_download_desc: 'These mods aren''t on Nexus Mods and this server doesn''t share downloads. Ask the server admin how to get them:'
+    version_check_label: 'Game version:'
+    version_matched_badge: MATCHED
+    version_matched_branch: '(branch: %{branch})'
+    version_switch_recommended_badge: SWITCH VERSION
+    version_switch_recommended_msg: 'Active version ''%{active}'' differs from server branch ''%{branch}''.'
+    version_switch_to: 'Switch to %{label}'
+    version_mismatch_badge: VERSION MISMATCH
+    version_missing_msg: 'This server runs branch ''%{branch}'', which isn''t installed yet (active: %{active}).'
+    version_install_btn: 'Install %{branch}'
+    version_switch_btn: Switch Version
+    version_manage_btn: Manage Game Versions...
+    version_launch_anyway: Launch Anyway
+    version_unknown_badge: UNKNOWN
+    version_unknown_msg: Server branch could not be verified automatically.
+    or_divider: or
+    standalone_title: Play without a server
+    standalone_desc: Start 7 Days to Die for single-player, co-op, or a server that doesn't use Auger.
+    standalone_version: Game version
+    searching_game: Searching for 7 Days to Die...
+    manage_versions_link: Manage versions
+    manage_versions_hint: Install another game version (e.g. experimental) or add an existing folder
+    launch_options: Launch options
+    standalone_eac: Use Easy Anti-Cheat (EAC)
+    standalone_eac_hint: Turn off when playing with Harmony/DLL mods or EAC-disabled servers.
+    standalone_direct: 'Direct Connect:'
+    standalone_direct_hint: 'Optional IP:Port (e.g. 192.168.1.10:26900)'
+    standalone_launch: Launch 7 Days to Die
   server_mods:
     title: Server mods
     subtitle: Every mod the server uses, and whether it's on your PC.
@@ -476,6 +505,62 @@ client:
     toggle_on_hint: Turn on (and keep it on when you sync with a server)
     confirm_delete: Yes, delete it
     delete_from_library: Delete from library
+    profile_new: New
+    profile_save: Save current
+    profile_save_hint: Save currently enabled mods and active game branch to this profile
+    profile_duplicate: Duplicate
+    profile_delete: Delete
+    profile_name_hint: Profile name (e.g. Solo A21)
+    profile_branch_hint: Target branch (optional, e.g. public, alpha21.2)
+    profile_eac_off: Prefer EAC Off
+    profile_create: Create
+    profile_created_toast: "Created profile '%{name}' with %{count} mod(s)."
+    profile_saved_toast: "Saved %{count} mod(s) to profile '%{name}'."
+    profile_activated_toast: "Activated profile '%{name}' (%{count} mod(s))."
+    profile_deleted_toast: "Deleted profile '%{name}'."
+    profile_name_empty_toast: Enter a profile name first.
+    add_mods_toggle: Add mods
+    add_mods_title: Add mods to your library
+    install_url_label: Install from URL, GitHub repo, or Nexus link
+    install_url_hint: https://...zip, owner/repo, nexusmods.com/.../mods/123, or nxm://...
+    install_url_btn: Install
+    install_url_empty_toast: Paste a URL, GitHub repo, or Nexus link first.
+    url_installed_toast: "Installed %{count} mod(s) into your library: %{slots}."
+    nexus_search_label: Search Nexus Mods
+    nexus_search_hint: Search 7 Days to Die mods on Nexus...
+    nexus_search_btn: Search
+    nexus_browse_trending: Trending
+    nexus_browse_updated: Latest Updated
+    nexus_browse_added: Latest Added
+    nexus_browse_btn: Browse
+    nexus_api_key_hint: Set your Nexus Personal API Key in Settings to view file lists and install with 1 click.
+    nexus_go_settings: Open Settings
+    nexus_files_btn: Files...
+    nexus_open_page: Open page
+    nexus_searching: Searching Nexus Mods...
+    nexus_no_results: No matching mods found on Nexus Mods.
+    nexus_files_modal_title: "Nexus Files - %{name} (#%{id})"
+    nexus_include_old: Include old files (OLD_VERSION / ARCHIVED)
+    nexus_files_loading: Loading files from Nexus Mods...
+    nexus_files_empty: No files found for this mod.
+    nexus_file_installed_badge: INSTALLED
+    nexus_file_install_btn: Install
+    nexus_file_download_web_btn: Download on Nexus
+    nexus_file_installed_toast: "Installed '%{slot}' from Nexus Mods."
+    nexus_file_installed_library_toast: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
+    col_game_ver: GAME VER
+    game_ver_any: Any
+    slot_label: Slot
+    compat_versions_label: Compatible versions
+    compat_versions_hint: Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any
+    compat_versions_save: Save
+    compat_versions_clear: Clear (Any)
+    compat_versions_saved_toast: "Updated compatible game versions for '%{name}'."
+    mismatch_modal_title: Game Version Mismatch
+    mismatch_modal_heading: "'%{name}' is tagged for a different game version."
+    mismatch_modal_body: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
+    mismatch_enable_anyway: Enable anyway
+    close: Close
   settings:
     title: Settings
     subtitle: Game installation, mod library, Nexus account, and language preferences.
@@ -504,6 +589,85 @@ client:
     sync_server_hint: Connect and sync this server's mods
     last_synced: '%{addr} · last synced %{ts}'
     removed_server: Removed '%{name}' from saved servers.
+  versions:
+    title: Game Versions
+    subtitle: Keep more than one copy of 7 Days to Die installed and pick which one to play.
+    intro_title: Most players don't need anything here
+    intro_desc: Auger uses your normal Steam copy of the game. If a server you join runs a different version (for example experimental, or an older build), Auger will tell you on Home and help you install it. You can also install one yourself below.
+    installed_title: Installed versions
+    installed_empty: Auger hasn't found 7 Days to Die yet. Add the folder you already have, or download a copy below.
+    active_badge: IN USE
+    kind_steam: Your normal Steam copy. Uses your usual saves and mods.
+    kind_isolated: Separate copy managed by Auger. Keeps its own saves and mods.
+    kind_external: Folder you added. Uses your usual saves and mods.
+    more_menu: More...
+    set_active_hint: Play and sync mods with this version from now on
+    install_another: + Install another version
+    install_another_hint: Download a different game version (experimental, older builds) alongside your current one
+    close_panel: Close
+    step_choose: Choose a version
+    step_signin: Sign in to Steam
+    advanced: Advanced options
+    refresh_versions_hint: Reload the list of versions from Steam
+    validate_files_hint: Check every downloaded file after install. Slower, but catches corrupted downloads.
+    install_tech_note: 'Downloads the client (Steam AppID 251570) with DepotDownloader into its own folder, with its own UserData folder.'
+    password_privacy: Your password goes straight to Steam's downloader. Auger never saves or logs it.
+    steam_badge: STEAM
+    isolated_badge: ISOLATED
+    branch_label: 'Branch: %{branch}'
+    build_label: ' · Build %{build}'
+    set_active: Use this version
+    open_folder: Open folder
+    copy_userdata: Copy my saves from Steam
+    copy_userdata_hint: Copy your Saves and Profiles from the default Steam 7DaysToDie folder into this version (never overwrites existing files).
+    remove: Remove
+    add_existing: Add a folder I already have...
+    add_existing_hint: Register an existing 7 Days to Die installation folder
+    install_title: Install another version
+    install_desc: Downloads a second copy of the game next to your current one. Your Steam copy isn't touched.
+    version_label: Version / Branch
+    refresh_versions: Refresh
+    target_folder: Install folder
+    validate_files: Verify downloaded files (-validate)
+    copy_saves_on_install: Bring my saves and profiles over from my Steam copy
+    steam_account_title: Steam Account
+    steam_account_desc: Steam needs to confirm you own 7 Days to Die before it allows the download.
+    steam_username: Steam Username
+    steam_username_hint: Your Steam login name
+    steam_password: Steam Password
+    steam_password_hint: Leave empty only when using a saved Steam session
+    use_saved_session: Use saved Steam session (no password)
+    use_saved_session_hint: Uses the cached login token saved by DepotDownloader from a previous sign-in.
+    download_install: Download & Install
+    installing: Installing...
+    cancel_install: Cancel
+    guard_prompt_title: Steam Guard Verification Required
+    guard_code_hint: Enter 2FA / Email Steam Guard code
+    submit_code: Submit Code
+    install_log: Install output
+    confirm_remove_title: Remove Game Version
+    confirm_remove_managed: 'Delete ''%{label}'' and its files from disk? (%{path})'
+    confirm_remove_external: 'Remove ''%{label}'' from Auger''s list? External folder ''%{path}'' will NOT be deleted from disk.'
+    confirm_remove_btn: Confirm Remove
+    cancel_btn: Cancel
+    switched_toast: 'Switched active game version to ''%{label}''.'
+    added_toast: 'Added game version at %{path}.'
+    invalid_folder_toast: 'No 7 Days to Die executable found in %{path}.'
+    installed_toast: 'Installed ''%{label}'' and set it as active.'
+    removed_toast: 'Removed ''%{label}''.'
+    copied_userdata_toast: 'Copied %{count} file(s) from Steam UserData.'
+    steam_username_missing: Enter your Steam username first.
+    steam_password_missing: Enter your Steam password, or enable saved Steam session.
+    guard_code_empty: Enter your Steam Guard code first.
+    login_method: Login Method
+    login_qr: Steam Mobile App QR code (recommended)
+    login_credentials: Username & password
+    login_saved: Saved session
+    login_qr_desc: No password needed. Click Download & Install, then scan the code that appears with the Steam Mobile App.
+    qr_connecting: Connecting to Steam to generate QR code...
+    qr_title: Scan QR Code with Steam Mobile App
+    qr_instructions: Open Steam Mobile App -> Steam Guard -> Scan QR Code.
+    qr_open_link: Open Steam QR Link
 settings:
   title: Settings
   language:
