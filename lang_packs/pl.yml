@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "Prędkość poruszania się zwykłych zombie w noc
 schema.ZombieMoveNight.label: "Prędkość zombie w nocy"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (310 strings)
+# Section: Auger-Client (Mod Companion) (334 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -928,6 +928,42 @@ client.my_mods.add_mods_title: "Dodaj mody do swojej biblioteki"
 # English: "Add mods"
 client.my_mods.add_mods_toggle: "Dodaj mody"
 
+# English: "added %{date}"
+client.my_mods.build_added: "dodano %{date}"
+
+# English: "Deleted %{name} (%{size} freed)."
+client.my_mods.build_deleted_toast: "Usunięto %{name} (zwolniono %{size})."
+
+# English: "for %{versions}"
+client.my_mods.build_for_game: "dla %{versions}"
+
+# English: "IN USE"
+client.my_mods.build_in_use: "W UŻYCIU"
+
+# English: "'%{name}' now uses version %{version} in profile '%{profile}'."
+client.my_mods.build_switched_profile_toast: "'%{name}' używa teraz wersji %{version} w profilu '%{profile}'."
+
+# English: "'%{name}' now uses version %{version} on %{game}."
+client.my_mods.build_switched_toast: "'%{name}' używa teraz wersji %{version} w %{game}."
+
+# English: "Clean up old versions (%{count})"
+client.my_mods.cleanup_btn: "Wyczyść stare wersje (%{count})"
+
+# English: "Delete %{count} version(s) (%{size})"
+client.my_mods.cleanup_confirm: "Usuń wersje: %{count} (%{size})"
+
+# English: "Deleted %{count} old version(s) and freed %{size}."
+client.my_mods.cleanup_done_toast: "Usunięto stare wersje: %{count}, zwolniono %{size}."
+
+# English: "These older versions aren't used by any profile, game version or server. The newest version of each mod is always kept."
+client.my_mods.cleanup_explain: "Tych starszych wersji nie używa żaden profil, wersja gry ani serwer. Najnowsza wersja każdego moda jest zawsze zachowywana."
+
+# English: "Delete older versions of your mods that nothing uses anymore"
+client.my_mods.cleanup_hint: "Usuń starsze wersje modów, których już nic nie używa"
+
+# English: "Clean up old mod versions"
+client.my_mods.cleanup_title: "Czyszczenie starych wersji modów"
+
 # English: "Close"
 client.my_mods.close: "Zamknij"
 
@@ -937,11 +973,11 @@ client.my_mods.col_game_ver: "WER. GRY"
 # English: "Clear (Any)"
 client.my_mods.compat_versions_clear: "Wyczyść (Dowolna)"
 
+# English: "Game versions for %{version}"
+client.my_mods.compat_versions_for_build: "Wersje gry dla %{version}"
+
 # English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
 client.my_mods.compat_versions_hint: "Rozdzielone przecinkami (np. alpha21, v1.4, v3.x) - puste dla Dowolna"
-
-# English: "Compatible versions"
-client.my_mods.compat_versions_label: "Zgodne wersje"
 
 # English: "Save"
 client.my_mods.compat_versions_save: "Zapisz"
@@ -955,8 +991,17 @@ client.my_mods.confirm_delete: "Tak, usuń"
 # English: "Connect to a server on the Home page first"
 client.my_mods.connect_first_hint: "Połącz się najpierw z serwerem na stronie startowej"
 
+# English: "Delete all versions"
+client.my_mods.delete_all_versions: "Usuń wszystkie wersje"
+
+# English: "Anything using this version will switch to %{version}."
+client.my_mods.delete_build_in_use_warn: "Wszystko, co używa tej wersji, przełączy się na %{version}."
+
 # English: "Delete from library"
 client.my_mods.delete_from_library: "Usuń z biblioteki"
+
+# English: "Delete this version"
+client.my_mods.delete_this_version: "Usuń tę wersję"
 
 # English: "Click '+ Install mod (.zip)' to add a mod you downloaded yourself, like a UI or HUD mod."
 client.my_mods.empty_subtitle: "Kliknij '+ Zainstaluj mod (.zip)', aby dodać własny mod."
@@ -985,6 +1030,9 @@ client.my_mods.install_zip: "+ Zainstaluj mod (.zip)"
 # English: "Install a .zip / .7z / .rar mod into your library and turn it on"
 client.my_mods.install_zip_hint: "Zainstaluj mod .zip / .7z / .rar do biblioteki i włącz"
 
+# English: "Installed versions"
+client.my_mods.installed_versions: "Zainstalowane wersje"
+
 # English: "Kept on sync"
 client.my_mods.kept_on_sync: "Zachowaj przy synchr."
 
@@ -1002,6 +1050,9 @@ client.my_mods.mismatch_modal_heading: "'%{name}' jest oznaczony dla innej wersj
 
 # English: "Game Version Mismatch"
 client.my_mods.mismatch_modal_title: "Niezgodność wersji gry"
+
+# English: "Deleted '%{name}' and all its versions (%{size} freed)."
+client.my_mods.mod_deleted_toast: "Usunięto '%{name}' i wszystkie jego wersje (zwolniono %{size})."
 
 # English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
 client.my_mods.nexus_api_key_hint: "Ustaw swój osobisty klucz API Nexus w Ustawieniach, aby wyświetlać pliki i instalować 1 kliknięciem."
@@ -1084,6 +1135,9 @@ client.my_mods.open_library_hint: "Tutaj zapisywane są wszystkie mody pobrane p
 # English: "Activated profile '%{name}' (%{count} mod(s))."
 client.my_mods.profile_activated_toast: "Aktywowano profil '%{name}' (%{count} modów)."
 
+# English: "Changes you make now are saved to this profile automatically."
+client.my_mods.profile_autosave_note: "Zmiany, które teraz wprowadzisz, zapisują się automatycznie w tym profilu."
+
 # English: "Target branch (optional, e.g. public, alpha21.2)"
 client.my_mods.profile_branch_hint: "Docelowa gałąź (opcjonalnie, np. public, alpha21.2)"
 
@@ -1120,20 +1174,8 @@ client.my_mods.profile_now: "Teraz: %{profile}"
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "Które mody ma ładować gra?"
 
-# English: "Save current"
-client.my_mods.profile_save: "Zapisz bieżący"
-
-# English: "Save currently enabled mods and active game branch to this profile"
-client.my_mods.profile_save_hint: "Zapisz aktualnie włączone mody i aktywną gałąź gry w tym profilu"
-
-# English: "Saved %{count} mod(s) to profile '%{name}'."
-client.my_mods.profile_saved_toast: "Zapisano %{count} modów w profilu '%{name}'."
-
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "Mody serwera (%{name})"
-
-# English: "Slot"
-client.my_mods.slot_label: "Slot"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "Mody zainstalowane przez Ciebie, takie jak mody UI lub HUD."
@@ -1150,11 +1192,41 @@ client.my_mods.toggle_on_hint: "Włącz (i zachowaj włączony przy synchronizac
 # English: "Installed %{count} mod(s) into your library: %{slots}."
 client.my_mods.url_installed_toast: "Zainstalowano %{count} modów w bibliotece: %{slots}."
 
+# English: "Use this version"
+client.my_mods.use_this_version: "Użyj tej wersji"
+
+# English: "Used by %{list}"
+client.my_mods.used_by: "Używana przez: %{list}"
+
+# English: "profile %{name}"
+client.my_mods.used_by_profile: "profil %{name}"
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "Bez modów (vanilla)"
 
 # English: "Play the regular game. Nothing is deleted."
 client.my_mods.vanilla_hint: "Zwykła gra. Nic nie jest usuwane."
+
+# English: "Couldn't switch mods for this game version: %{err}"
+client.my_mods.version_mods_failed: "Nie udało się przełączyć modów dla tej wersji gry: %{err}"
+
+# English: "Each game version remembers its own mods and mod versions."
+client.my_mods.version_mods_note: "Każda wersja gry pamięta własne mody i ich wersje."
+
+# English: "Loaded the %{count} mod(s) you used last time on %{version}."
+client.my_mods.version_mods_restored: "Wczytano mody (%{count}), których używałeś ostatnio w %{version}."
+
+# English: "Loaded profile '%{profile}', which you used last time on %{version}."
+client.my_mods.version_mods_restored_profile: "Wczytano profil '%{profile}', którego używałeś ostatnio w %{version}."
+
+# English: "Switched %{count} mod(s) to versions made for %{version}."
+client.my_mods.version_mods_swapped: "Przełączono mody (%{count}) na wersje przygotowane dla %{version}."
+
+# English: "Pick which installed version to use. Your choice is remembered for this game version and saved to the selected profile."
+client.my_mods.version_picker_hint: "Wybierz, której zainstalowanej wersji używać. Twój wybór zostanie zapamiętany dla tej wersji gry i zapisany w wybranym profilu."
+
+# English: "%{count} versions"
+client.my_mods.versions_count: "Wersje: %{count}"
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "Twoje mody (%{count})"

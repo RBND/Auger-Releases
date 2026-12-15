@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "普通丧尸在夜晚的移动速度。"
 schema.ZombieMoveNight.label: "丧尸夜晚移动速度"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (310 strings)
+# Section: Auger-Client (Mod Companion) (334 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -928,6 +928,42 @@ client.my_mods.add_mods_title: "将模组添加到您的模组库"
 # English: "Add mods"
 client.my_mods.add_mods_toggle: "添加模组"
 
+# English: "added %{date}"
+client.my_mods.build_added: "添加于 %{date}"
+
+# English: "Deleted %{name} (%{size} freed)."
+client.my_mods.build_deleted_toast: "已删除 %{name}（释放 %{size}）。"
+
+# English: "for %{versions}"
+client.my_mods.build_for_game: "适用于 %{versions}"
+
+# English: "IN USE"
+client.my_mods.build_in_use: "使用中"
+
+# English: "'%{name}' now uses version %{version} in profile '%{profile}'."
+client.my_mods.build_switched_profile_toast: "'%{name}' 现在在配置文件 '%{profile}' 中使用版本 %{version}。"
+
+# English: "'%{name}' now uses version %{version} on %{game}."
+client.my_mods.build_switched_toast: "'%{name}' 现在在 %{game} 上使用版本 %{version}。"
+
+# English: "Clean up old versions (%{count})"
+client.my_mods.cleanup_btn: "清理旧版本 (%{count})"
+
+# English: "Delete %{count} version(s) (%{size})"
+client.my_mods.cleanup_confirm: "删除 %{count} 个版本 (%{size})"
+
+# English: "Deleted %{count} old version(s) and freed %{size}."
+client.my_mods.cleanup_done_toast: "已删除 %{count} 个旧版本，释放了 %{size}。"
+
+# English: "These older versions aren't used by any profile, game version or server. The newest version of each mod is always kept."
+client.my_mods.cleanup_explain: "这些旧版本没有被任何配置文件、游戏版本或服务器使用。每个模组的最新版本始终会保留。"
+
+# English: "Delete older versions of your mods that nothing uses anymore"
+client.my_mods.cleanup_hint: "删除不再被使用的模组旧版本"
+
+# English: "Clean up old mod versions"
+client.my_mods.cleanup_title: "清理旧模组版本"
+
 # English: "Close"
 client.my_mods.close: "关闭"
 
@@ -937,11 +973,11 @@ client.my_mods.col_game_ver: "游戏版本"
 # English: "Clear (Any)"
 client.my_mods.compat_versions_clear: "清除 (任意)"
 
+# English: "Game versions for %{version}"
+client.my_mods.compat_versions_for_build: "%{version} 适用的游戏版本"
+
 # English: "Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any"
 client.my_mods.compat_versions_hint: "逗号分隔 (如 alpha21, v1.4, v3.x) - 留空表示任意版本"
-
-# English: "Compatible versions"
-client.my_mods.compat_versions_label: "兼容游戏版本"
 
 # English: "Save"
 client.my_mods.compat_versions_save: "保存"
@@ -955,8 +991,17 @@ client.my_mods.confirm_delete: "确认删除"
 # English: "Connect to a server on the Home page first"
 client.my_mods.connect_first_hint: "请先在主页连接到服务器"
 
+# English: "Delete all versions"
+client.my_mods.delete_all_versions: "删除所有版本"
+
+# English: "Anything using this version will switch to %{version}."
+client.my_mods.delete_build_in_use_warn: "所有使用此版本的地方都将切换到 %{version}。"
+
 # English: "Delete from library"
 client.my_mods.delete_from_library: "从库中删除"
+
+# English: "Delete this version"
+client.my_mods.delete_this_version: "删除此版本"
 
 # English: "Click '+ Install mod (.zip)' to add a mod you downloaded yourself, like a UI or HUD mod."
 client.my_mods.empty_subtitle: "点击“+ 安装模组 (.zip)”添加您自行下载的模组（如界面或 HUD 模组）。"
@@ -985,6 +1030,9 @@ client.my_mods.install_zip: "+ 安装模组 (.zip)"
 # English: "Install a .zip / .7z / .rar mod into your library and turn it on"
 client.my_mods.install_zip_hint: "将 .zip / .7z / .rar 模组安装到您的库中并启用"
 
+# English: "Installed versions"
+client.my_mods.installed_versions: "已安装版本"
+
 # English: "Kept on sync"
 client.my_mods.kept_on_sync: "同步时保留"
 
@@ -1002,6 +1050,9 @@ client.my_mods.mismatch_modal_heading: "'%{name}' 标记适用于其他游戏版
 
 # English: "Game Version Mismatch"
 client.my_mods.mismatch_modal_title: "游戏版本不匹配"
+
+# English: "Deleted '%{name}' and all its versions (%{size} freed)."
+client.my_mods.mod_deleted_toast: "已删除 '%{name}' 及其所有版本（释放 %{size}）。"
 
 # English: "Set your Nexus Personal API Key in Settings to view file lists and install with 1 click."
 client.my_mods.nexus_api_key_hint: "请在设置中填入您的 Nexus 个人 API 密钥，即可查看文件列表并一键安装。"
@@ -1084,6 +1135,9 @@ client.my_mods.open_library_hint: "Auger-Client 下载的所有模组都保存�
 # English: "Activated profile '%{name}' (%{count} mod(s))."
 client.my_mods.profile_activated_toast: "已激活配置文件 '%{name}'（%{count} 个模组）。"
 
+# English: "Changes you make now are saved to this profile automatically."
+client.my_mods.profile_autosave_note: "您现在所做的更改会自动保存到此配置文件。"
+
 # English: "Target branch (optional, e.g. public, alpha21.2)"
 client.my_mods.profile_branch_hint: "目标分支 (可选，如 public、alpha21.2)"
 
@@ -1120,20 +1174,8 @@ client.my_mods.profile_now: "当前：%{profile}"
 # English: "Which mods should the game load?"
 client.my_mods.profile_question: "希望游戏加载哪些模组？"
 
-# English: "Save current"
-client.my_mods.profile_save: "保存当前"
-
-# English: "Save currently enabled mods and active game branch to this profile"
-client.my_mods.profile_save_hint: "将当前启用的模组和活动游戏分支保存到此配置文件"
-
-# English: "Saved %{count} mod(s) to profile '%{name}'."
-client.my_mods.profile_saved_toast: "已将 %{count} 个模组保存到配置文件 '%{name}'。"
-
 # English: "Server mods (%{name})"
 client.my_mods.profile_server_named: "服务器模组 (%{name})"
-
-# English: "Slot"
-client.my_mods.slot_label: "槽位"
 
 # English: "Mods you installed yourself, like UI or HUD mods. They stay in your library, and you can turn them on or off anytime."
 client.my_mods.subtitle: "您自行安装的模组（如界面或 HUD 模组），可随时启用或禁用。"
@@ -1150,11 +1192,41 @@ client.my_mods.toggle_on_hint: "开启（并在同步服务器时保持启用）
 # English: "Installed %{count} mod(s) into your library: %{slots}."
 client.my_mods.url_installed_toast: "已将 %{count} 个模组安装到模组库：%{slots}。"
 
+# English: "Use this version"
+client.my_mods.use_this_version: "使用此版本"
+
+# English: "Used by %{list}"
+client.my_mods.used_by: "使用者：%{list}"
+
+# English: "profile %{name}"
+client.my_mods.used_by_profile: "配置文件 %{name}"
+
 # English: "No mods (vanilla)"
 client.my_mods.vanilla: "无模组（原版）"
 
 # English: "Play the regular game. Nothing is deleted."
 client.my_mods.vanilla_hint: "以原版游戏启动，不会删除任何文件。"
+
+# English: "Couldn't switch mods for this game version: %{err}"
+client.my_mods.version_mods_failed: "无法为此游戏版本切换模组：%{err}"
+
+# English: "Each game version remembers its own mods and mod versions."
+client.my_mods.version_mods_note: "每个游戏版本都会记住自己的模组和模组版本。"
+
+# English: "Loaded the %{count} mod(s) you used last time on %{version}."
+client.my_mods.version_mods_restored: "已加载您上次在 %{version} 上使用的 %{count} 个模组。"
+
+# English: "Loaded profile '%{profile}', which you used last time on %{version}."
+client.my_mods.version_mods_restored_profile: "已加载您上次在 %{version} 上使用的配置文件 '%{profile}'。"
+
+# English: "Switched %{count} mod(s) to versions made for %{version}."
+client.my_mods.version_mods_swapped: "已将 %{count} 个模组切换为适用于 %{version} 的版本。"
+
+# English: "Pick which installed version to use. Your choice is remembered for this game version and saved to the selected profile."
+client.my_mods.version_picker_hint: "选择要使用的已安装版本。您的选择会针对此游戏版本记住，并保存到所选配置文件中。"
+
+# English: "%{count} versions"
+client.my_mods.versions_count: "%{count} 个版本"
 
 # English: "Your mods (%{count})"
 client.my_mods.your_mods_count: "您的模组 (%{count})"

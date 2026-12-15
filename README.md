@@ -1,62 +1,61 @@
-# Auger — Dedicated Server Manager for 7 Days to Die
+# Auger — 7 Days to Die Dedicated Server Manager
 
-> **Official Prebuilt Releases & Distribution Repository**  
-> Maintained by [RBND](https://github.com/RBND) | Current Release: **v2.1.6**
-
-Auger is a modern, high-performance, native desktop application and CLI dedicated server manager for **7 Days to Die** on Windows and Linux.
+Auger is a native, single-binary **Rust** application (`eframe`/`egui`) for Windows and Linux that streamlines installing, updating, configuring, running, and administrating a **7 Days to Die Dedicated Server** (`AppID 294420`).
 
 ---
 
-## 📥 Direct Downloads (v2.1.6)
+## Key Features
 
-| Platform | Download Link | Description | Size |
-| :--- | :--- | :--- | :--- |
-| **Windows x86_64** | [**Auger.exe**](https://github.com/RBND/Auger-Releases/releases/download/v2.1.6/Auger.exe) | Native standalone Windows desktop application | ~9.5 MB |
-| **Linux x86_64** | [**Auger-linux-x86_64**](https://github.com/RBND/Auger-Releases/releases/download/v2.1.6/Auger-linux-x86_64) | Standalone Linux ELF binary (glibc 2.28+) | ~20 MB |
-| **Linux Archive** | [**Auger-linux-x86_64.tar.gz**](https://github.com/RBND/Auger-Releases/releases/download/v2.1.6/Auger-linux-x86_64.tar.gz) | Compressed tarball | ~7.5 MB |
-
-All releases and changelogs are available on the [**Releases Page**](https://github.com/RBND/Auger-Releases/releases).
-
----
-
-## 🚀 Key Features
-
-- **1-Click 7DTD Dedicated Server Installer & Branch Selector**: Install or switch between Stable, Latest Experimental, or specific legacy alphas via SteamCMD without typing command-line arguments.
-- **Global Mod Library & NTFS Junctions**: Canonical mod storage in %LOCALAPPDATA%\Auger\Mods_Library (~/.local/share/auger/mods_library) linked into <server_dir>/Mods via NTFS Junctions / symlinks without administrative elevation.
-- **Nexus Mods Integration & 
-xm:// Protocol**: Browse Nexus Mods inside the app, enjoy 1-click downloads for Nexus Premium, and seamless browser handoff for Free users.
-- **Universal Archive Importer**: Safe extraction of .zip, pure-Rust .7z, and .rar mod packs with recursive mod root detection.
-- **EAC & Crossplay Conflict Checker**: Automatic detection of XML-only, client+server assets, and Harmony C# DLL mods, warning when active DLL mods require EAC to be disabled.
-- **Client Mod Packager**: 1-click **Bundle Client Mods (.zip)** exports client-required mod assets and XML for easy distribution to server players.
-- **Live Telnet RCON & Player Manager**: Real-time connected player list with 1-click kick, ban, and permission assignment, plus safe saveworld shutdown controls that prevent save corruption.
-- **Custom Map & World Importer**: 1-click custom world imports from .zip archives or local single-player GeneratedWorlds.
-- **Automatic Self-Updater**: In-app 1-click updates with atomic binary replacement.
+- **Smart 1-Click Install & Update**: Automatically downloads the platform's depot tool (**SteamCMD** on Windows, 64-bit **DepotDownloader** on Linux) and installs the 7DTD Dedicated Server in one click. Queries Steam's remote depot `buildid` and compares it against the installed manifest so the primary button automatically switches to **Update Server** whenever a new game update drops.
+- **Guided Pre-Launch Setup Wizard**: Walks you step-by-step through Server Identity, World Generation (`Navezgane`, `RWG`, `Pregen`), and Difficulty/Blood Moon settings before launching the server for the first time.
+- **Safe Start / Stop / Restart Controls**: Automatically provisions a local Telnet management channel (`127.0.0.1`) so clicking **Stop** or **Restart** runs `saveworld` and `shutdown` cleanly—preventing world save corruption.
+- **Live Player & Access Administration**: Polls currently connected players in real time (`lp`) with 1-click **Kick**, **Ban** (with duration & reason), and live **Permission Level** assignment (`0` Superadmin, `10` Admin, `100` Moderator, `1000` Player), plus full offline/online editing of `serveradmin.xml` (Admins, Whitelist, Blacklist, Command Permissions).
+- **Categorized Configuration + Local Text Editor Integration**: Full GUI editor for `serverconfig.auger.xml` (preserving XML comments and surviving Steam updates) with 1-click buttons to open `serverconfig.auger.xml` or `serveradmin.xml` in your system text editor (automatically reloading external edits).
+- **GitHub Self-Updater**: Checks `RBND/Auger-Releases` GitHub Releases on startup and provides a 1-click in-place self-update and restart when a new version is published.
+- **AV-Clean Native Executable**: Compiled with the MSVC toolchain (`x86_64-pc-windows-msvc`) and embedded `VS_VERSION_INFO` resources (`winres`)—zero `%TEMP%` unpacking, zero external runtimes.
 
 ---
 
-## 🛠️ Getting Started
+## Building from Source
 
-### Windows
-1. Download [Auger.exe](https://github.com/RBND/Auger-Releases/releases/download/v2.1.6/Auger.exe).
-2. Place it in any folder and run it. Auger is completely portable.
-3. Follow the 3-step First-Run Wizard to configure your server folder and start hosting.
+```powershell
+# Run unit tests
+cargo test
 
-### Linux
-`ash
-# Download and make executable
-curl -L -o Auger https://github.com/RBND/Auger-Releases/releases/download/v2.1.6/Auger-linux-x86_64
-chmod +x Auger
+# Build both Windows (Auger.exe) and Linux (Auger-linux-x86_64) release binaries & zip packages into dist/
+.\scripts\build-all.ps1
+```
 
-# Launch GUI desktop app (or auto-install desktop shortcut)
-./Auger --install-desktop
+The compiled executables and release packages are placed at:
+- `target/release/Auger.exe` (Windows executable)
+- `target/x86_64-unknown-linux-gnu/release/Auger` (Linux executable)
+- `dist/Auger-v<version>-Win.zip` (Windows release package: `Auger.exe`, `README.md`, `LICENSE.txt`)
+- `dist/Auger-v<version>-Linux.zip` (Linux release package: `Auger`, `README.md`, `LICENSE.txt`)
 
-# Or run headlessly via CLI
+On Linux desktops, launching `./Auger` automatically installs its 64x64 icon and creates both an Application Menu entry (`~/.local/share/applications/auger.desktop`) and a double-clickable Desktop shortcut (`~/Desktop/Auger.desktop`).
+
+---
+
+## Headless / CLI Usage
+
+The same `Auger` binary works on headless Linux servers and terminal sessions:
+
+```bash
+# Launch the desktop GUI (default when no arguments are passed)
+./Auger
+
+# Show server installation & remote Steam build status
 ./Auger status
-./Auger update
+
+# 1-Click download tool + install/update 7DTD Dedicated Server
+./Auger install --branch public
+
+# Start the 7DTD Dedicated Server
 ./Auger start
-`
 
----
+# Save world and gracefully stop the server via local Telnet
+./Auger stop
 
-## 💬 Issues & Feedback
-Please report any issues or feature requests on the [**GitHub Issues**](https://github.com/RBND/Auger-Releases/issues) tab.
+# List currently connected players via local Telnet
+./Auger players
+```

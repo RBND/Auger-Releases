@@ -506,8 +506,6 @@ client:
     confirm_delete: Yes, delete it
     delete_from_library: Delete from library
     profile_new: New
-    profile_save: Save current
-    profile_save_hint: Save currently enabled mods and active game branch to this profile
     profile_duplicate: Duplicate
     profile_delete: Delete
     profile_name_hint: Profile name (e.g. Solo A21)
@@ -515,7 +513,6 @@ client:
     profile_eac_off: Prefer EAC Off
     profile_create: Create
     profile_created_toast: "Created profile '%{name}' with %{count} mod(s)."
-    profile_saved_toast: "Saved %{count} mod(s) to profile '%{name}'."
     profile_activated_toast: "Activated profile '%{name}' (%{count} mod(s))."
     profile_deleted_toast: "Deleted profile '%{name}'."
     profile_name_empty_toast: Enter a profile name first.
@@ -550,12 +547,39 @@ client:
     nexus_file_installed_library_toast: "Installed '%{slot}' into your library (tagged for %{tags}; not enabled on %{branch})."
     col_game_ver: GAME VER
     game_ver_any: Any
-    slot_label: Slot
-    compat_versions_label: Compatible versions
     compat_versions_hint: Comma-separated (e.g. alpha21, v1.4, v3.x) - leave empty for Any
     compat_versions_save: Save
     compat_versions_clear: Clear (Any)
     compat_versions_saved_toast: "Updated compatible game versions for '%{name}'."
+    versions_count: "%{count} versions"
+    version_picker_hint: "Pick which installed version to use. Your choice is remembered for this game version and saved to the selected profile."
+    installed_versions: "Installed versions"
+    build_in_use: "IN USE"
+    build_for_game: "for %{versions}"
+    build_added: "added %{date}"
+    used_by: "Used by %{list}"
+    used_by_profile: "profile %{name}"
+    use_this_version: "Use this version"
+    delete_this_version: "Delete this version"
+    delete_build_in_use_warn: "Anything using this version will switch to %{version}."
+    delete_all_versions: "Delete all versions"
+    compat_versions_for_build: "Game versions for %{version}"
+    cleanup_btn: "Clean up old versions (%{count})"
+    cleanup_hint: "Delete older versions of your mods that nothing uses anymore"
+    cleanup_title: "Clean up old mod versions"
+    cleanup_explain: "These older versions aren't used by any profile, game version or server. The newest version of each mod is always kept."
+    cleanup_confirm: "Delete %{count} version(s) (%{size})"
+    cleanup_done_toast: "Deleted %{count} old version(s) and freed %{size}."
+    build_switched_toast: "'%{name}' now uses version %{version} on %{game}."
+    build_switched_profile_toast: "'%{name}' now uses version %{version} in profile '%{profile}'."
+    build_deleted_toast: "Deleted %{name} (%{size} freed)."
+    mod_deleted_toast: "Deleted '%{name}' and all its versions (%{size} freed)."
+    version_mods_restored: "Loaded the %{count} mod(s) you used last time on %{version}."
+    version_mods_restored_profile: "Loaded profile '%{profile}', which you used last time on %{version}."
+    version_mods_swapped: "Switched %{count} mod(s) to versions made for %{version}."
+    version_mods_failed: "Couldn't switch mods for this game version: %{err}"
+    profile_autosave_note: "Changes you make now are saved to this profile automatically."
+    version_mods_note: "Each game version remembers its own mods and mod versions."
     mismatch_modal_title: Game Version Mismatch
     mismatch_modal_heading: "'%{name}' is tagged for a different game version."
     mismatch_modal_body: "Tagged for: %{tagged}\nActive game version: %{branch}\n\nEnabling a mod built for another version of 7 Days to Die may cause errors or crashes."
