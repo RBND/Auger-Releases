@@ -1,0 +1,66 @@
+AUGER AND AUGER CLIENT FREEWARE END-USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 RobotsNeverDie (RBND). All rights reserved.
+
+IMPORTANT - READ CAREFULLY: This End-User License Agreement ("Agreement") is a
+legal agreement between you (either an individual or a single entity) and
+RobotsNeverDie (RBND) for the "Auger" and "Auger Client" software applications,
+including any associated media and documentation ("Software"). By downloading,
+installing, or using the Software, you agree to be bound by the terms of this
+Agreement.
+
+1. GRANT OF LICENSE
+RBND grants you a revocable, non-exclusive, non-transferable, free-of-charge
+license to download, install, and run the Software solely for your personal or
+non-commercial community server administration purposes.
+
+2. LINKING AND NEXUS MODS COLLECTIONS
+You are permitted to:
+  a) Share direct links to the official download pages for the Software
+     (such as Nexus Mods or the official GitHub Releases repositories);
+  b) Include the Software in mod packs or Collections on Nexus Mods that
+     reference and download the Software directly from its official Nexus Mods
+     page without re-uploading or bundling the Software files.
+
+3. RESTRICTIONS
+Except as expressly permitted above or under a separate written agreement with
+RBND, you may NOT, under any circumstances:
+  a) Modify, adapt, translate, patch, or create derivative works based upon
+     the Software;
+  b) Reverse engineer, decompile, disassemble, or otherwise attempt to derive
+     the source code of the Software;
+  c) Sell, rent, lease, sublicense, monetize, or charge any fee for the
+     Software or access to the Software, or use the Software as part of a paid
+     or commercial game server hosting service;
+  d) Bundle, re-upload, mirror, redistribute, or host the actual Software files
+     (in whole or in part) through any third-party website, torrent, mod pack,
+     launcher, or distribution channel without prior permission;
+  e) Remove, alter, or obscure any copyright, trademark, or proprietary notices
+     contained in or on the Software.
+
+4. PERMISSION REQUESTS AND COMMERCIAL LICENSING
+If you would like permission to bundle or redistribute the Software files, or
+if you wish to obtain a commercial license (including use by commercial game
+server hosting providers, paid server communities, or enterprise environments),
+please contact:
+
+  Email:   robots@rbnd.cc
+  Discord: RobotsNeverDie Discord (linked on https://rbnd.cc and the official
+           Nexus Mods page)
+
+5. OWNERSHIP
+The Software is licensed, not sold. RBND retains all right, title, copyright,
+and intellectual property interest in and to the Software. All rights not
+expressly granted in this Agreement are reserved by RBND.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE ENTIRE RISK AS TO
+THE QUALITY AND PERFORMANCE OF THE SOFTWARE IS WITH YOU.
+
+7. LIMITATION OF LIABILITY
+IN NO EVENT SHALL RBND OR ITS AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, DATA
+LOSS, SERVER DOWNTIME, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
