@@ -1,61 +1,39 @@
-# Auger — 7 Days to Die Dedicated Server Manager
+# Auger - Releases
 
-Auger is a native, single-binary **Rust** application (`eframe`/`egui`) for Windows and Linux that streamlines installing, updating, configuring, running, and administrating a **7 Days to Die Dedicated Server** (`AppID 294420`).
+Public downloads for **Auger**, a single-binary **7 Days to Die Dedicated Server Manager** for Windows and Linux.
 
----
+- **Latest release**: [v2.17.10](https://github.com/RBND/Auger-Releases/releases/latest)
+- **Nexus Mods**: [Auger Server Manager](https://www.nexusmods.com/7daystodie/mods/11982)
+- **Player app (Auger Client)**: [RBND/Auger-Client-Releases](https://github.com/RBND/Auger-Client-Releases/releases/latest) or [Nexus Mods](https://www.nexusmods.com/7daystodie/mods/14184)
 
-## Key Features
+## What It Does
 
-- **Smart 1-Click Install & Update**: Automatically downloads the platform's depot tool (**SteamCMD** on Windows, 64-bit **DepotDownloader** on Linux) and installs the 7DTD Dedicated Server in one click. Queries Steam's remote depot `buildid` and compares it against the installed manifest so the primary button automatically switches to **Update Server** whenever a new game update drops.
-- **Guided Pre-Launch Setup Wizard**: Walks you step-by-step through Server Identity, World Generation (`Navezgane`, `RWG`, `Pregen`), and Difficulty/Blood Moon settings before launching the server for the first time.
-- **Safe Start / Stop / Restart Controls**: Automatically provisions a local Telnet management channel (`127.0.0.1`) so clicking **Stop** or **Restart** runs `saveworld` and `shutdown` cleanly—preventing world save corruption.
-- **Live Player & Access Administration**: Polls currently connected players in real time (`lp`) with 1-click **Kick**, **Ban** (with duration & reason), and live **Permission Level** assignment (`0` Superadmin, `10` Admin, `100` Moderator, `1000` Player), plus full offline/online editing of `serveradmin.xml` (Admins, Whitelist, Blacklist, Command Permissions).
-- **Categorized Configuration + Local Text Editor Integration**: Full GUI editor for `serverconfig.auger.xml` (preserving XML comments and surviving Steam updates) with 1-click buttons to open `serverconfig.auger.xml` or `serveradmin.xml` in your system text editor (automatically reloading external edits).
-- **GitHub Self-Updater**: Checks `RBND/Auger-Releases` GitHub Releases on startup and provides a 1-click in-place self-update and restart when a new version is published.
-- **AV-Clean Native Executable**: Compiled with the MSVC toolchain (`x86_64-pc-windows-msvc`) and embedded `VS_VERSION_INFO` resources (`winres`)—zero `%TEMP%` unpacking, zero external runtimes.
+- **1-click install and updates** via SteamCMD (Windows) or DepotDownloader (Linux), with automatic Steam build update checks.
+- **Multi-instance servers** with separate saves, configs, and conflict-free ports.
+- **Desktop GUI, Web Admin (`/admin`), and CLI** in one executable.
+- **Safe lifecycle control**: Runs `saveworld` and `shutdown` over local Telnet before stopping or restarting.
+- **Config, player, and backup management**: Edit `serverconfig.auger.xml` and `serveradmin.xml`, kick/ban players live, schedule restarts/commands, and create/restore backup zips.
+- **Mod manager**: Install from local zips, URLs, GitHub, or Nexus Mods (with search and multi-select optional file picker). Checks updates accurately, handles optional addons, and keeps official TFP built-ins (`0_TFP_Harmony`, etc.) Steam-managed per instance.
+- **Companion mod sync (`:26905`)**: Streams required mods to **Auger Client** with an upload bandwidth cap and a live download monitor (IP, progress, bandwidth, disk usage).
+- **SHA-256 verified self-updates** and **11 languages**.
 
----
+## Quick Start
 
-## Building from Source
+**Windows**
+1. Download `Auger-vX.Y.Z-Win.zip` and extract it (for example `C:\Auger`).
+2. Run `Auger.exe`.
+3. Click **Install** on the dashboard, run through the setup wizard, and click **Start Server**.
 
-```powershell
-# Run unit tests
-cargo test
+**Linux (desktop or headless)**
+1. Download `Auger-vX.Y.Z-Linux.zip`, extract it, and run `chmod +x Auger`.
+2. Run `./Auger` for the GUI, or use CLI commands like `./Auger install`, `./Auger start`, `./Auger stop`, `./Auger players`, and `./Auger serve`.
+3. On minimal X11 desktops (e.g. XFCE/xrdp), install `libxkbcommon-x11-0` if prompted.
 
-# Build both Windows (Auger.exe) and Linux (Auger-linux-x86_64) release binaries & zip packages into dist/
-.\scripts\build-all.ps1
-```
+## Requirements
 
-The compiled executables and release packages are placed at:
-- `target/release/Auger.exe` (Windows executable)
-- `target/x86_64-unknown-linux-gnu/release/Auger` (Linux executable)
-- `dist/Auger-v<version>-Win.zip` (Windows release package: `Auger.exe`, `README.md`, `LICENSE.txt`)
-- `dist/Auger-v<version>-Linux.zip` (Linux release package: `Auger`, `README.md`, `LICENSE.txt`)
+- **Windows**: Windows 10, 11, or Server 2016+ (x64).
+- **Linux**: Any distribution with `glibc 2.28+` (Ubuntu 20.04+, Debian 10+, Fedora 29+, RHEL 8+, Arch).
 
-On Linux desktops, launching `./Auger` automatically installs its 64x64 icon and creates both an Application Menu entry (`~/.local/share/applications/auger.desktop`) and a double-clickable Desktop shortcut (`~/Desktop/Auger.desktop`).
+## License
 
----
-
-## Headless / CLI Usage
-
-The same `Auger` binary works on headless Linux servers and terminal sessions:
-
-```bash
-# Launch the desktop GUI (default when no arguments are passed)
-./Auger
-
-# Show server installation & remote Steam build status
-./Auger status
-
-# 1-Click download tool + install/update 7DTD Dedicated Server
-./Auger install --branch public
-
-# Start the 7DTD Dedicated Server
-./Auger start
-
-# Save world and gracefully stop the server via local Telnet
-./Auger stop
-
-# List currently connected players via local Telnet
-./Auger players
-```
+Free for personal and non-commercial community server use under `LICENSE.txt`. Commercial licensing: `license@rbnd.cc`.
