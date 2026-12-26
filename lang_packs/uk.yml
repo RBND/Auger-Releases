@@ -454,7 +454,7 @@ schema.ServerEACPeerToPeer.desc: "Вмикає P2P-перевірку EasyAntiCh
 schema.ServerEACPeerToPeer.label: "EAC P2P перевірка"
 
 # English: "Specific local network IP address to bind to (leave empty to listen on all interfaces)."
-schema.ServerIP.desc: "Конкретна локальна IP-адреса (порожньо — усі інтерфейси)."
+schema.ServerIP.desc: "Конкретна локальна IP-адреса (порожньо - усі інтерфейси)."
 
 # English: "Bind IP Address (Optional)"
 schema.ServerIP.label: "IP-адреса прив'язки (необов'язк.)"
@@ -586,7 +586,7 @@ schema.TwitchServerPermission.desc: "Необхідний рівень прав 
 schema.TwitchServerPermission.label: "Права інтеграції Twitch"
 
 # English: "Directory where saves, generated worlds, and serveradmin.xml are stored (defaults to the server install folder)."
-schema.UserDataFolder.desc: "Каталог для збережень, світів та serveradmin.xml (типово — тека сервера)."
+schema.UserDataFolder.desc: "Каталог для збережень, світів та serveradmin.xml (типово - тека сервера)."
 
 # English: "UserData Folder (Worlds, Saves & Admin XML)"
 schema.UserDataFolder.label: "Тека UserData (світи, сейви та адмін XML)"
@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "Швидкість пересування звич
 schema.ZombieMoveNight.label: "Швидкість зомбі вночі"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (334 strings)
+# Section: Auger-Client (Mod Companion) (340 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -838,8 +838,8 @@ client.home.sync_mods: "Синхронізувати моди"
 # English: "Sync mods (%{count} to download)"
 client.home.sync_mods_count: "Синхронізувати (завантажити %{count})"
 
-# English: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
-client.home.tier_free_desc: "список синхронізується, ви натискаєте «Завантажити», а потім 'Mod Manager Download' у браузері."
+# English: "when a server allows direct downloads, mods download from the server automatically. Otherwise, click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+client.home.tier_free_desc: "якщо на сервері дозволено пряме завантаження, моди завантажуються з сервера автоматично. Інакше ви натискаєте «Завантажити», а потім 'Mod Manager Download' у браузері."
 
 # English: "Free account:"
 client.home.tier_free_title: "Безкоштовний акаунт:"
@@ -912,6 +912,9 @@ client.mod_status.in_library: "У бібліотеці"
 
 # English: "Missing"
 client.mod_status.missing: "Відсутній"
+
+# English: "Optional (Off)"
+client.mod_status.optional_off: "Необов'язковий (Вимк)"
 
 # English: "Ready"
 client.mod_status.ready: "Готовий"
@@ -1276,6 +1279,12 @@ client.server_mods.filter_all: "Усі потрібні"
 # English: "Needs action"
 client.server_mods.filter_needs_action: "Потребують дій"
 
+# English: "Optional"
+client.server_mods.filter_optional: "Необов'язкові"
+
+# English: "Optional client-only mods you can turn on or off."
+client.server_mods.filter_optional_hint: "Необов'язкові клієнтські моди, які Ви можете вмикати або вимикати."
+
 # English: "Ready"
 client.server_mods.filter_ready: "Готово"
 
@@ -1314,6 +1323,15 @@ client.server_mods.subtitle: "Усі моди сервера та їхній с�
 
 # English: "Sync now"
 client.server_mods.sync_now: "Синхронізувати"
+
+# English: "Client-only"
+client.server_mods.tag_client_only: "Лише клієнт"
+
+# English: "Optional · Off by default"
+client.server_mods.tag_optional_off: "Необов'язковий · Вимк за замовчуванням"
+
+# English: "Optional · On by default"
+client.server_mods.tag_optional_on: "Необов'язковий · Увімк за замовчуванням"
 
 # English: "Server mods"
 client.server_mods.title: "Моди сервера"
@@ -1679,8 +1697,8 @@ cli.status_branch: "Активна гілка    "
 # English: "Server Folder   "
 cli.status_folder: "Тека сервера     "
 
-# English: "Auger v%{version} — Status"
-cli.status_header: "Auger v%{version} — Статус"
+# English: "Auger v%{version} - Status"
+cli.status_header: "Auger v%{version} - Статус"
 
 # English: "Installed       "
 cli.status_installed: "Встановлено      "
@@ -1836,8 +1854,8 @@ companion.server_download: "Завантаження із сервера"
 # English: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
 companion.shared_mods_desc: "Виберіть спосіб роздачі кожного увімкненого мода гравцям. Локальні моди типово завантажуються безпосередньо з вашого сервера. Примітка: пряма роздача сторонніх модів потребує дозволу авторів."
 
-# English: "Shared Mods Overview — %{name}"
-companion.shared_mods_title: "Огляд спільних модів — %{name}"
+# English: "Shared Mods Overview - %{name}"
+companion.shared_mods_title: "Огляд спільних модів - %{name}"
 
 # English: "Show 'Server Admin' link on public Landing Page (/)"
 companion.show_admin_link: "Показувати посилання «Адмін сервера» на публічній сторінці (/)"
@@ -1848,8 +1866,8 @@ companion.show_client_dl_btn: "Показувати кнопку «Завант�
 # English: "Show active server mod list & Nexus Mods links"
 companion.show_mods_list: "Показувати список активних модів і посилання на Nexus Mods"
 
-# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
-companion.stats_desc: "Показує гравців онлайн та всіх, хто грав у поточному збереженні: рівень, убивства, смерті, рахунок тощо. Показуються лише імена — без Steam/EOS ID та IP."
+# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown; never Steam/EOS IDs or IP addresses."
+companion.stats_desc: "Показує гравців онлайн та всіх, хто грав у поточному збереженні: рівень, убивства, смерті, рахунок тощо. Показуються лише імена - без Steam/EOS ID та IP."
 
 # English: "Stats Helper mod (AugerStats):"
 companion.stats_helper_label: "Мод-помічник статистики (AugerStats):"
@@ -1978,8 +1996,8 @@ modals.new_server: "Створити та встановити новий екз
 # English: "Restore Server Backup"
 modals.restore_backup: "Відновити резервну копію"
 
-# English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
-modals.select_files: "Вибір файлів — %{mod_name} (Nexus #%{mod_id})"
+# English: "Select Files - %{mod_name} (Nexus #%{mod_id})"
+modals.select_files: "Вибір файлів - %{mod_name} (Nexus #%{mod_id})"
 
 # English: "EMPTY"
 status.empty: "ПОРОЖНЬО"
@@ -2087,7 +2105,7 @@ web.server_only_mods: "Лише на сервері (завантаження н
 web.sync_via_client: "Синхронізація через Auger-Client"
 
 # English: "Auger Companion Mod Sync"
-web.title: "Auger — Синхронізація модів"
+web.title: "Auger - Синхронізація модів"
 
 # English: "Next Step ->"
 wizard.next_step: "Далі ->"
@@ -2420,8 +2438,8 @@ players.live_header: "ГРАВЦІ ОНЛАЙН (%{count})"
 # English: "No players currently connected."
 players.none_connected: "Наразі немає підключених гравців."
 
-# English: "(Server offline — start server for live management)"
-players.offline_note: "(Сервер офлайн — запустіть для живого керування)"
+# English: "(Server offline - start server for live management)"
+players.offline_note: "(Сервер офлайн - запустіть для живого керування)"
 
 # English: "Kick / Ban Reason:"
 players.reason_label: "Причина кіку / бану:"
