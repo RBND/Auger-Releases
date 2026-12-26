@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "밤 시간 동안 일반 좀비의 이동 속도�
 schema.ZombieMoveNight.label: "좀비 밤 이동 속도"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (334 strings)
+# Section: Auger-Client (Mod Companion) (340 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -838,8 +838,8 @@ client.home.sync_mods: "모드 동기화"
 # English: "Sync mods (%{count} to download)"
 client.home.sync_mods_count: "모드 동기화 (%{count}개 받기)"
 
-# English: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
-client.home.tier_free_desc: "목록이 동기화되며, 다운로드를 누른 뒤 웹페이지에서 'Mod Manager Download'를 클릭합니다."
+# English: "when a server allows direct downloads, mods download from the server automatically. Otherwise, click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+client.home.tier_free_desc: "서버에서 직접 다운로드가 허용되면 모드가 서버에서 자동으로 다운로드됩니다. 그렇지 않으면 다운로드를 누른 뒤 웹페이지에서 'Mod Manager Download'를 클릭합니다."
 
 # English: "Free account:"
 client.home.tier_free_title: "무료 계정:"
@@ -912,6 +912,9 @@ client.mod_status.in_library: "라이브러리"
 
 # English: "Missing"
 client.mod_status.missing: "누락됨"
+
+# English: "Optional (Off)"
+client.mod_status.optional_off: "선택 사항 (꺼짐)"
 
 # English: "Ready"
 client.mod_status.ready: "준비됨"
@@ -1276,6 +1279,12 @@ client.server_mods.filter_all: "모두 필수"
 # English: "Needs action"
 client.server_mods.filter_needs_action: "조치 필요"
 
+# English: "Optional"
+client.server_mods.filter_optional: "선택 사항"
+
+# English: "Optional client-only mods you can turn on or off."
+client.server_mods.filter_optional_hint: "켜거나 끌 수 있는 선택형 클라이언트 전용 모드입니다."
+
 # English: "Ready"
 client.server_mods.filter_ready: "준비됨"
 
@@ -1314,6 +1323,15 @@ client.server_mods.subtitle: "서버에서 사용 중인 모든 모드와 내 PC
 
 # English: "Sync now"
 client.server_mods.sync_now: "지금 동기화"
+
+# English: "Client-only"
+client.server_mods.tag_client_only: "클라이언트 전용"
+
+# English: "Optional · Off by default"
+client.server_mods.tag_optional_off: "선택 사항 · 기본 꺼짐"
+
+# English: "Optional · On by default"
+client.server_mods.tag_optional_on: "선택 사항 · 기본 켜짐"
 
 # English: "Server mods"
 client.server_mods.title: "서버 모드"
@@ -1679,8 +1697,8 @@ cli.status_branch: "활성 브랜치    "
 # English: "Server Folder   "
 cli.status_folder: "서버 폴더      "
 
-# English: "Auger v%{version} — Status"
-cli.status_header: "Auger v%{version} — 상태"
+# English: "Auger v%{version} - Status"
+cli.status_header: "Auger v%{version} - 상태"
 
 # English: "Installed       "
 cli.status_installed: "설치됨         "
@@ -1836,8 +1854,8 @@ companion.server_download: "서버 다운로드"
 # English: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
 companion.shared_mods_desc: "활성화된 각 모드를 접속 플레이어와 공유할 방식을 선택합니다. 기본적으로 로컬 모드는 서버에서 직접 다운로드됩니다. 참고: 타사 모드를 직접 제공하면 파일이 재배포되므로 원작자의 허가를 확인하세요."
 
-# English: "Shared Mods Overview — %{name}"
-companion.shared_mods_title: "공유 모드 개요 — %{name}"
+# English: "Shared Mods Overview - %{name}"
+companion.shared_mods_title: "공유 모드 개요 - %{name}"
 
 # English: "Show 'Server Admin' link on public Landing Page (/)"
 companion.show_admin_link: "공개 랜딩 페이지 (/)에 '서버 관리자' 링크 표시"
@@ -1848,7 +1866,7 @@ companion.show_client_dl_btn: "'Auger-Client 컴패니언 앱 다운로드' 버�
 # English: "Show active server mod list & Nexus Mods links"
 companion.show_mods_list: "활성 서버 모드 목록 및 Nexus Mods 링크 표시"
 
-# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
+# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown; never Steam/EOS IDs or IP addresses."
 companion.stats_desc: "현재 접속 중인 플레이어와 이 세이브에서 플레이한 모든 유저의 레벨, 킬, 사망, 점수 등을 표시합니다. 플레이어 이름만 표시되며 Steam/EOS ID나 IP는 노출되지 않습니다."
 
 # English: "Stats Helper mod (AugerStats):"
@@ -1978,8 +1996,8 @@ modals.new_server: "새 서버 인스턴스 생성 및 설치"
 # English: "Restore Server Backup"
 modals.restore_backup: "서버 백업 복원"
 
-# English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
-modals.select_files: "파일 선택 — %{mod_name} (Nexus #%{mod_id})"
+# English: "Select Files - %{mod_name} (Nexus #%{mod_id})"
+modals.select_files: "파일 선택 - %{mod_name} (Nexus #%{mod_id})"
 
 # English: "EMPTY"
 status.empty: "비어 있음"
@@ -2420,8 +2438,8 @@ players.live_header: "접속 중인 플레이어 (%{count})"
 # English: "No players currently connected."
 players.none_connected: "현재 접속 중인 플레이어가 없습니다."
 
-# English: "(Server offline — start server for live management)"
-players.offline_note: "(서버 오프라인 — 실시간 관리를 위해 서버를 시작하세요)"
+# English: "(Server offline - start server for live management)"
+players.offline_note: "(서버 오프라인 - 실시간 관리를 위해 서버를 시작하세요)"
 
 # English: "Kick / Ban Reason:"
 players.reason_label: "추방 / 차단 사유:"
