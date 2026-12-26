@@ -128,7 +128,7 @@ ops:
   send_command: Send Command
 players:
   live_header: LIVE CONNECTED PLAYERS (%{count})
-  offline_note: (Server offline — start server for live management)
+  offline_note: (Server offline - start server for live management)
   refresh_now: Refresh Now
   reason_label: 'Kick / Ban Reason:'
   ban_duration: 'Ban Duration:'
@@ -314,7 +314,7 @@ companion:
   allow_web_direct_links: Allow direct .zip download links on the web page for non-Nexus mods
   stats_title: Public Player Stats Page (/stats)
   open_stats_page: Open Stats Page
-  stats_desc: Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses.
+  stats_desc: Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown; never Steam/EOS IDs or IP addresses.
   enable_stats_page: Enable Public Player Stats Page (/stats)
   enable_stats_page_hint: Serves /stats and /api/stats from the current save's Player/*.ttp files.
   stats_helper_label: 'Stats Helper mod (AugerStats):'
@@ -324,7 +324,7 @@ companion:
   remove_stats_helper_hint: Removes AugerStats from the server Mods folder (takes effect on next restart).
   install_stats_helper: Install Stats Helper
   install_stats_helper_hint: Installs a tiny server-only C# mod (AugerStats) that records extra live stats (Game Stage, Play Time, Days Survived, Distance Traveled) for /stats. Players do not need to download it.
-  shared_mods_title: Shared Mods Overview — %{name}
+  shared_mods_title: Shared Mods Overview - %{name}
   shared_mods_desc: 'Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author''s permission.'
   badge_client_req: CLIENT REQUIRED
   badge_server_only: SERVER-ONLY
@@ -332,7 +332,7 @@ companion:
   server_download: Server download
   nexus_id_btn: Nexus ID
 modals:
-  select_files: 'Select Files — %{mod_name} (Nexus #%{mod_id})'
+  select_files: 'Select Files - %{mod_name} (Nexus #%{mod_id})'
   new_server: Create & Install New Server Instance
   manage_servers: Manage Server Installations & Instances
   delete_instance: Remove or Delete Server Instance
@@ -367,6 +367,7 @@ client:
     update: Update
     missing: Missing
     unavailable: Unavailable
+    optional_off: Optional (Off)
   mod_details:
     no_description: No description provided.
     server_version: Server version
@@ -414,7 +415,7 @@ client:
     tier_premium_title: 'Nexus Premium:'
     tier_premium_desc: mods download and install automatically.
     tier_free_title: 'Free account:'
-    tier_free_desc: the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'.
+    tier_free_desc: 'when a server allows direct downloads, mods download from the server automatically. Otherwise, click Download next to each mod to open its Nexus page, then click ''Mod Manager Download''.'
     free_nexus_title: Download these from Nexus Mods (%{count})
     free_nexus_desc: 'Free Nexus accounts need one click per mod: press Download, then click ''Mod Manager Download'' on the page that opens. Auger-Client installs it for you.'
     open_again: Open again
@@ -465,9 +466,14 @@ client:
     filter_all: All required
     filter_needs_action: Needs action
     filter_ready: Ready
+    filter_optional: Optional
+    filter_optional_hint: Optional client-only mods you can turn on or off.
     filter_server_only: Server-only
     filter_server_only_hint: Mods that run only on the server. You don't need to download these.
     runs_server_only: Runs on the server only. Nothing to install.
+    tag_optional_on: Optional · On by default
+    tag_optional_off: Optional · Off by default
+    tag_client_only: Client-only
     open_nexus_page: Open Nexus page
     join_regular: You can join with the regular game.
     everything_ready: Everything is ready
@@ -725,7 +731,7 @@ web:
   server_admin: Server Admin
 cli:
   error_instance_not_found: '[ERROR] Server instance ''%{target}'' not found.'
-  status_header: Auger v%{version} — Status
+  status_header: Auger v%{version} - Status
   status_folder: 'Server Folder   '
   status_installed: 'Installed       '
   status_running: 'Running         '
