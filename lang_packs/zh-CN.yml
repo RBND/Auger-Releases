@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "普通丧尸在夜晚的移动速度。"
 schema.ZombieMoveNight.label: "丧尸夜晚移动速度"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (334 strings)
+# Section: Auger-Client (Mod Companion) (340 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -838,8 +838,8 @@ client.home.sync_mods: "同步模组"
 # English: "Sync mods (%{count} to download)"
 client.home.sync_mods_count: "同步模组（需下载 %{count} 个）"
 
-# English: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
-client.home.tier_free_desc: "同步列表后，点击每个模组旁的下载打开网页，然后点击 'Mod Manager Download'。"
+# English: "when a server allows direct downloads, mods download from the server automatically. Otherwise, click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+client.home.tier_free_desc: "如果服务器允许直接下载，模组会自动从服务器下载。否则，点击每个模组旁的下载打开网页，然后点击 'Mod Manager Download'。"
 
 # English: "Free account:"
 client.home.tier_free_title: "免费账号："
@@ -912,6 +912,9 @@ client.mod_status.in_library: "在库中"
 
 # English: "Missing"
 client.mod_status.missing: "缺失"
+
+# English: "Optional (Off)"
+client.mod_status.optional_off: "可选 (关闭)"
 
 # English: "Ready"
 client.mod_status.ready: "就绪"
@@ -1276,6 +1279,12 @@ client.server_mods.filter_all: "全部必需"
 # English: "Needs action"
 client.server_mods.filter_needs_action: "待处理"
 
+# English: "Optional"
+client.server_mods.filter_optional: "可选"
+
+# English: "Optional client-only mods you can turn on or off."
+client.server_mods.filter_optional_hint: "您可自行开启或关闭的可选客户端专用模组。"
+
 # English: "Ready"
 client.server_mods.filter_ready: "已就绪"
 
@@ -1314,6 +1323,15 @@ client.server_mods.subtitle: "服务器使用的所有模组及其本地同步�
 
 # English: "Sync now"
 client.server_mods.sync_now: "立即同步"
+
+# English: "Client-only"
+client.server_mods.tag_client_only: "仅客户端"
+
+# English: "Optional · Off by default"
+client.server_mods.tag_optional_off: "可选 · 默认关闭"
+
+# English: "Optional · On by default"
+client.server_mods.tag_optional_on: "可选 · 默认开启"
 
 # English: "Server mods"
 client.server_mods.title: "服务器模组"
@@ -1679,8 +1697,8 @@ cli.status_branch: "当前分支  "
 # English: "Server Folder   "
 cli.status_folder: "服务器目录"
 
-# English: "Auger v%{version} — Status"
-cli.status_header: "Auger v%{version} — 状态"
+# English: "Auger v%{version} - Status"
+cli.status_header: "Auger v%{version} - 状态"
 
 # English: "Installed       "
 cli.status_installed: "已安装    "
@@ -1836,8 +1854,8 @@ companion.server_download: "服务器下载"
 # English: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
 companion.shared_mods_desc: "选择每个已启用模组如何分享给连接的玩家。默认情况下，本地安装的模组直接从您的服务器下载。注意：直接从服务器分发第三方模组属于重新分发其文件；请确保您已获得模组作者的许可。"
 
-# English: "Shared Mods Overview — %{name}"
-companion.shared_mods_title: "共享模组概览 — %{name}"
+# English: "Shared Mods Overview - %{name}"
+companion.shared_mods_title: "共享模组概览 - %{name}"
 
 # English: "Show 'Server Admin' link on public Landing Page (/)"
 companion.show_admin_link: "在公共着陆页 (/) 上显示“服务器管理”链接"
@@ -1848,8 +1866,8 @@ companion.show_client_dl_btn: "显示“下载 Auger-Client 伴侣应用”按�
 # English: "Show active server mod list & Nexus Mods links"
 companion.show_mods_list: "显示已启用的服务器模组列表与 Nexus Mods 链接"
 
-# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
-companion.stats_desc: "显示当前在线玩家以及所有在当前存档游玩过的玩家，包含等级、击杀、死亡、分数等信息。仅显示玩家名称 — 绝不显示 Steam/EOS ID 或 IP 地址。"
+# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown; never Steam/EOS IDs or IP addresses."
+companion.stats_desc: "显示当前在线玩家以及所有在当前存档游玩过的玩家，包含等级、击杀、死亡、分数等信息。仅显示玩家名称 - 绝不显示 Steam/EOS ID 或 IP 地址。"
 
 # English: "Stats Helper mod (AugerStats):"
 companion.stats_helper_label: "统计辅助模组 (AugerStats):"
@@ -1978,8 +1996,8 @@ modals.new_server: "创建并安装新服务器实例"
 # English: "Restore Server Backup"
 modals.restore_backup: "恢复服务器备份"
 
-# English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
-modals.select_files: "选择文件 — %{mod_name} (Nexus #%{mod_id})"
+# English: "Select Files - %{mod_name} (Nexus #%{mod_id})"
+modals.select_files: "选择文件 - %{mod_name} (Nexus #%{mod_id})"
 
 # English: "EMPTY"
 status.empty: "空"
@@ -2420,8 +2438,8 @@ players.live_header: "实时在线玩家 (%{count})"
 # English: "No players currently connected."
 players.none_connected: "当前没有玩家在线。"
 
-# English: "(Server offline — start server for live management)"
-players.offline_note: "（服务器离线 — 启动后可实时管理）"
+# English: "(Server offline - start server for live management)"
+players.offline_note: "（服务器离线 - 启动后可实时管理）"
 
 # English: "Kick / Ban Reason:"
 players.reason_label: "踢出 / 封禁原因："
