@@ -658,7 +658,7 @@ schema.ZombieMoveNight.desc: "Movement speed of standard zombies at night."
 schema.ZombieMoveNight.label: "Zombie Night Movement Speed"
 
 # ==============================================================================
-# Section: Auger-Client (Mod Companion) (334 strings)
+# Section: Auger-Client (Mod Companion) (340 strings)
 # ==============================================================================
 
 # English: "These mods aren't on Nexus Mods and this server doesn't share downloads. Ask the server admin how to get them:"
@@ -838,8 +838,8 @@ client.home.sync_mods: "Sync mods"
 # English: "Sync mods (%{count} to download)"
 client.home.sync_mods_count: "Sync mods (%{count} to download)"
 
-# English: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
-client.home.tier_free_desc: "the mod list syncs, and you click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+# English: "when a server allows direct downloads, mods download from the server automatically. Otherwise, click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
+client.home.tier_free_desc: "when a server allows direct downloads, mods download from the server automatically. Otherwise, click Download next to each mod to open its Nexus page, then click 'Mod Manager Download'."
 
 # English: "Free account:"
 client.home.tier_free_title: "Free account:"
@@ -912,6 +912,9 @@ client.mod_status.in_library: "In library"
 
 # English: "Missing"
 client.mod_status.missing: "Missing"
+
+# English: "Optional (Off)"
+client.mod_status.optional_off: "Optional (Off)"
 
 # English: "Ready"
 client.mod_status.ready: "Ready"
@@ -1276,6 +1279,12 @@ client.server_mods.filter_all: "All required"
 # English: "Needs action"
 client.server_mods.filter_needs_action: "Needs action"
 
+# English: "Optional"
+client.server_mods.filter_optional: "Optional"
+
+# English: "Optional client-only mods you can turn on or off."
+client.server_mods.filter_optional_hint: "Optional client-only mods you can turn on or off."
+
 # English: "Ready"
 client.server_mods.filter_ready: "Ready"
 
@@ -1314,6 +1323,15 @@ client.server_mods.subtitle: "Every mod the server uses, and whether it's on you
 
 # English: "Sync now"
 client.server_mods.sync_now: "Sync now"
+
+# English: "Client-only"
+client.server_mods.tag_client_only: "Client-only"
+
+# English: "Optional · Off by default"
+client.server_mods.tag_optional_off: "Optional · Off by default"
+
+# English: "Optional · On by default"
+client.server_mods.tag_optional_on: "Optional · On by default"
 
 # English: "Server mods"
 client.server_mods.title: "Server mods"
@@ -1679,8 +1697,8 @@ cli.status_branch: "Active Branch   "
 # English: "Server Folder   "
 cli.status_folder: "Server Folder   "
 
-# English: "Auger v%{version} — Status"
-cli.status_header: "Auger v%{version} — Status"
+# English: "Auger v%{version} - Status"
+cli.status_header: "Auger v%{version} - Status"
 
 # English: "Installed       "
 cli.status_installed: "Installed       "
@@ -1836,8 +1854,8 @@ companion.server_download: "Server download"
 # English: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
 companion.shared_mods_desc: "Choose how each enabled mod is shared with connecting players. Locally installed mods download directly from your server by default. Note: Serving third-party mods directly from your server redistributes their files; ensure you have the mod author's permission."
 
-# English: "Shared Mods Overview — %{name}"
-companion.shared_mods_title: "Shared Mods Overview — %{name}"
+# English: "Shared Mods Overview - %{name}"
+companion.shared_mods_title: "Shared Mods Overview - %{name}"
 
 # English: "Show 'Server Admin' link on public Landing Page (/)"
 companion.show_admin_link: "Show 'Server Admin' link on public Landing Page (/)"
@@ -1848,8 +1866,8 @@ companion.show_client_dl_btn: "Show 'Download Auger-Client Companion App' button
 # English: "Show active server mod list & Nexus Mods links"
 companion.show_mods_list: "Show active server mod list & Nexus Mods links"
 
-# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
-companion.stats_desc: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown — never Steam/EOS IDs or IP addresses."
+# English: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown; never Steam/EOS IDs or IP addresses."
+companion.stats_desc: "Shows who is online and everyone who has played on the current save, with level, kills, deaths, score and more. Only player names are shown; never Steam/EOS IDs or IP addresses."
 
 # English: "Stats Helper mod (AugerStats):"
 companion.stats_helper_label: "Stats Helper mod (AugerStats):"
@@ -1978,8 +1996,8 @@ modals.new_server: "Create & Install New Server Instance"
 # English: "Restore Server Backup"
 modals.restore_backup: "Restore Server Backup"
 
-# English: "Select Files — %{mod_name} (Nexus #%{mod_id})"
-modals.select_files: "Select Files — %{mod_name} (Nexus #%{mod_id})"
+# English: "Select Files - %{mod_name} (Nexus #%{mod_id})"
+modals.select_files: "Select Files - %{mod_name} (Nexus #%{mod_id})"
 
 # English: "EMPTY"
 status.empty: "EMPTY"
@@ -2420,8 +2438,8 @@ players.live_header: "LIVE CONNECTED PLAYERS (%{count})"
 # English: "No players currently connected."
 players.none_connected: "No players currently connected."
 
-# English: "(Server offline — start server for live management)"
-players.offline_note: "(Server offline — start server for live management)"
+# English: "(Server offline - start server for live management)"
+players.offline_note: "(Server offline - start server for live management)"
 
 # English: "Kick / Ban Reason:"
 players.reason_label: "Kick / Ban Reason:"
