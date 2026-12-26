@@ -1079,3 +1079,127 @@ i18n:
   packs_update_failed: 'Language pack update failed: %{err}'
   template_exported_toast: 'Exported template: %{path}'
   reloaded_toast: Reloaded %{count} external language pack(s).
+web_admin:
+  brand_title: Auger Web Admin
+  login_desc: Sign in with your Auger Telnet password to manage server instances, mods, and configuration.
+  http_warn: Plain HTTP connection detected. For public internet access, place Auger behind an HTTPS reverse proxy or Tailscale.
+  telnet_password: Telnet Password
+  sign_in: Sign In
+  sign_out: Sign Out
+  player_page: Player Page
+  nav_worlds: Worlds & Backups
+  nav_sync: Player Sync & Web
+  force_kill: Force Kill
+  install_update_server: Install / Update 7DTD Server
+  validate_files: Validate Files
+  beta_password: Beta Password (optional)
+  self_update_auger: Self-Update Auger
+  auto_refresh: Auto-refresh
+  clear: Clear
+  refresh: Refresh
+  run_rcon: Run RCON
+  rcon_placeholder: Telnet RCON command (e.g. lp, sa, help, say hello)
+  loading_logs: Loading logs...
+  switch_branch_keep: Keep your existing '%{branch}' server intact?
+  install_as_new_instance: '+ Install %{branch} as New Instance (1-Click)'
+  customize: Customize...
+  add_to_whitelist: Add to Whitelist
+  add_ban: Add Ban
+  ban_reason: Ban Reason
+  unban_date: Unban Date
+  unban: Unban
+  add_command_rule: Add Command Rule
+  required_level: Required Level
+  command_hint: Command (e.g. kick, ban, giveself)
+  unsaved_changes: '%{count} unsaved change(s)'
+  discard_changes: Discard changes
+  search_all_settings: Search all settings...
+  reset_defaults_confirm: Reset all configuration values to defaults? Telnet port, password, and UserDataFolder will be kept.
+  world_missing_banner: Active world '%{world}' was not found on disk. Upload it or choose another world.
+  set_active: Set Active
+  active_badge: ACTIVE
+  worlds_title: Worlds & Custom Maps
+  upload_world_zip: Upload World .zip
+  backups_title: Server Backups
+  backups_desc: Export or restore serverconfig, serveradmin.xml, and modlist provenance (.zip).
+  download_backup: Download Backup .zip
+  inspect_backup: Inspect Backup
+  restore_config_opt: Restore Server Configuration (serverconfig.auger.xml)
+  restore_preserve_ports: Keep target server's current ports & Telnet password (recommended)
+  restore_admin_opt: Restore Admins, Whitelist, Bans & Permissions (serveradmin.xml)
+  restore_mods_opt: 'Restore Modlist (%{total} mod(s): %{installed} installed, %{missing_nexus} missing on Nexus, %{missing_other} other)'
+  restore_auto_dl_nexus: Automatically download missing Nexus mods (%{count})
+  restore_apply: Restore Backup
+  mod_stat_installed: Installed
+  mod_stat_enabled: Enabled
+  mod_stat_server: Server-only
+  mod_stat_client: Needs client
+  mod_stat_client_only: Client-only
+  mod_stat_disabled: Disabled
+  mod_url_hint: Install from URL, GitHub owner/repo, Nexus URL, or nexus:1234
+  mod_upload_btn: Upload .zip / .7z / .rar
+  mod_link_source: Link Source
+  mod_edit_links: Edit Links
+  mod_delete_confirm: Delete '%{name}' from the server and global library? This can't be undone.
+  mod_ignore_updates: Ignore updates
+  mod_dismiss: Dismiss
+  mod_steam_managed: Managed by SteamCMD
+  mod_requirements: Requirements
+  mod_feed_popular: Popular
+  mod_feed_updated: Updated
+  mod_feed_newest: Newest
+  mod_all_results: All results
+  mod_not_installed: Not installed
+  mod_installed: Installed
+  curated_all: All
+  curated_xml: EAC-safe (XML)
+  curated_admin: Admin & RCON
+  curated_qol: Quality of Life
+  curated_frameworks: Frameworks & Assets
+  inst_name: Instance Name
+  inst_clone_from: Clone Config From (optional)
+  inst_no_clone: Start fresh (no clone)
+  inst_create: Create Server Instance
+  inst_auto_scan: Auto-Scan Drives
+  inst_discovered: Discovered Unimported Servers (%{count})
+  inst_import: '+ Import Server'
+  inst_rename: Rename
+  inst_switch: Switch To
+  inst_backup: Backup
+  inst_delete_keep: Remove from Auger list only (keep server files on disk)
+  inst_delete_wipe: Permanently delete server folder from disk
+  inst_confirm_remove: Confirm Remove
+  sync_manage_mods_link: Manage per-mod sync policy, download source, and Nexus/GitHub links on the Mods tab ->
+  sync_access_pages: Access & Pages
+  sync_limits_details: Limits & Details
+  sync_save_btn: Save Player Sync & Web Settings
+  dl_card_title: Active Mod Downloads
+  dl_idle: IDLE
+  dl_active: '%{count} ACTIVE'
+  dl_none: No players are currently downloading mods.
+  dl_transfers: Active Transfers
+  dl_upload_bw: Upload Bandwidth
+  dl_disk_read: Disk Read Rate
+  dl_host_disk: Host Disk Usage
+  dl_col_ip: Player IP
+  dl_col_mod: Mod
+  dl_col_progress: Progress
+  dl_col_bw: Bandwidth
+  dl_col_disk: Disk
+  dl_col_time: Time
+  close: Close
+  save: Save
+  delete: Delete
+  edit: Edit
+  pause: Pause
+  enable: Enable
+  run_now: Run Now
+  open_on_nexus: Open on Nexus
+  include_old_files: Include old / archived files
+  select_all: Select All
+  select_none: Select None
+  install_selected: Install Selected (%{count})
+  install: Install
+  lang_label: Language
+  lang_use_browser: Use Browser Timezone
+  sched_configured: Configured Schedules

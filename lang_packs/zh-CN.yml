@@ -1900,7 +1900,7 @@ companion.welcome_msg_hint: "在网页上向玩家显示的可选横幅消息...
 companion.what_serves: "网页提供的内容:"
 
 # ==============================================================================
-# Section: General UI & Common (77 strings)
+# Section: General UI & Common (200 strings)
 # ==============================================================================
 
 # English: "7 Days to Die mod sync"
@@ -2106,6 +2106,375 @@ web.sync_via_client: "通过 Auger-Client 同步"
 
 # English: "Auger Companion Mod Sync"
 web.title: "Auger 伴侣模组同步"
+
+# English: "ACTIVE"
+web_admin.active_badge: "当前"
+
+# English: "Add Ban"
+web_admin.add_ban: "添加封禁"
+
+# English: "Add Command Rule"
+web_admin.add_command_rule: "添加命令权限规则"
+
+# English: "Add to Whitelist"
+web_admin.add_to_whitelist: "添加到白名单"
+
+# English: "Auto-refresh"
+web_admin.auto_refresh: "自动刷新"
+
+# English: "Export or restore serverconfig, serveradmin.xml, and modlist provenance (.zip)."
+web_admin.backups_desc: "导出或恢复 serverconfig、serveradmin.xml 和模组列表（.zip）。"
+
+# English: "Server Backups"
+web_admin.backups_title: "服务器备份"
+
+# English: "Ban Reason"
+web_admin.ban_reason: "封禁原因"
+
+# English: "Beta Password (optional)"
+web_admin.beta_password: "测试版密码（可选）"
+
+# English: "Auger Web Admin"
+web_admin.brand_title: "Auger Web 管理面板"
+
+# English: "Clear"
+web_admin.clear: "清空"
+
+# English: "Close"
+web_admin.close: "关闭"
+
+# English: "Command (e.g. kick, ban, giveself)"
+web_admin.command_hint: "命令（如 kick、ban、giveself）"
+
+# English: "Admin & RCON"
+web_admin.curated_admin: "管理与 RCON"
+
+# English: "All"
+web_admin.curated_all: "全部"
+
+# English: "Frameworks & Assets"
+web_admin.curated_frameworks: "框架与资源"
+
+# English: "Quality of Life"
+web_admin.curated_qol: "体验优化"
+
+# English: "EAC-safe (XML)"
+web_admin.curated_xml: "EAC 安全 (XML)"
+
+# English: "Customize..."
+web_admin.customize: "自定义..."
+
+# English: "Delete"
+web_admin.delete: "删除"
+
+# English: "Discard changes"
+web_admin.discard_changes: "放弃更改"
+
+# English: "%{count} ACTIVE"
+web_admin.dl_active: "%{count} 个活跃"
+
+# English: "Active Mod Downloads"
+web_admin.dl_card_title: "正在进行的模组下载"
+
+# English: "Bandwidth"
+web_admin.dl_col_bw: "带宽"
+
+# English: "Disk"
+web_admin.dl_col_disk: "磁盘"
+
+# English: "Player IP"
+web_admin.dl_col_ip: "玩家 IP"
+
+# English: "Mod"
+web_admin.dl_col_mod: "模组"
+
+# English: "Progress"
+web_admin.dl_col_progress: "进度"
+
+# English: "Time"
+web_admin.dl_col_time: "耗时"
+
+# English: "Disk Read Rate"
+web_admin.dl_disk_read: "磁盘读取速率"
+
+# English: "Host Disk Usage"
+web_admin.dl_host_disk: "主机磁盘使用情况"
+
+# English: "IDLE"
+web_admin.dl_idle: "空闲"
+
+# English: "No players are currently downloading mods."
+web_admin.dl_none: "当前没有玩家正在下载模组。"
+
+# English: "Active Transfers"
+web_admin.dl_transfers: "活跃传输"
+
+# English: "Upload Bandwidth"
+web_admin.dl_upload_bw: "上传带宽"
+
+# English: "Download Backup .zip"
+web_admin.download_backup: "下载备份 .zip"
+
+# English: "Edit"
+web_admin.edit: "编辑"
+
+# English: "Enable"
+web_admin.enable: "启用"
+
+# English: "Force Kill"
+web_admin.force_kill: "强制结束"
+
+# English: "Plain HTTP connection detected. For public internet access, place Auger behind an HTTPS reverse proxy or Tailscale."
+web_admin.http_warn: "检测到未加密的 HTTP 连接。公网访问建议将 Auger 置于 HTTPS 反向代理或 Tailscale 后。"
+
+# English: "Include old / archived files"
+web_admin.include_old_files: "包含旧版 / 归档文件"
+
+# English: "Inspect Backup"
+web_admin.inspect_backup: "检查备份"
+
+# English: "Auto-Scan Drives"
+web_admin.inst_auto_scan: "扫描磁盘"
+
+# English: "Backup"
+web_admin.inst_backup: "备份"
+
+# English: "Clone Config From (optional)"
+web_admin.inst_clone_from: "复制配置来源（可选）"
+
+# English: "Confirm Remove"
+web_admin.inst_confirm_remove: "确认移除"
+
+# English: "Create Server Instance"
+web_admin.inst_create: "创建实例"
+
+# English: "Remove from Auger list only (keep server files on disk)"
+web_admin.inst_delete_keep: "仅从 Auger 列表移除（保留磁盘文件）"
+
+# English: "Permanently delete server folder from disk"
+web_admin.inst_delete_wipe: "从磁盘永久删除服务器文件夹"
+
+# English: "Discovered Unimported Servers (%{count})"
+web_admin.inst_discovered: "发现未导入的服务器（%{count}）"
+
+# English: "+ Import Server"
+web_admin.inst_import: "+ 导入服务器"
+
+# English: "Instance Name"
+web_admin.inst_name: "实例名称"
+
+# English: "Start fresh (no clone)"
+web_admin.inst_no_clone: "全新创建（不复制）"
+
+# English: "Rename"
+web_admin.inst_rename: "重命名"
+
+# English: "Switch To"
+web_admin.inst_switch: "切换"
+
+# English: "Install"
+web_admin.install: "安装"
+
+# English: "+ Install %{branch} as New Instance (1-Click)"
+web_admin.install_as_new_instance: "+ 将 %{branch} 安装为新实例（一键）"
+
+# English: "Install Selected (%{count})"
+web_admin.install_selected: "安装所选（%{count}）"
+
+# English: "Install / Update 7DTD Server"
+web_admin.install_update_server: "安装 / 更新 7DTD 服务器"
+
+# English: "Language"
+web_admin.lang_label: "语言"
+
+# English: "Use Browser Timezone"
+web_admin.lang_use_browser: "使用浏览器时区"
+
+# English: "Loading logs..."
+web_admin.loading_logs: "正在加载日志..."
+
+# English: "Sign in with your Auger Telnet password to manage server instances, mods, and configuration."
+web_admin.login_desc: "请输入 Auger Telnet 密码以管理服务器实例、模组与配置。"
+
+# English: "All results"
+web_admin.mod_all_results: "全部结果"
+
+# English: "Delete '%{name}' from the server and global library? This can't be undone."
+web_admin.mod_delete_confirm: "从服务器和全局模组库中删除 '%{name}'？此操作无法撤销。"
+
+# English: "Dismiss"
+web_admin.mod_dismiss: "忽略提示"
+
+# English: "Edit Links"
+web_admin.mod_edit_links: "编辑链接"
+
+# English: "Newest"
+web_admin.mod_feed_newest: "最新"
+
+# English: "Popular"
+web_admin.mod_feed_popular: "热门"
+
+# English: "Updated"
+web_admin.mod_feed_updated: "最近更新"
+
+# English: "Ignore updates"
+web_admin.mod_ignore_updates: "忽略更新"
+
+# English: "Installed"
+web_admin.mod_installed: "已安装"
+
+# English: "Link Source"
+web_admin.mod_link_source: "关联来源"
+
+# English: "Not installed"
+web_admin.mod_not_installed: "未安装"
+
+# English: "Requirements"
+web_admin.mod_requirements: "前置要求"
+
+# English: "Needs client"
+web_admin.mod_stat_client: "需客户端"
+
+# English: "Client-only"
+web_admin.mod_stat_client_only: "仅客户端"
+
+# English: "Disabled"
+web_admin.mod_stat_disabled: "已禁用"
+
+# English: "Enabled"
+web_admin.mod_stat_enabled: "已启用"
+
+# English: "Installed"
+web_admin.mod_stat_installed: "已安装"
+
+# English: "Server-only"
+web_admin.mod_stat_server: "仅服务端"
+
+# English: "Managed by SteamCMD"
+web_admin.mod_steam_managed: "由 SteamCMD 管理"
+
+# English: "Upload .zip / .7z / .rar"
+web_admin.mod_upload_btn: "上传 .zip / .7z / .rar"
+
+# English: "Install from URL, GitHub owner/repo, Nexus URL, or nexus:1234"
+web_admin.mod_url_hint: "从 URL、GitHub owner/repo、Nexus URL 或 nexus:1234 安装"
+
+# English: "Player Sync & Web"
+web_admin.nav_sync: "同步与网页"
+
+# English: "Worlds & Backups"
+web_admin.nav_worlds: "世界与备份"
+
+# English: "Open on Nexus"
+web_admin.open_on_nexus: "在 Nexus 打开"
+
+# English: "Pause"
+web_admin.pause: "暂停"
+
+# English: "Player Page"
+web_admin.player_page: "玩家页面"
+
+# English: "Telnet RCON command (e.g. lp, sa, help, say hello)"
+web_admin.rcon_placeholder: "Telnet RCON 命令（如 lp、sa、help、say hello）"
+
+# English: "Refresh"
+web_admin.refresh: "刷新"
+
+# English: "Required Level"
+web_admin.required_level: "所需等级"
+
+# English: "Reset all configuration values to defaults? Telnet port, password, and UserDataFolder will be kept."
+web_admin.reset_defaults_confirm: "将所有配置重置为默认值？Telnet 端口、密码和 UserDataFolder 将会保留。"
+
+# English: "Restore Admins, Whitelist, Bans & Permissions (serveradmin.xml)"
+web_admin.restore_admin_opt: "恢复管理员、名单和权限（serveradmin.xml）"
+
+# English: "Restore Backup"
+web_admin.restore_apply: "恢复备份"
+
+# English: "Automatically download missing Nexus mods (%{count})"
+web_admin.restore_auto_dl_nexus: "自动下载缺失的 Nexus 模组（%{count}）"
+
+# English: "Restore Server Configuration (serverconfig.auger.xml)"
+web_admin.restore_config_opt: "恢复服务器配置（serverconfig.auger.xml）"
+
+# English: "Restore Modlist (%{total} mod(s): %{installed} installed, %{missing_nexus} missing on Nexus, %{missing_other} other)"
+web_admin.restore_mods_opt: "恢复模组列表（%{total} 个：已安装 %{installed}，Nexus 缺失 %{missing_nexus}，其他 %{missing_other}）"
+
+# English: "Keep target server's current ports & Telnet password (recommended)"
+web_admin.restore_preserve_ports: "保留目标服务器当前端口和 Telnet 密码（推荐）"
+
+# English: "Run Now"
+web_admin.run_now: "立即运行"
+
+# English: "Run RCON"
+web_admin.run_rcon: "执行 RCON"
+
+# English: "Save"
+web_admin.save: "保存"
+
+# English: "Configured Schedules"
+web_admin.sched_configured: "已配置的计划任务"
+
+# English: "Search all settings..."
+web_admin.search_all_settings: "搜索全部设置..."
+
+# English: "Select All"
+web_admin.select_all: "全选"
+
+# English: "Select None"
+web_admin.select_none: "全不选"
+
+# English: "Self-Update Auger"
+web_admin.self_update_auger: "更新 Auger"
+
+# English: "Set Active"
+web_admin.set_active: "设为当前"
+
+# English: "Sign In"
+web_admin.sign_in: "登录"
+
+# English: "Sign Out"
+web_admin.sign_out: "退出登录"
+
+# English: "Keep your existing '%{branch}' server intact?"
+web_admin.switch_branch_keep: "保留现有的 '%{branch}' 服务器？"
+
+# English: "Access & Pages"
+web_admin.sync_access_pages: "访问与页面"
+
+# English: "Limits & Details"
+web_admin.sync_limits_details: "限制与详情"
+
+# English: "Manage per-mod sync policy, download source, and Nexus/GitHub links on the Mods tab ->"
+web_admin.sync_manage_mods_link: "请在“模组”选项卡中管理每个模组的同步策略、下载源及 Nexus/GitHub 链接 ->"
+
+# English: "Save Player Sync & Web Settings"
+web_admin.sync_save_btn: "保存同步与网页设置"
+
+# English: "Telnet Password"
+web_admin.telnet_password: "Telnet 密码"
+
+# English: "Unban"
+web_admin.unban: "解封"
+
+# English: "Unban Date"
+web_admin.unban_date: "解封日期"
+
+# English: "%{count} unsaved change(s)"
+web_admin.unsaved_changes: "%{count} 项未保存的更改"
+
+# English: "Upload World .zip"
+web_admin.upload_world_zip: "上传世界 .zip"
+
+# English: "Validate Files"
+web_admin.validate_files: "验证文件"
+
+# English: "Active world '%{world}' was not found on disk. Upload it or choose another world."
+web_admin.world_missing_banner: "磁盘上未找到当前世界 '%{world}'。请上传该世界或选择其他世界。"
+
+# English: "Worlds & Custom Maps"
+web_admin.worlds_title: "世界与自定义地图"
 
 # English: "Next Step ->"
 wizard.next_step: "下一步 ->"

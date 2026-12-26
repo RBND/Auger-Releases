@@ -1900,7 +1900,7 @@ companion.welcome_msg_hint: "Optionale Banner-Nachricht für Spieler auf der Web
 companion.what_serves: "Inhalte der Webseite:"
 
 # ==============================================================================
-# Section: General UI & Common (77 strings)
+# Section: General UI & Common (200 strings)
 # ==============================================================================
 
 # English: "7 Days to Die mod sync"
@@ -2106,6 +2106,375 @@ web.sync_via_client: "Über Auger-Client synchronisieren"
 
 # English: "Auger Companion Mod Sync"
 web.title: "Auger Companion Mod-Sync"
+
+# English: "ACTIVE"
+web_admin.active_badge: "AKTIV"
+
+# English: "Add Ban"
+web_admin.add_ban: "Sperre hinzufuegen"
+
+# English: "Add Command Rule"
+web_admin.add_command_rule: "Befehlsregel hinzufuegen"
+
+# English: "Add to Whitelist"
+web_admin.add_to_whitelist: "Zur Whitelist hinzufuegen"
+
+# English: "Auto-refresh"
+web_admin.auto_refresh: "Auto-Aktualisierung"
+
+# English: "Export or restore serverconfig, serveradmin.xml, and modlist provenance (.zip)."
+web_admin.backups_desc: "serverconfig, serveradmin.xml und Modliste (.zip) exportieren oder wiederherstellen."
+
+# English: "Server Backups"
+web_admin.backups_title: "Server-Backups"
+
+# English: "Ban Reason"
+web_admin.ban_reason: "Sperrgrund"
+
+# English: "Beta Password (optional)"
+web_admin.beta_password: "Beta-Passwort (optional)"
+
+# English: "Auger Web Admin"
+web_admin.brand_title: "Auger Web-Admin"
+
+# English: "Clear"
+web_admin.clear: "Leeren"
+
+# English: "Close"
+web_admin.close: "Schliessen"
+
+# English: "Command (e.g. kick, ban, giveself)"
+web_admin.command_hint: "Befehl (z. B. kick, ban, giveself)"
+
+# English: "Admin & RCON"
+web_admin.curated_admin: "Admin & RCON"
+
+# English: "All"
+web_admin.curated_all: "Alle"
+
+# English: "Frameworks & Assets"
+web_admin.curated_frameworks: "Frameworks & Assets"
+
+# English: "Quality of Life"
+web_admin.curated_qol: "Komfort"
+
+# English: "EAC-safe (XML)"
+web_admin.curated_xml: "EAC-sicher (XML)"
+
+# English: "Customize..."
+web_admin.customize: "Anpassen..."
+
+# English: "Delete"
+web_admin.delete: "Loeschen"
+
+# English: "Discard changes"
+web_admin.discard_changes: "Aenderungen verwerfen"
+
+# English: "%{count} ACTIVE"
+web_admin.dl_active: "%{count} AKTIV"
+
+# English: "Active Mod Downloads"
+web_admin.dl_card_title: "Aktive Mod-Downloads"
+
+# English: "Bandwidth"
+web_admin.dl_col_bw: "Bandbreite"
+
+# English: "Disk"
+web_admin.dl_col_disk: "Datentraeger"
+
+# English: "Player IP"
+web_admin.dl_col_ip: "Spieler-IP"
+
+# English: "Mod"
+web_admin.dl_col_mod: "Mod"
+
+# English: "Progress"
+web_admin.dl_col_progress: "Fortschritt"
+
+# English: "Time"
+web_admin.dl_col_time: "Zeit"
+
+# English: "Disk Read Rate"
+web_admin.dl_disk_read: "Festplatten-Leserate"
+
+# English: "Host Disk Usage"
+web_admin.dl_host_disk: "Host-Speicherbelegung"
+
+# English: "IDLE"
+web_admin.dl_idle: "LEERLAUF"
+
+# English: "No players are currently downloading mods."
+web_admin.dl_none: "Derzeit laden keine Spieler Mods herunter."
+
+# English: "Active Transfers"
+web_admin.dl_transfers: "Aktive Uebertragungen"
+
+# English: "Upload Bandwidth"
+web_admin.dl_upload_bw: "Upload-Bandbreite"
+
+# English: "Download Backup .zip"
+web_admin.download_backup: "Backup-.zip herunterladen"
+
+# English: "Edit"
+web_admin.edit: "Bearbeiten"
+
+# English: "Enable"
+web_admin.enable: "Aktivieren"
+
+# English: "Force Kill"
+web_admin.force_kill: "Sofort beenden"
+
+# English: "Plain HTTP connection detected. For public internet access, place Auger behind an HTTPS reverse proxy or Tailscale."
+web_admin.http_warn: "Unverschluesselte HTTP-Verbindung erkannt. Fuer oeffentlichen Zugriff nutze einen HTTPS-Reverse-Proxy oder Tailscale."
+
+# English: "Include old / archived files"
+web_admin.include_old_files: "Alte / archivierte Dateien anzeigen"
+
+# English: "Inspect Backup"
+web_admin.inspect_backup: "Backup pruefen"
+
+# English: "Auto-Scan Drives"
+web_admin.inst_auto_scan: "Laufwerke scannen"
+
+# English: "Backup"
+web_admin.inst_backup: "Backup"
+
+# English: "Clone Config From (optional)"
+web_admin.inst_clone_from: "Konfiguration klonen von (optional)"
+
+# English: "Confirm Remove"
+web_admin.inst_confirm_remove: "Entfernen bestaetigen"
+
+# English: "Create Server Instance"
+web_admin.inst_create: "Serverinstanz erstellen"
+
+# English: "Remove from Auger list only (keep server files on disk)"
+web_admin.inst_delete_keep: "Nur aus Auger entfernen (Dateien auf Festplatte behalten)"
+
+# English: "Permanently delete server folder from disk"
+web_admin.inst_delete_wipe: "Serverordner dauerhaft von der Festplatte loeschen"
+
+# English: "Discovered Unimported Servers (%{count})"
+web_admin.inst_discovered: "Gefundene nicht importierte Server (%{count})"
+
+# English: "+ Import Server"
+web_admin.inst_import: "+ Server importieren"
+
+# English: "Instance Name"
+web_admin.inst_name: "Instanzname"
+
+# English: "Start fresh (no clone)"
+web_admin.inst_no_clone: "Neu starten (nicht klonen)"
+
+# English: "Rename"
+web_admin.inst_rename: "Umbenennen"
+
+# English: "Switch To"
+web_admin.inst_switch: "Wechseln zu"
+
+# English: "Install"
+web_admin.install: "Installieren"
+
+# English: "+ Install %{branch} as New Instance (1-Click)"
+web_admin.install_as_new_instance: "+ %{branch} als neue Instanz installieren (1-Klick)"
+
+# English: "Install Selected (%{count})"
+web_admin.install_selected: "Auswahl installieren (%{count})"
+
+# English: "Install / Update 7DTD Server"
+web_admin.install_update_server: "7DTD-Server installieren / aktualisieren"
+
+# English: "Language"
+web_admin.lang_label: "Sprache"
+
+# English: "Use Browser Timezone"
+web_admin.lang_use_browser: "Browser-Zeitzone nutzen"
+
+# English: "Loading logs..."
+web_admin.loading_logs: "Lade Logs..."
+
+# English: "Sign in with your Auger Telnet password to manage server instances, mods, and configuration."
+web_admin.login_desc: "Melde dich mit deinem Auger-Telnet-Passwort an, um Serverinstanzen, Mods und Konfiguration zu verwalten."
+
+# English: "All results"
+web_admin.mod_all_results: "Alle Ergebnisse"
+
+# English: "Delete '%{name}' from the server and global library? This can't be undone."
+web_admin.mod_delete_confirm: "'%{name}' vom Server und aus der globalen Bibliothek loeschen? Dies kann nicht rueckgaengig gemacht werden."
+
+# English: "Dismiss"
+web_admin.mod_dismiss: "Ausblenden"
+
+# English: "Edit Links"
+web_admin.mod_edit_links: "Links bearbeiten"
+
+# English: "Newest"
+web_admin.mod_feed_newest: "Neu"
+
+# English: "Popular"
+web_admin.mod_feed_popular: "Beliebt"
+
+# English: "Updated"
+web_admin.mod_feed_updated: "Aktualisiert"
+
+# English: "Ignore updates"
+web_admin.mod_ignore_updates: "Updates ignorieren"
+
+# English: "Installed"
+web_admin.mod_installed: "Installiert"
+
+# English: "Link Source"
+web_admin.mod_link_source: "Quelle verknuepfen"
+
+# English: "Not installed"
+web_admin.mod_not_installed: "Nicht installiert"
+
+# English: "Requirements"
+web_admin.mod_requirements: "Voraussetzungen"
+
+# English: "Needs client"
+web_admin.mod_stat_client: "Client noetig"
+
+# English: "Client-only"
+web_admin.mod_stat_client_only: "Nur Client"
+
+# English: "Disabled"
+web_admin.mod_stat_disabled: "Deaktiviert"
+
+# English: "Enabled"
+web_admin.mod_stat_enabled: "Aktiviert"
+
+# English: "Installed"
+web_admin.mod_stat_installed: "Installiert"
+
+# English: "Server-only"
+web_admin.mod_stat_server: "Nur Server"
+
+# English: "Managed by SteamCMD"
+web_admin.mod_steam_managed: "Von SteamCMD verwaltet"
+
+# English: "Upload .zip / .7z / .rar"
+web_admin.mod_upload_btn: ".zip / .7z / .rar hochladen"
+
+# English: "Install from URL, GitHub owner/repo, Nexus URL, or nexus:1234"
+web_admin.mod_url_hint: "Per URL, GitHub owner/repo, Nexus-URL oder nexus:1234 installieren"
+
+# English: "Player Sync & Web"
+web_admin.nav_sync: "Spieler-Sync & Web"
+
+# English: "Worlds & Backups"
+web_admin.nav_worlds: "Welten & Backups"
+
+# English: "Open on Nexus"
+web_admin.open_on_nexus: "Auf Nexus oeffnen"
+
+# English: "Pause"
+web_admin.pause: "Pausieren"
+
+# English: "Player Page"
+web_admin.player_page: "Spielerseite"
+
+# English: "Telnet RCON command (e.g. lp, sa, help, say hello)"
+web_admin.rcon_placeholder: "Telnet-RCON-Befehl (z. B. lp, sa, help, say hallo)"
+
+# English: "Refresh"
+web_admin.refresh: "Aktualisieren"
+
+# English: "Required Level"
+web_admin.required_level: "Erforderliches Level"
+
+# English: "Reset all configuration values to defaults? Telnet port, password, and UserDataFolder will be kept."
+web_admin.reset_defaults_confirm: "Alle Konfigurationen auf Standard zuruecksetzen? Telnet-Port, Passwort und UserDataFolder bleiben erhalten."
+
+# English: "Restore Admins, Whitelist, Bans & Permissions (serveradmin.xml)"
+web_admin.restore_admin_opt: "Admins, Whitelist, Sperren & Rechte wiederherstellen (serveradmin.xml)"
+
+# English: "Restore Backup"
+web_admin.restore_apply: "Backup wiederherstellen"
+
+# English: "Automatically download missing Nexus mods (%{count})"
+web_admin.restore_auto_dl_nexus: "Fehlende Nexus-Mods automatisch herunterladen (%{count})"
+
+# English: "Restore Server Configuration (serverconfig.auger.xml)"
+web_admin.restore_config_opt: "Serverkonfiguration wiederherstellen (serverconfig.auger.xml)"
+
+# English: "Restore Modlist (%{total} mod(s): %{installed} installed, %{missing_nexus} missing on Nexus, %{missing_other} other)"
+web_admin.restore_mods_opt: "Modliste wiederherstellen (%{total} Mod(s): %{installed} installiert, %{missing_nexus} auf Nexus fehlend, %{missing_other} andere)"
+
+# English: "Keep target server's current ports & Telnet password (recommended)"
+web_admin.restore_preserve_ports: "Aktuelle Ports & Telnet-Passwort des Zielservers behalten (empfohlen)"
+
+# English: "Run Now"
+web_admin.run_now: "Jetzt ausfuehren"
+
+# English: "Run RCON"
+web_admin.run_rcon: "RCON ausfuehren"
+
+# English: "Save"
+web_admin.save: "Speichern"
+
+# English: "Configured Schedules"
+web_admin.sched_configured: "Konfigurierte Zeitplaene"
+
+# English: "Search all settings..."
+web_admin.search_all_settings: "Alle Einstellungen durchsuchen..."
+
+# English: "Select All"
+web_admin.select_all: "Alle auswaehlen"
+
+# English: "Select None"
+web_admin.select_none: "Keine auswaehlen"
+
+# English: "Self-Update Auger"
+web_admin.self_update_auger: "Auger aktualisieren"
+
+# English: "Set Active"
+web_admin.set_active: "Aktiv setzen"
+
+# English: "Sign In"
+web_admin.sign_in: "Anmelden"
+
+# English: "Sign Out"
+web_admin.sign_out: "Abmelden"
+
+# English: "Keep your existing '%{branch}' server intact?"
+web_admin.switch_branch_keep: "Bestehenden '%{branch}'-Server behalten?"
+
+# English: "Access & Pages"
+web_admin.sync_access_pages: "Zugriff & Seiten"
+
+# English: "Limits & Details"
+web_admin.sync_limits_details: "Limits & Details"
+
+# English: "Manage per-mod sync policy, download source, and Nexus/GitHub links on the Mods tab ->"
+web_admin.sync_manage_mods_link: "Sync-Richtlinie, Download-Quelle und Nexus/GitHub-Links pro Mod im Tab Mods verwalten ->"
+
+# English: "Save Player Sync & Web Settings"
+web_admin.sync_save_btn: "Spieler-Sync & Web-Einstellungen speichern"
+
+# English: "Telnet Password"
+web_admin.telnet_password: "Telnet-Passwort"
+
+# English: "Unban"
+web_admin.unban: "Entsperren"
+
+# English: "Unban Date"
+web_admin.unban_date: "Entsperrdatum"
+
+# English: "%{count} unsaved change(s)"
+web_admin.unsaved_changes: "%{count} ungespeicherte Aenderung(en)"
+
+# English: "Upload World .zip"
+web_admin.upload_world_zip: "Welt-.zip hochladen"
+
+# English: "Validate Files"
+web_admin.validate_files: "Dateien pruefen"
+
+# English: "Active world '%{world}' was not found on disk. Upload it or choose another world."
+web_admin.world_missing_banner: "Aktive Welt '%{world}' wurde nicht auf der Festplatte gefunden. Lade sie hoch oder waehle eine andere Welt."
+
+# English: "Worlds & Custom Maps"
+web_admin.worlds_title: "Welten & eigene Karten"
 
 # English: "Next Step ->"
 wizard.next_step: "Nächster Schritt ->"

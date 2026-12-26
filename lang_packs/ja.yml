@@ -1900,7 +1900,7 @@ companion.welcome_msg_hint: "Web ページ上でプレイヤーに表示する�
 companion.what_serves: "Web ページで公開する内容:"
 
 # ==============================================================================
-# Section: General UI & Common (77 strings)
+# Section: General UI & Common (200 strings)
 # ==============================================================================
 
 # English: "7 Days to Die mod sync"
@@ -2106,6 +2106,375 @@ web.sync_via_client: "Auger-Client で同期"
 
 # English: "Auger Companion Mod Sync"
 web.title: "Auger コンパニオン MOD同期"
+
+# English: "ACTIVE"
+web_admin.active_badge: "使用中"
+
+# English: "Add Ban"
+web_admin.add_ban: "BANを追加"
+
+# English: "Add Command Rule"
+web_admin.add_command_rule: "コマンド権限を追加"
+
+# English: "Add to Whitelist"
+web_admin.add_to_whitelist: "ホワイトリストに追加"
+
+# English: "Auto-refresh"
+web_admin.auto_refresh: "自動更新"
+
+# English: "Export or restore serverconfig, serveradmin.xml, and modlist provenance (.zip)."
+web_admin.backups_desc: "serverconfig、serveradmin.xml、MODリスト (.zip) を書き出し・復元します。"
+
+# English: "Server Backups"
+web_admin.backups_title: "サーバーバックアップ"
+
+# English: "Ban Reason"
+web_admin.ban_reason: "BAN理由"
+
+# English: "Beta Password (optional)"
+web_admin.beta_password: "ベータパスワード (任意)"
+
+# English: "Auger Web Admin"
+web_admin.brand_title: "Auger Web Admin"
+
+# English: "Clear"
+web_admin.clear: "クリア"
+
+# English: "Close"
+web_admin.close: "閉じる"
+
+# English: "Command (e.g. kick, ban, giveself)"
+web_admin.command_hint: "コマンド (例: kick, ban, giveself)"
+
+# English: "Admin & RCON"
+web_admin.curated_admin: "管理・RCON"
+
+# English: "All"
+web_admin.curated_all: "すべて"
+
+# English: "Frameworks & Assets"
+web_admin.curated_frameworks: "フレームワーク・素材"
+
+# English: "Quality of Life"
+web_admin.curated_qol: "快適化"
+
+# English: "EAC-safe (XML)"
+web_admin.curated_xml: "EAC対応 (XML)"
+
+# English: "Customize..."
+web_admin.customize: "カスタマイズ..."
+
+# English: "Delete"
+web_admin.delete: "削除"
+
+# English: "Discard changes"
+web_admin.discard_changes: "変更を破棄"
+
+# English: "%{count} ACTIVE"
+web_admin.dl_active: "%{count} 件実行中"
+
+# English: "Active Mod Downloads"
+web_admin.dl_card_title: "アクティブなMODダウンロード"
+
+# English: "Bandwidth"
+web_admin.dl_col_bw: "帯域"
+
+# English: "Disk"
+web_admin.dl_col_disk: "ディスク"
+
+# English: "Player IP"
+web_admin.dl_col_ip: "IP"
+
+# English: "Mod"
+web_admin.dl_col_mod: "MOD"
+
+# English: "Progress"
+web_admin.dl_col_progress: "進捗"
+
+# English: "Time"
+web_admin.dl_col_time: "経過時間"
+
+# English: "Disk Read Rate"
+web_admin.dl_disk_read: "ディスク読込"
+
+# English: "Host Disk Usage"
+web_admin.dl_host_disk: "ホストディスク使用量"
+
+# English: "IDLE"
+web_admin.dl_idle: "待機中"
+
+# English: "No players are currently downloading mods."
+web_admin.dl_none: "現在MODをダウンロードしているプレイヤーはいません。"
+
+# English: "Active Transfers"
+web_admin.dl_transfers: "転送数"
+
+# English: "Upload Bandwidth"
+web_admin.dl_upload_bw: "アップロード帯域"
+
+# English: "Download Backup .zip"
+web_admin.download_backup: "バックアップ .zip を保存"
+
+# English: "Edit"
+web_admin.edit: "編集"
+
+# English: "Enable"
+web_admin.enable: "有効化"
+
+# English: "Force Kill"
+web_admin.force_kill: "強制終了"
+
+# English: "Plain HTTP connection detected. For public internet access, place Auger behind an HTTPS reverse proxy or Tailscale."
+web_admin.http_warn: "暗号化されていないHTTP接続です。外部公開時はHTTPSリバースプロキシまたはTailscaleを利用してください。"
+
+# English: "Include old / archived files"
+web_admin.include_old_files: "古い / アーカイブ済みファイルを含める"
+
+# English: "Inspect Backup"
+web_admin.inspect_backup: "バックアップを確認"
+
+# English: "Auto-Scan Drives"
+web_admin.inst_auto_scan: "ドライブをスキャン"
+
+# English: "Backup"
+web_admin.inst_backup: "バックアップ"
+
+# English: "Clone Config From (optional)"
+web_admin.inst_clone_from: "設定の複製元 (任意)"
+
+# English: "Confirm Remove"
+web_admin.inst_confirm_remove: "削除を実行"
+
+# English: "Create Server Instance"
+web_admin.inst_create: "インスタンス作成"
+
+# English: "Remove from Auger list only (keep server files on disk)"
+web_admin.inst_delete_keep: "Augerの一覧からのみ削除 (ファイル保持)"
+
+# English: "Permanently delete server folder from disk"
+web_admin.inst_delete_wipe: "サーバーフォルダをディスクから完全削除"
+
+# English: "Discovered Unimported Servers (%{count})"
+web_admin.inst_discovered: "未登録サーバー検出 (%{count})"
+
+# English: "+ Import Server"
+web_admin.inst_import: "+ サーバーを取込"
+
+# English: "Instance Name"
+web_admin.inst_name: "インスタンス名"
+
+# English: "Start fresh (no clone)"
+web_admin.inst_no_clone: "新規作成 (複製しない)"
+
+# English: "Rename"
+web_admin.inst_rename: "名前変更"
+
+# English: "Switch To"
+web_admin.inst_switch: "切替"
+
+# English: "Install"
+web_admin.install: "導入"
+
+# English: "+ Install %{branch} as New Instance (1-Click)"
+web_admin.install_as_new_instance: "+ %{branch} を新しいインスタンスとして導入 (1クリック)"
+
+# English: "Install Selected (%{count})"
+web_admin.install_selected: "選択した%{count}件を導入"
+
+# English: "Install / Update 7DTD Server"
+web_admin.install_update_server: "7DTDサーバーをインストール / 更新"
+
+# English: "Language"
+web_admin.lang_label: "言語"
+
+# English: "Use Browser Timezone"
+web_admin.lang_use_browser: "ブラウザのタイムゾーンを使用"
+
+# English: "Loading logs..."
+web_admin.loading_logs: "ログ読み込み中..."
+
+# English: "Sign in with your Auger Telnet password to manage server instances, mods, and configuration."
+web_admin.login_desc: "AugerのTelnetパスワードでログインし、サーバーインスタンス、MOD、設定を管理します。"
+
+# English: "All results"
+web_admin.mod_all_results: "すべて"
+
+# English: "Delete '%{name}' from the server and global library? This can't be undone."
+web_admin.mod_delete_confirm: "'%{name}' をサーバーと共有ライブラリから削除しますか？元に戻せません。"
+
+# English: "Dismiss"
+web_admin.mod_dismiss: "閉じる"
+
+# English: "Edit Links"
+web_admin.mod_edit_links: "リンク編集"
+
+# English: "Newest"
+web_admin.mod_feed_newest: "新着"
+
+# English: "Popular"
+web_admin.mod_feed_popular: "人気"
+
+# English: "Updated"
+web_admin.mod_feed_updated: "更新順"
+
+# English: "Ignore updates"
+web_admin.mod_ignore_updates: "更新を無視"
+
+# English: "Installed"
+web_admin.mod_installed: "導入済み"
+
+# English: "Link Source"
+web_admin.mod_link_source: "取得元を紐づけ"
+
+# English: "Not installed"
+web_admin.mod_not_installed: "未導入"
+
+# English: "Requirements"
+web_admin.mod_requirements: "前提MOD"
+
+# English: "Needs client"
+web_admin.mod_stat_client: "クライアント必須"
+
+# English: "Client-only"
+web_admin.mod_stat_client_only: "クライアント専用"
+
+# English: "Disabled"
+web_admin.mod_stat_disabled: "無効"
+
+# English: "Enabled"
+web_admin.mod_stat_enabled: "有効"
+
+# English: "Installed"
+web_admin.mod_stat_installed: "導入済み"
+
+# English: "Server-only"
+web_admin.mod_stat_server: "サーバー専用"
+
+# English: "Managed by SteamCMD"
+web_admin.mod_steam_managed: "SteamCMD管理"
+
+# English: "Upload .zip / .7z / .rar"
+web_admin.mod_upload_btn: ".zip / .7z / .rar をアップロード"
+
+# English: "Install from URL, GitHub owner/repo, Nexus URL, or nexus:1234"
+web_admin.mod_url_hint: "URL、GitHub owner/repo、Nexus URL、nexus:1234 から導入"
+
+# English: "Player Sync & Web"
+web_admin.nav_sync: "同期とWeb"
+
+# English: "Worlds & Backups"
+web_admin.nav_worlds: "ワールドとバックアップ"
+
+# English: "Open on Nexus"
+web_admin.open_on_nexus: "Nexusで開く"
+
+# English: "Pause"
+web_admin.pause: "一時停止"
+
+# English: "Player Page"
+web_admin.player_page: "プレイヤーページ"
+
+# English: "Telnet RCON command (e.g. lp, sa, help, say hello)"
+web_admin.rcon_placeholder: "Telnet RCONコマンド (例: lp, sa, help, say hello)"
+
+# English: "Refresh"
+web_admin.refresh: "更新"
+
+# English: "Required Level"
+web_admin.required_level: "必要レベル"
+
+# English: "Reset all configuration values to defaults? Telnet port, password, and UserDataFolder will be kept."
+web_admin.reset_defaults_confirm: "設定を初期値に戻しますか？Telnetポート、パスワード、UserDataFolderは保持されます。"
+
+# English: "Restore Admins, Whitelist, Bans & Permissions (serveradmin.xml)"
+web_admin.restore_admin_opt: "管理者・ホワイトリスト・BAN・権限を復元 (serveradmin.xml)"
+
+# English: "Restore Backup"
+web_admin.restore_apply: "バックアップを復元"
+
+# English: "Automatically download missing Nexus mods (%{count})"
+web_admin.restore_auto_dl_nexus: "不足しているNexus MODを自動ダウンロード (%{count})"
+
+# English: "Restore Server Configuration (serverconfig.auger.xml)"
+web_admin.restore_config_opt: "サーバー設定を復元 (serverconfig.auger.xml)"
+
+# English: "Restore Modlist (%{total} mod(s): %{installed} installed, %{missing_nexus} missing on Nexus, %{missing_other} other)"
+web_admin.restore_mods_opt: "MODリストを復元 (%{total}件: 導入済み %{installed}、Nexus不足 %{missing_nexus}、その他 %{missing_other})"
+
+# English: "Keep target server's current ports & Telnet password (recommended)"
+web_admin.restore_preserve_ports: "現在のポートとTelnetパスワードを維持する (推奨)"
+
+# English: "Run Now"
+web_admin.run_now: "今すぐ実行"
+
+# English: "Run RCON"
+web_admin.run_rcon: "RCON実行"
+
+# English: "Save"
+web_admin.save: "保存"
+
+# English: "Configured Schedules"
+web_admin.sched_configured: "登録済みスケジュール"
+
+# English: "Search all settings..."
+web_admin.search_all_settings: "すべての設定を検索..."
+
+# English: "Select All"
+web_admin.select_all: "すべて選択"
+
+# English: "Select None"
+web_admin.select_none: "選択解除"
+
+# English: "Self-Update Auger"
+web_admin.self_update_auger: "Augerを更新"
+
+# English: "Set Active"
+web_admin.set_active: "有効化"
+
+# English: "Sign In"
+web_admin.sign_in: "ログイン"
+
+# English: "Sign Out"
+web_admin.sign_out: "ログアウト"
+
+# English: "Keep your existing '%{branch}' server intact?"
+web_admin.switch_branch_keep: "既存の '%{branch}' サーバーを残しますか？"
+
+# English: "Access & Pages"
+web_admin.sync_access_pages: "アクセスとページ"
+
+# English: "Limits & Details"
+web_admin.sync_limits_details: "制限と詳細"
+
+# English: "Manage per-mod sync policy, download source, and Nexus/GitHub links on the Mods tab ->"
+web_admin.sync_manage_mods_link: "MODごとの同期ポリシー、取得元、Nexus/GitHubリンクは「Mods」タブで管理します ->"
+
+# English: "Save Player Sync & Web Settings"
+web_admin.sync_save_btn: "同期とWeb設定を保存"
+
+# English: "Telnet Password"
+web_admin.telnet_password: "Telnetパスワード"
+
+# English: "Unban"
+web_admin.unban: "解除"
+
+# English: "Unban Date"
+web_admin.unban_date: "解除日"
+
+# English: "%{count} unsaved change(s)"
+web_admin.unsaved_changes: "未保存の変更が %{count} 件あります"
+
+# English: "Upload World .zip"
+web_admin.upload_world_zip: "ワールド .zip をアップロード"
+
+# English: "Validate Files"
+web_admin.validate_files: "ファイルを検証"
+
+# English: "Active world '%{world}' was not found on disk. Upload it or choose another world."
+web_admin.world_missing_banner: "現在のワールド '%{world}' がディスクに見つかりません。アップロードするか別を選択してください。"
+
+# English: "Worlds & Custom Maps"
+web_admin.worlds_title: "ワールドとカスタムマップ"
 
 # English: "Next Step ->"
 wizard.next_step: "次へ ->"
